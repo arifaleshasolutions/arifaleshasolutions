@@ -1,0 +1,68 @@
+    <div>
+        <table style="width:1520px" border="1" cellpadding="2" cellspacing="0"  id="caption" rules="all"> 
+            <thead>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="16" align="center" style="border:none;font-size:16px; font-weight:bold" >Yarn Reject Report</td> 
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="16" align="center" style="border:none; font-size:14px;">
+                       <b>Company Name : FAKIR GROUP</b>                               
+                    </td>
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="16" align="center" style="border:none;font-size:12px; font-weight:bold">
+                        From : 20-06-2015 To : 20-06-2015                    </td>
+                </tr>
+            </thead>
+        </table>
+        <table width="1520" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all">
+        	<thead>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th rowspan="2" width="60">Job</th>
+                    <th rowspan="2" width="60">Year</th>
+                    <th rowspan="2" width="80">Buyer</th>
+                    <th rowspan="2" width="80">Style</th>
+                    <th rowspan="2" width="80">Order</th>
+                    <th rowspan="2" width="60">Prod.ID</th>
+                    <th colspan="3">Description</th>
+                    <th rowspan="2" width="120">Booking/Req.</th>
+                    <th rowspan="2" width="110">Opening Stock</th>
+                    <th rowspan="2" width="100">Reject Qty.</th>
+                    <th rowspan="2" width="100">Scrap Out Qty</th>
+                    <th rowspan="2" width="100">Closing Stock</th>
+                    <th rowspan="2">Remarks</th>
+                </tr>
+                <tr>                         
+                    <th width="180">Product Name</th>
+                    <th width="100">Lot</th>
+                    <th width="100">Brand</th>
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:1520px; max-height:350px; overflow-y:scroll" id="scroll_body" > 
+            <table width="1502" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_body">
+                        </table>
+		</div> 
+        <table width="1520" border="1" cellpadding="0" cellspacing="0" class="tbl_bottom" rules="all" > 
+           <tr>
+                <td width="40" align="right">&nbsp;</th>
+                <td width="60" align="right">&nbsp;</th>
+                <td width="60" align="right">&nbsp;</th>
+                <td width="80" align="right">&nbsp;</th>
+                <td width="80" align="right">&nbsp;</th>
+                <td width="80" align="right">&nbsp;</th>  
+                <td width="60" align="right">&nbsp;</th>
+                <td width="180" align="right">&nbsp;</th>
+                <td width="100" align="right">&nbsp;</th>
+                <td width="100" align="right">&nbsp;</th>
+                <td width="120" align="right">Total</th>
+                <td width="110" align="right" id="value_tot_opening">0.00</td>
+                <td width="100" align="right" id="value_tot_reject_qty">0.00</td>
+                <td width="100" align="right" id="value_tot_scrap_out_qty"></td>
+                <td width="100" align="right" id="value_tot_closingStock">0.00</td>
+                <td align="right">&nbsp;</td>
+            </tr>
+        </table>
+	</div>
+    

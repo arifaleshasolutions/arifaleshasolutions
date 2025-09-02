@@ -1,0 +1,79 @@
+			
+			<div style="width:1440px"> 
+        <fieldset style="width:1440px;">
+				<table width="1410" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" align="left"> 
+						<tr class="form_caption" style="border:none;">
+							<td colspan="17" align="center" style="border:none;font-size:16px; font-weight:bold" >Daily Gate Entry Report </td> 
+						</tr>
+						<tr style="border:none;">
+								<td colspan="17" align="center" style="border:none; font-size:14px;">
+									Company Name : Fakir Apparels Ltd.                                
+								</td>
+						</tr>
+				   </table>
+				   <br />
+				<table width="1410" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" align="left"> 
+					<thead>
+						<tr>
+							<th width="30" >SL</th>
+							<th width="100" >Receive date</th>
+							<th width="125" >System ID</th>
+							<th width="125" >PI/WO/REQ</th>
+							<th width="100">Challan No</th>
+							<th width="80">Gate Pass No</th>
+							<th width="100">Sample Type</th>
+							<th width="100" >Item Category</th>
+							<th width="120" >Supplier</th>
+                            <th width="140">Description</th>
+							<th width="100">Receive Qty</th>
+							<th width="80">UOM</th>
+							<th width="80">In time</th>
+                            <th >Remarks</th>
+						</tr>
+					</thead>
+			   </table> 
+			  <div style="width:1438px; overflow-y: scroll; max-height:400px;" id="scroll_body">
+				<table width="1410" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body" align="left">
+					<tbody>
+									</table>
+			 </div>
+			<br /><br />
+            <table width="1410" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="" align="left"> 
+						<tr class="form_caption" style="border:none;">
+							<td colspan="17" align="center" style="border:none;font-size:16px; font-weight:bold" >Daily Gate Out Report </td> 
+						</tr>
+						<tr style="border:none;">
+								<td colspan="17" align="center" style="border:none; font-size:14px;">
+									Company Name : Fakir Apparels Ltd.                                
+								</td>
+						</tr>
+				   </table>
+				   <br />
+				<table width="1410" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_header_2" align="left"> 
+					<thead>
+						<tr>
+							<th width="30" >SL</th>
+							<th width="100" >Out date</th>
+							<th width="125" >Gate Out ID</th>
+							<th width="120" >Challan No</th>
+							<th width="100">Gate Pass No</th>
+							<th width="80">Sample Type</th>
+							<th width="100">Item Category</th>
+							<th width="105" >Sent By</th>
+							<th width="120" >Sent to</th>
+                            <th width="140">Description</th>
+							<th width="100">Quantity</th>
+							<th width="80">UOM</th>
+							<th width="80">Out time</th>
+                            <th >Remarks</th>
+						</tr>
+					</thead>
+			   </table> 
+			  <div style="width:1438px; overflow-y: scroll; max-height:500px;" id="scroll_body">
+				<table width="1410" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body_1" align="left">
+					<tbody>
+									</table>
+			 </div>	
+        </fieldset>
+		</div>    
+			

@@ -1,0 +1,82 @@
+<?xml version="1.0" standalone="yes" ?>
+
+<mm_report>
+	<mm_reportname>	ResultsReport1.txt</mm_reportname>
+	<mm_reportdate>03/04/15 12:06:48</mm_reportdate>
+	<mm_reportlocation>\\\192.168.11.252\platform_3rd_version\order\woven_order\requires\</mm_reportlocation>
+	<mm_reportitem>
+		<mm_file>helpers\vmmodel.php</mm_file>
+		<mm_displaystr><![CDATA[ $this->_pagination = new VmPagination($this->_total , $this->_limitStart, $this->_limit , $perRow ); ]]></mm_displaystr>
+		<mm_data mm_rangemin="7300" mm_rangemax="7312" mm_filename="D:\wamp\www\solvent_parts\administrator\components\com_virtuemart\helpers\vmmodel.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>helpers\vmmodel.php</mm_file>
+		<mm_displaystr><![CDATA[ class VmPagination extends JPagination { ]]></mm_displaystr>
+		<mm_data mm_rangemin="17337" mm_rangemax="17349" mm_filename="D:\wamp\www\solvent_parts\administrator\components\com_virtuemart\helpers\vmmodel.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\view.html.php</mm_file>
+		<mm_displaystr><![CDATA[ $this->assignRef('vmPagination', $pagination); ]]></mm_displaystr>
+		<mm_data mm_rangemin="3928" mm_rangemax="3940" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\view.html.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[...floatright display-number"><?php echo $this->vmPagination->getResultsCounter ();?><br/><?php echo...]]></mm_displaystr>
+		<mm_data mm_rangemin="5064" mm_rangemax="5076" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[...();?><br/><?php echo $this->vmPagination->getLimitBox ($this->category->limit_list_step);...]]></mm_displaystr>
+		<mm_data mm_rangemin="5124" mm_rangemax="5136" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <?php echo $this->vmPagination->getPagesLinks (); ?> ]]></mm_displaystr>
+		<mm_data mm_rangemin="5246" mm_rangemax="5258" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <span style="float:right"><?php echo $this->vmPagination->getPagesCounter (); ?></span> ]]></mm_displaystr>
+		<mm_data mm_rangemin="5328" mm_rangemax="5340" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <div class="vm-pagination"><?php echo $this->vmPagination->getPagesLinks (); ?><span...]]></mm_displaystr>
+		<mm_data mm_rangemin="12269" mm_rangemax="12281" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>tmpl\default.php</mm_file>
+		<mm_displaystr><![CDATA[...?><span style="float:right"><?php echo $this->vmPagination->getPagesCounter (); ?></span></div> ]]></mm_displaystr>
+		<mm_data mm_rangemin="12347" mm_rangemax="12359" mm_filename="D:\wamp\www\solvent_parts\components\com_virtuemart\views\category\tmpl\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[...floatleft display-number"><?php echo $this->vmPagination->getResultsCounter ();?><br/><?php echo...]]></mm_displaystr>
+		<mm_data mm_rangemin="5717" mm_rangemax="5729" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[...();?><br/><?php echo $this->vmPagination->getLimitBox (); ?></div> ]]></mm_displaystr>
+		<mm_data mm_rangemin="5777" mm_rangemax="5789" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <?php echo $this->vmPagination->getPagesLinks (); ?> ]]></mm_displaystr>
+		<mm_data mm_rangemin="5867" mm_rangemax="5879" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <span style="float:right"><?php echo $this->vmPagination->getPagesCounter (); ?></span> ]]></mm_displaystr>
+		<mm_data mm_rangemin="5949" mm_rangemax="5961" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[ <div class="vm-pagination"><?php echo $this->vmPagination->getPagesLinks (); ?><span...]]></mm_displaystr>
+		<mm_data mm_rangemin="32574" mm_rangemax="32586" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+	<mm_reportitem>
+		<mm_file>category\default.php</mm_file>
+		<mm_displaystr><![CDATA[...?><span style="float:right"><?php echo $this->vmPagination->getPagesCounter (); ?></span></div> ]]></mm_displaystr>
+		<mm_data mm_rangemin="32652" mm_rangemax="32664" mm_filename="D:\wamp\www\solvent_parts\templates\as002053free-virtuemart\html\com_virtuemart\category\default.php" mm_replaced="false" mm_matchedtextdirty="false" />
+	</mm_reportitem>
+</mm_report>

@@ -1,0 +1,534 @@
+		
+	<div style="width:2170px"> 
+	<fieldset style="width:2170px">
+			<table width="2150" border="0" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="" align="left"> 
+					<tr class="form_caption" style="border:none;">
+						<td colspan="12" align="center" style="border:none;font-size:16px; font-weight:bold" >Date Wise Item Receive Issue Report </td> 
+					</tr>
+					<tr style="border:none;">
+							<td colspan="12" align="center" style="border:none; font-size:14px;">
+								Company Name : Dyes and Chemical QC                                
+							</td>
+					</tr>
+			   </table>
+			   <br />
+			<table width="2150" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" align="left"> 
+				<thead>
+					<tr>
+						<th width="30" >SL</th>
+						<th width="70" >Prod. Id</th>
+						<th width="100" >Trans. Date</th>
+						<th width="130" >Trans. Ref.</th>
+						<th width="100" >Challan No</th>
+						<th width="80">Basis</th>
+                        <th width="80">Purpose</th>
+						<th width="100">Req. No/ Batch NO/ PI/ WO</th>
+                        							<th width="120">Supplier</th>
+                            						                        <th width="80">Category</th>
+						<th width="80">Item Group</th>
+						<th width="80">Item Sub-Group</th>
+                        <th width="50">Item Code</th>
+						<th width="120">Item Description</th>
+													<th width="80">Currency</th>
+							<th width="80">Exchange Rate</th>
+							<th width="80">Actual Rate</th>
+							<th width="80">Receive Qty</th>
+							<th width="80">Actual Amt</th>
+														<th  width="80">Issue Qty</th>
+													<th  width="80">Rate(TK)</th>
+						<th  width="100">Amount(TK)</th>
+						<th  width="110">User</th>
+						<th  width="160">Insert Date</th>
+					</tr>
+				</thead>
+		   </table> 
+		   <br />
+		  <div style="width:2170px; overflow-y: scroll; max-height:250px;" id="scroll_body">
+			<table width="2150" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body" align="left">
+				<tbody>
+									<tr bgcolor="#FFFFFF" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+						<td width="30"><p>1&nbsp;</p></td>
+						<td width="70" align="center"><p>3996&nbsp;</p></td>
+						<td width="100" align="center"><p>01-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-CDR-15-00034&nbsp;</p></td>
+						<td width="100"><p>543285&nbsp;</p></td>
+						<td width="80"><p>Independent&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						Independent&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>A S F FIBRE MILLS LTD .&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Black&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Astrox DB&nbsp;</p></td>
+						 							<td width="80" align="center"><p>Taka&nbsp;</p></td>
+							<td width="80" align="right"><p>1.00&nbsp;</p></td>
+							<td width="80" align="right"><p>45.00</p></td>
+							<td width="80" align="right"><p>20.00</p></td>
+							<td width="80" align="right"><p>900.0000</p></td>
+														<td width="80" align="right"><p>0.00</p></td>
+													<td width="80" align="right"><p>45.00</p></td>
+						<td align="right" width="100"><p>900.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 10:05:24&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+						<td width="30"><p>2&nbsp;</p></td>
+						<td width="70" align="center"><p>4087&nbsp;</p></td>
+						<td width="100" align="center"><p>03-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-CDR-15-00033&nbsp;</p></td>
+						<td width="100"><p>1401&nbsp;</p></td>
+						<td width="80"><p>WO/Booking Based&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-15-00003&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>Mr. Sujan&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Disperse&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Disperse nasim dyes&nbsp;</p></td>
+						 							<td width="80" align="center"><p>USD&nbsp;</p></td>
+							<td width="80" align="right"><p>76.00&nbsp;</p></td>
+							<td width="80" align="right"><p>1.00</p></td>
+							<td width="80" align="right"><p>30.00</p></td>
+							<td width="80" align="right"><p>30.0000</p></td>
+														<td width="80" align="right"><p>0.00</p></td>
+													<td width="80" align="right"><p>76.00</p></td>
+						<td align="right" width="100"><p>2,280.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 09:53:15&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+						<td width="30"><p>3&nbsp;</p></td>
+						<td width="70" align="center"><p>4826&nbsp;</p></td>
+						<td width="100" align="center"><p>04-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DRR-15-00001&nbsp;</p></td>
+						<td width="100"><p>12&nbsp;</p></td>
+						<td width="80"><p>&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						Receive Return&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Item ledger check&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>20.00</p></td>
+													<td width="80" align="right"><p>80.00</p></td>
+						<td align="right" width="100"><p>1,600.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>04-08-2015 12:00:27&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+						<td width="30"><p>4&nbsp;</p></td>
+						<td width="70" align="center"><p>4826&nbsp;</p></td>
+						<td width="100" align="center"><p>04-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00062&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Independent&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						Independent&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Item ledger check&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>690.00</p></td>
+													<td width="80" align="right"><p>79.04</p></td>
+						<td align="right" width="100"><p>54,540.28</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 10:08:03&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+						<td width="30"><p>5&nbsp;</p></td>
+						<td width="70" align="center"><p>5175&nbsp;</p></td>
+						<td width="100" align="center"><p>04-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-CDR-15-00036&nbsp;</p></td>
+						<td width="100"><p>159&nbsp;</p></td>
+						<td width="80"><p>WO/Booking Based&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-15-00013&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>A S F FIBRE MILLS LTD .&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Test&nbsp;</p></td>
+						 							<td width="80" align="center"><p>USD&nbsp;</p></td>
+							<td width="80" align="right"><p>76.00&nbsp;</p></td>
+							<td width="80" align="right"><p>4.00</p></td>
+							<td width="80" align="right"><p>300.00</p></td>
+							<td width="80" align="right"><p>1,200.0000</p></td>
+														<td width="80" align="right"><p>0.00</p></td>
+													<td width="80" align="right"><p>304.00</p></td>
+						<td align="right" width="100"><p>91,200.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 10:35:12&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+						<td width="30"><p>6&nbsp;</p></td>
+						<td width="70" align="center"><p>4087&nbsp;</p></td>
+						<td width="100" align="center"><p>05-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-CDR-15-00031&nbsp;</p></td>
+						<td width="100"><p>14&nbsp;</p></td>
+						<td width="80"><p>WO/Booking Based&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-15-00003&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>Mr. Sujan&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Disperse&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Disperse nasim dyes&nbsp;</p></td>
+						 							<td width="80" align="center"><p>USD&nbsp;</p></td>
+							<td width="80" align="right"><p>76.00&nbsp;</p></td>
+							<td width="80" align="right"><p>1.00</p></td>
+							<td width="80" align="right"><p>100.00</p></td>
+							<td width="80" align="right"><p>100.0000</p></td>
+														<td width="80" align="right"><p>0.00</p></td>
+													<td width="80" align="right"><p>76.00</p></td>
+						<td align="right" width="100"><p>7,600.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 09:33:08&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+						<td width="30"><p>7&nbsp;</p></td>
+						<td width="70" align="center"><p>4826&nbsp;</p></td>
+						<td width="100" align="center"><p>05-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-CDR-15-00032&nbsp;</p></td>
+						<td width="100"><p>140&nbsp;</p></td>
+						<td width="80"><p>Independent&nbsp;</p></td>
+                        <td width="80" ><p>Loan&nbsp;</p></td>
+						<td width="100"><p>
+						Independent&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>4J CHEM CO. LTD&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Item ledger check&nbsp;</p></td>
+						 							<td width="80" align="center"><p>USD&nbsp;</p></td>
+							<td width="80" align="right"><p>76.00&nbsp;</p></td>
+							<td width="80" align="right"><p>2.00</p></td>
+							<td width="80" align="right"><p>100.00</p></td>
+							<td width="80" align="right"><p>200.0000</p></td>
+														<td width="80" align="right"><p>0.00</p></td>
+													<td width="80" align="right"><p>155.04</p></td>
+						<td align="right" width="100"><p>15,504.00</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>05-08-2015 09:36:07&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+						<td width="30"><p>8&nbsp;</p></td>
+						<td width="70" align="center"><p>3996&nbsp;</p></td>
+						<td width="100" align="center"><p>12-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00064&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						FAL-RQSN-15-00013&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Black&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Astrox DB&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>3.00</p></td>
+													<td width="80" align="right"><p>136.86</p></td>
+						<td align="right" width="100"><p>410.58</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>12-08-2015 12:11:28&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+						<td width="30"><p>9&nbsp;</p></td>
+						<td width="70" align="center"><p>4087&nbsp;</p></td>
+						<td width="100" align="center"><p>12-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00064&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						FAL-RQSN-15-00013&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Disperse&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Disperse nasim dyes&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>6.00</p></td>
+													<td width="80" align="right"><p>217.87</p></td>
+						<td align="right" width="100"><p>1,307.20</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>12-08-2015 12:11:28&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+						<td width="30"><p>10&nbsp;</p></td>
+						<td width="70" align="center"><p>3996&nbsp;</p></td>
+						<td width="100" align="center"><p>12-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00065&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						FAL-RQSN-15-00013&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Black&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Astrox DB&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>3.00</p></td>
+													<td width="80" align="right"><p>136.86</p></td>
+						<td align="right" width="100"><p>410.58</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>12-08-2015 12:16:21&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+						<td width="30"><p>11&nbsp;</p></td>
+						<td width="70" align="center"><p>4087&nbsp;</p></td>
+						<td width="100" align="center"><p>12-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00065&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						FAL-RQSN-15-00013&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Disperse&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Disperse nasim dyes&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>6.00</p></td>
+													<td width="80" align="right"><p>217.87</p></td>
+						<td align="right" width="100"><p>1,307.20</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>12-08-2015 12:16:21&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+						<td width="30"><p>12&nbsp;</p></td>
+						<td width="70" align="center"><p>3997&nbsp;</p></td>
+						<td width="100" align="center"><p>13-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00066&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-RQSN-15-00015&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Orange&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Saeed AFC&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>1.60</p></td>
+													<td width="80" align="right"><p>39.37</p></td>
+						<td align="right" width="100"><p>62.99</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>13-08-2015 09:39:49&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+						<td width="30"><p>13&nbsp;</p></td>
+						<td width="70" align="center"><p>4823&nbsp;</p></td>
+						<td width="100" align="center"><p>13-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00066&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-RQSN-15-00015&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Navy dyes nasim&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>1.20</p></td>
+													<td width="80" align="right"><p>151.32</p></td>
+						<td align="right" width="100"><p>181.58</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>13-08-2015 09:39:49&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+						<td width="30"><p>14&nbsp;</p></td>
+						<td width="70" align="center"><p>5024&nbsp;</p></td>
+						<td width="100" align="center"><p>13-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00067&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-RQSN-15-00016&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Orange&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>asdfsadf&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>0.80</p></td>
+													<td width="80" align="right"><p>2.04</p></td>
+						<td align="right" width="100"><p>1.63</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>13-08-2015 10:19:22&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+						<td width="30"><p>15&nbsp;</p></td>
+						<td width="70" align="center"><p>4823&nbsp;</p></td>
+						<td width="100" align="center"><p>13-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00067&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-RQSN-15-00016&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Navy Test&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Navy dyes nasim&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>0.02</p></td>
+													<td width="80" align="right"><p>151.32</p></td>
+						<td align="right" width="100"><p>2.42</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>13-08-2015 10:19:22&nbsp;</p></td>
+					</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+						<td width="30"><p>16&nbsp;</p></td>
+						<td width="70" align="center"><p>3997&nbsp;</p></td>
+						<td width="100" align="center"><p>13-08-2015&nbsp;</p></td>
+						<td width="130"  align="center"><p>OG-DCI-15-00067&nbsp;</p></td>
+						<td width="100"><p>&nbsp;</p></td>
+						<td width="80"><p>Requisition&nbsp;</p></td>
+                        <td width="80" ><p>&nbsp;</p></td>
+						<td width="100"><p>
+						OG-RQSN-15-00016&nbsp;</p></td>
+                        
+						                            <td width="120" ><p>&nbsp;</p></td>
+                                                    <td width="80" ><p>Dyes&nbsp;</p></td>
+						<td width="80" ><p>Orange&nbsp;</p></td>
+						<td width="80" ><p>&nbsp;</p></td>
+                        <td width="50" ><p>&nbsp;</p></td>
+						<td width="120"><p>Saeed AFC&nbsp;</p></td>
+						 							<td width="80" align="center"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p>&nbsp;</p></td>
+							<td width="80" align="right"><p></p></td>
+							<td width="80" align="right"><p>0.00</p></td>
+							<td width="80" align="right"><p>0.0000</p></td>
+														<td width="80" align="right"><p>0.05</p></td>
+													<td width="80" align="right"><p>39.37</p></td>
+						<td align="right" width="100"><p>1.89</p></td>
+						<td width="110"><p>Logic&nbsp;</p></td>
+						<td width="160"><p>13-08-2015 10:19:22&nbsp;</p></td>
+					</tr>
+					   
+				</tbody>
+			</table>
+			<table width="2150" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="report_table_footer" align="left">
+				<tfoot>
+					<tr>
+                    	<th width="30" >&nbsp;</th>
+						<th width="70" >&nbsp;</th>
+						<th width="100" >&nbsp;</th>
+						<th width="130" >&nbsp;</th>
+						<th width="100" >&nbsp;</th>
+						<th width="80">&nbsp;</th>
+                        <th width="80">&nbsp;</th>
+						<th width="100">&nbsp;</th>
+                        
+						                            <th width="100">&nbsp;</th>
+                                                    <th width="80">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+                        <th width="50">&nbsp;</th>
+						<th width="120">&nbsp;</th>
+													<th width="80">&nbsp;</th>
+							<th width="80">&nbsp;</th>
+							<th width="80">Total</th>
+							<th width="80" id="value_total_receive">550.00</th>
+							<th width="80"  id="value_total_order_amt">2,430.00</th>
+														<th  width="80" id="value_total_issue">731.66</th>
+													<th  width="80">&nbsp;</th>
+						<th  width="100" id="value_total_amount">177,310.35</th>
+						<th  width="110">&nbsp;</th>
+						<th  width="160">&nbsp;</th>
+					</tr>
+				</tfoot> 
+			</table>
+		 </div>
+	</fieldset>
+	</div>    
+	

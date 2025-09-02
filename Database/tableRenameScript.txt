@@ -1,0 +1,31 @@
+RENAME TABLE `com_export_lc_attached_sales_contract_info` TO com_export_lc_atch_sc_info;
+
+RENAME TABLE com_export_proceed_realization_details TO com_export_proceed_rlzn_dtls
+
+RENAME TABLE inv_purchase_requisition_dtls_history TO inv_purchase_rqsn_dtls_htry
+
+RENAME TABLE inv_purchase_requisition_mst_history TO inv_purchase_rqsn_mst_htry
+
+RENAME TABLE inv_woven_finish_fabric_issue_dtls TO inv_wvn_finish_fab_iss_dtls
+
+RENAME TABLE ppl_planning_info_entry_plan_details TO ppl_planning_entry_plan_dtls
+
+RENAME TABLE ppl_planning_info_machine_dtls_datewise TO ppl_entry_machine_datewise
+
+RENAME TABLE ppl_yarn_demand_entry_reqsn_item_dtls TO ppl_yarn_demand_reqsn_dtls
+
+RENAME TABLE pro_finish_fabric_receive_entry_dtls TO pro_finish_fabric_rcv_dtls
+
+RENAME TABLE wo_po_accessories_approval_info TO wo_po_trims_approval_info
+
+RENAME TABLE wo_po_embellishment_approval_info TO wo_po_embell_approval
+
+RENAME TABLE sub_fabric_finishing_bill_issue_mst TO sub_finis_bill_iss_mst
+
+RENAME TABLE sub_fabric_finishing_entry_dtls TO sub_fab_finish_dtls
+
+RENAME TABLE variable_settings_inventory_ile_cost_standard TO variable_inv_ile_standard
+
+RENAME TABLE variable_settings_production_excess_cutting_slab TO variable_prod_excess_slab
+
+RENAME TABLE variable_settings_order_tracking TO variable_order_tracking

@@ -1,0 +1,80 @@
+		
+        	<fieldset>
+				<div style="width:1620px" align="left">	
+						<table width="1600" border="1" rules="all"  class="rpt_table" > 
+							<thead>
+                            	<tr> 
+                                    <th width="20">SL</th>
+                                    <th width="130">Company</th>                                    
+                                    <th width="60">Buyer</th>
+                                    <th width="60">Agent</th>
+                                    <th width="80">Style Descr </th> 
+                                    <th width="90">Image</th>
+                                    <th width="70">Prod. Dept</th>
+                                    <th width="70">Offered Qnty</th>
+                                    <th width="60">UOM</th>
+                                    <th width="80">Est. Ship Date</th>
+                                    <th width="70">Status</th>
+                                    <th width="80">Fabric Cost /Dzn</th>
+                                    <th width="80">Trims Cost /Dzn</th>
+                                    <th width="80">Embel. Cost /Dzn</th>
+                                    <th width="80">CM Cost /Dzn</th>
+                                    <th width="80">Other Cost /Dzn</th>
+                                    <th width="80">Total Cost /Dzn</th>
+                                    <th width="80">Cost/Pcs</th>
+                                    <th width="80">Quot/Pcs</th>
+                                    <th width="80">Conf. Price /Pcs</th>
+                                    <th width="">Margin /Pcs</th>                                    
+                                </tr>                            	
+						</thead>
+ 			         </table>
+					<div id="report_div" style="width:1620px; max-height:450px; overflow-y:scroll" >	
+					<table id="report_tbl" width="1600" border="1"  class="rpt_table" rules="all">
+													<tr bgcolor="#E9F3FF" onclick="change_color('tr3_1','#E9F3FF')" id="tr3_1" >
+									<td width="20"> 1 </td>
+									<td width="130" align="left" >Logic Software Ltd</td>	
+									<td width="60" align="left">ZXY</td>
+									<td width="60" align="left"></td>
+									<td width="80" align="left">Round Neck</td> 
+                                                                   
+									<td width="90" align="center" ><img height="30" width="50" src="../../file_upload/quotation_entry_7_29.jpg" /></td>
+                                    
+                                    <td width="70" align="left">Menz</td>
+                                    <td width="70" align="right">30000</td>
+									<td width="60" align="left">Pcs</td> 
+                                    <td width="80" align="left">0000-00-00</td> 
+                                    <td width="70" align="left">N/A</td> 
+                                    <td width="80" align="right">13.864</td> 
+                                    <td width="80" align="right">3.000</td> 
+                                    <td width="80" align="right">2.000</td> 
+                                    <td width="80" align="right">6.000</td> 
+                                    <td width="80" align="right">6.500</td>
+                                    <td width="80" align="right">25.564</td> 
+                                    <td width="80" align="right">2.130</td>
+                                    <td width="80" align="right">1.900</td> 
+                                    <td width="80" align="right">2.200</td> 
+                                    <td width="" align="right">0.836</td> 
+   								</tr>
+                                                  <tfoot>
+                            <tr>
+                                <th colspan="7" align="right"><b>Total</b></th>
+                                <th align="right"><b>30000</b></th>
+                                <th colspan="3"></th>
+                                <th align="right"><b>13.864</b></th>
+                                <th align="right"><b>3.000</b></th>
+                                <th align="right"><b>2.000</b></th>
+                                <th align="right"><b>6.000</b></th>
+                                <th align="right"><b>6.500</b></th>
+                                <th align="right"><b>25.564</b></th>
+                                <th align="right"><b>2.130</b></th>
+                                <th align="right"><b>1.900</b></th>
+                                <th align="right"><b>2.200</b></th>
+                                <th align="right"><b>0.836</b></th>                                                                 
+                            </tr>
+                        </tfoot>    
+                  </table>
+                  </div>						
+              </div>
+ 			</fieldset>	
+        
+		

@@ -1,0 +1,1783 @@
+    <fieldset style="width:1780px;">
+        <table cellpadding="0" cellspacing="0" width="1780">
+            <tr  class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="19" style="font-size:18px"><strong>Order and Color Wise Finish Fabric Stock Report</strong></td>
+            </tr>
+            <tr  class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="19" style="font-size:16px"><strong>Fakir Apparels Ltd.</strong></td>
+            </tr>
+            <tr  class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="19" style="font-size:14px"><strong> From : 23-01-2015</strong></td>
+            </tr>
+        </table>
+        <div align="left"><b>Main Fabric </b></div>
+		<table width="1790" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table">            	
+            <thead>
+                <th width="30">SL</th>
+                <th width="80">Job</th>
+                <th width="100">Buyer</th>
+                <th width="90">Order</th>
+                <th width="100">Style</th> 
+                <th width="100">Body Part</th>
+                <th width="80">Color Type</th>
+                <th width="120">F.Construction</th>
+                <th width="120">F.Composition</th>
+                <th width="45">GSM</th>
+                <th width="40"><p>Fab.Dia</p></th>
+                <th width="75">Ship Date</th>
+                <th width="80">Order Qty(Pcs)</th>
+                <th width="110">Color</th>
+                <th width="80">Req. Qty</th>
+                <th width="80">Total Recv.</th>
+                <th width="80">Recv. Balance</th>
+                <th width="80">Total Issued</th>
+                <th width="80">Stock</th>
+                <th width="50">Cons/Pcs</th>
+                <th width="80">Possible Cut Pcs</th>
+                <th width="">Actual Cut</th>
+            </thead>
+        </table>
+        <div style="width:1810px; max-height:350px; overflow-y:scroll;" id="scroll_body">
+			<table width="1790" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" id="table_body" > 
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr1','#FFFFFF')" id="tr1">
+                    <td width="30">1</td>
+                    <td width="80"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Test-RI</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>10-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4054','FAL-15-00013','8','1','1','5','1','req_qty_main_short')">308.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>308.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1542</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr2','#E9F3FF')" id="tr2">
+                    <td width="30">2</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-1</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>4,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4310','FAL-15-00211','8','1','1','127','1','req_qty_main_short')">833.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>833.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1439</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>50</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr3','#FFFFFF')" id="tr3">
+                    <td width="30">3</td>
+                    <td width="80"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Test-RR</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,500&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4053','FAL-15-00013','8','1','2','5','1','req_qty_main_short')">385.42</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>385.42&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1542</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr4','#E9F3FF')" id="tr4">
+                    <td width="30">4</td>
+                    <td width="80"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Test-RR</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,500&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4053','FAL-15-00013','8','1','7','5','1','req_qty_main_short')">385.42</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>385.42&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1542</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr5','#FFFFFF')" id="tr5">
+                    <td width="30">5</td>
+                    <td width="80"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Test-RE</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>20-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4055','FAL-15-00013','8','1','43','5','1','req_qty_main_short')">462.50</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>462.50&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1542</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr6','#E9F3FF')" id="tr6">
+                    <td width="30">6</td>
+                    <td width="80"><p>94</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">ASRO-2015</div></td>
+                    <td width="100"><p>ASRO-2015</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Pique</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>46</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,560&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4153','FAL-15-00094','8','1','1','53','1','req_qty_main_short')">217.10</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>217.10&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1392</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr7','#FFFFFF')" id="tr7">
+                    <td width="30">7</td>
+                    <td width="80"><p>18</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Planning-1</div></td>
+                    <td width="100"><p>Planning</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4060','FAL-15-00018','8','1','1','9','1','req_qty_main_short')">333.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>512.00</p></td>
+                    <td width="80" align="right"><p>-178.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>512.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>3,072</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr8','#E9F3FF')" id="tr8">
+                    <td width="30">8</td>
+                    <td width="80"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>7,639&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','1','1','38','1','req_qty_main_short')">1,336.83</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>1,336.83&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1698</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr9','#FFFFFF')" id="tr9">
+                    <td width="30">9</td>
+                    <td width="80"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','1','1','39','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>800.00</p></td>
+                    <td width="80" align="right"><p>-800.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>800.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1675</p></td>
+                    <td width="80" align="right"><p>4,775</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr10','#E9F3FF')" id="tr10">
+                    <td width="30">10</td>
+                    <td width="80"><p>95</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">qq</div></td>
+                    <td width="100"><p>www</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>500&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4154','FAL-15-00095','8','1','1','54','1','req_qty_main_short')">83.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>83.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr11','#FFFFFF')" id="tr11">
+                    <td width="30">11</td>
+                    <td width="80"><p>138</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">TH</div></td>
+                    <td width="100"><p>TH</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>AOP</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4207','FAL-15-00138','8','1','1','92','1','req_qty_main_short')">83.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>77.00</p></td>
+                    <td width="80" align="right"><p>6.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>72.00</p></td>
+                    <td width="80" align="right"><p>5.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.0833</p></td>
+                    <td width="80" align="right"><p>924</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr12','#E9F3FF')" id="tr12">
+                    <td width="30">12</td>
+                    <td width="80"><p>174</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">T-8901</div></td>
+                    <td width="100"><p>Fab-0098</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>5,250&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4254','FAL-15-00174','8','1','1','106','1','req_qty_main_short')">1,006.25</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>1,006.25&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1917</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr13','#FFFFFF')" id="tr13">
+                    <td width="30">13</td>
+                    <td width="80"><p>185</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">X</div></td>
+                    <td width="100"><p>ZY</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>500&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4267','FAL-15-00185','8','1','1','113','1','req_qty_main_short')">50.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>10.00</p></td>
+                    <td width="80" align="right"><p>40.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>10.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1000</p></td>
+                    <td width="80" align="right"><p>100</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr14','#E9F3FF')" id="tr14">
+                    <td width="30">14</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-1</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>4,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4310','FAL-15-00211','8','1','1','127','1','req_qty_main_short')">833.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>833.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1242</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>50</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr15','#FFFFFF')" id="tr15">
+                    <td width="30">15</td>
+                    <td width="80"><p>227</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">QC-rr06</div></td>
+                    <td width="100"><p>WQC</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>74</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>5,250&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4340','FAL-15-00227','8','1','1','137','1','req_qty_main_short')">918.75</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>918.75&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1750</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>800</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr16','#E9F3FF')" id="tr16">
+                    <td width="30">16</td>
+                    <td width="80"><p>273</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">2536</div></td>
+                    <td width="100"><p>202120</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,052&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4412','FAL-15-00273','8','1','1','151','1','req_qty_main_short')">59.61</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>59.61&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.0567</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr17','#FFFFFF')" id="tr17">
+                    <td width="30">17</td>
+                    <td width="80"><p>274</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking</div></td>
+                    <td width="100"><p>Booking QC</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>74</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>510&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4413','FAL-15-00274','8','1','1','152','1','req_qty_main_short')">85.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>85.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1455</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr18','#E9F3FF')" id="tr18">
+                    <td width="30">18</td>
+                    <td width="80"><p>138</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">TH</div></td>
+                    <td width="100"><p>TH</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>AOP</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4207','FAL-15-00138','8','1','2','92','1','req_qty_main_short')">83.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>83.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.0833</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr19','#FFFFFF')" id="tr19">
+                    <td width="30">19</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-4</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>24-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4313','FAL-15-00211','8','1','2','130','1','req_qty_main_short')">100.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>100.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1242</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr20','#E9F3FF')" id="tr20">
+                    <td width="30">20</td>
+                    <td width="80"><p>274</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-2</div></td>
+                    <td width="100"><p>Booking QC</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>74</p></td>
+                    <td width="75" align="right"><p>18-03-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,060&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4415','FAL-15-00274','8','1','2','154','1','req_qty_main_short')">408.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>408.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1455</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr21','#FFFFFF')" id="tr21">
+                    <td width="30">21</td>
+                    <td width="80"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>10,200&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','1','7','38','1','req_qty_main_short')">1,731.73</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>1,731.73&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1698</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr22','#E9F3FF')" id="tr22">
+                    <td width="30">22</td>
+                    <td width="80"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','1','7','39','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1675</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr23','#FFFFFF')" id="tr23">
+                    <td width="30">23</td>
+                    <td width="80"><p>274</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-1</div></td>
+                    <td width="100"><p>Booking QC</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>74</p></td>
+                    <td width="75" align="right"><p>10-03-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,040&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4414','FAL-15-00274','8','1','7','153','1','req_qty_main_short')">323.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>323.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1455</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr24','#E9F3FF')" id="tr24">
+                    <td width="30">24</td>
+                    <td width="80"><p>276</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">P-276</div></td>
+                    <td width="100"><p>SUPER</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>27-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4417','FAL-15-00276','8','1','7','157','1','req_qty_main_short')">166.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>166.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr25','#FFFFFF')" id="tr25">
+                    <td width="30">25</td>
+                    <td width="80"><p>47</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Dyeing</div></td>
+                    <td width="100"><p>Dyeing Machine</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,800&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4094','FAL-15-00047','8','1','14','24','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1250</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr26','#E9F3FF')" id="tr26">
+                    <td width="30">26</td>
+                    <td width="80"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,969&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','1','14','38','1','req_qty_main_short')">808.18</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>808.18&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1698</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr27','#FFFFFF')" id="tr27">
+                    <td width="30">27</td>
+                    <td width="80"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','1','14','39','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1675</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr28','#E9F3FF')" id="tr28">
+                    <td width="30">28</td>
+                    <td width="80"><p>18</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Planning-2</div></td>
+                    <td width="100"><p>Planning</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>60</p></td>
+                    <td width="75" align="right"><p>02-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4061','FAL-15-00018','8','1','43','10','1','req_qty_main_short')">500.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>500.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr29','#FFFFFF')" id="tr29">
+                    <td width="30">29</td>
+                    <td width="80"><p>47</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Dyeing</div></td>
+                    <td width="100"><p>Dyeing Machine</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,200&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4094','FAL-15-00047','8','1','43','24','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1417</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr30','#E9F3FF')" id="tr30">
+                    <td width="30">30</td>
+                    <td width="80"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,970&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','1','43','38','1','req_qty_main_short')">972.85</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>972.85&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1698</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr31','#FFFFFF')" id="tr31">
+                    <td width="30">31</td>
+                    <td width="80"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','1','43','39','1','req_qty_main_short')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1675</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr32','#E9F3FF')" id="tr32">
+                    <td width="30">32</td>
+                    <td width="80"><p>185</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">X</div></td>
+                    <td width="100"><p>ZY</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>500&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4267','FAL-15-00185','8','1','43','113','1','req_qty_main_short')">50.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>50.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1000</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr33','#FFFFFF')" id="tr33">
+                    <td width="30">33</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-2</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>27-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4311','FAL-15-00211','8','1','43','128','1','req_qty_main_short')">100.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>100.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1242</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr34','#E9F3FF')" id="tr34">
+                    <td width="30">34</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-3</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>25-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,000&nbsp;</p></td>
+                    <td width="110"><p>GREEN</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4312','FAL-15-00211','8','1','89','129','1','req_qty_main_short')">300.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>300.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1242</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr35','#FFFFFF')" id="tr35">
+                    <td width="30">35</td>
+                    <td width="80"><p>81</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">A-111</div></td>
+                    <td width="100"><p>A-111</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>55</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>ORANGE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4139','FAL-15-00081','8','1','287','44','1','req_qty_main_short')">130.42</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>249.52</p></td>
+                    <td width="80" align="right"><p>-119.10&nbsp;</p></td> 
+                    <td width="80" align="right"><p>10.00</p></td>
+                    <td width="80" align="right"><p>239.52&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1104</p></td>
+                    <td width="80" align="right"><p>2,260</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr36','#E9F3FF')" id="tr36">
+                    <td width="30">36</td>
+                    <td width="80"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Booking-5</div></td>
+                    <td width="100"><p>Booking</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>23-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>ORANGE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4314','FAL-15-00211','8','1','287','131','1','req_qty_main_short')">200.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>200.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1242</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr37','#FFFFFF')" id="tr37">
+                    <td width="30">37</td>
+                    <td width="80"><p>233</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Copy-2</div></td>
+                    <td width="100"><p>Copy</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>100&nbsp;</p></td>
+                    <td width="110"><p>TBA</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4348','FAL-15-00233','8','1','1041','138','1','req_qty_main_short')">10.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>10.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1000</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr38','#E9F3FF')" id="tr38">
+                    <td width="30">38</td>
+                    <td width="80"><p>233</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">Copy-3</div></td>
+                    <td width="100"><p>Copy</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>68</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>TBA</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4349','FAL-15-00233','8','1','1041','138','1','req_qty_main_short')">200.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>200.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1000</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr39','#FFFFFF')" id="tr39">
+                    <td width="30">39</td>
+                    <td width="80"><p>222</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">222</div></td>
+                    <td width="100"><p>AA-1</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>57</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,500&nbsp;</p></td>
+                    <td width="110"><p>ASH</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4335','FAL-15-00222','8','1','3303','135','1','req_qty_main_short')">206.25</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>206.25</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>200.00</p></td>
+                    <td width="80" align="right"><p>6.25&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1375</p></td>
+                    <td width="80" align="right"><p>1,500</p></td>
+                    <td width="" align="right"><p>1,500</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr40','#E9F3FF')" id="tr40">
+                    <td width="30">40</td>
+                    <td width="80"><p>262</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">asro-4</div></td>
+                    <td width="100"><p>asro</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>508&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4391','FAL-15-00262','8','1','2','147','1','req_qty_main_short')">84.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>84.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr41','#FFFFFF')" id="tr41">
+                    <td width="30">41</td>
+                    <td width="80"><p>262</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">asro-4</div></td>
+                    <td width="100"><p>asro</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>508&nbsp;</p></td>
+                    <td width="110"><p>PINK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4391','FAL-15-00262','8','1','3','147','1','req_qty_main_short')">84.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>84.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr42','#E9F3FF')" id="tr42">
+                    <td width="30">42</td>
+                    <td width="80"><p>262</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">asro-4</div></td>
+                    <td width="100"><p>asro</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>508&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4391','FAL-15-00262','8','1','7','147','1','req_qty_main_short')">84.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>84.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr43','#FFFFFF')" id="tr43">
+                    <td width="30">43</td>
+                    <td width="80"><p>262</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">asro-4</div></td>
+                    <td width="100"><p>asro</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>56</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>508&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4391','FAL-15-00262','8','1','14','147','1','req_qty_main_short')">84.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>84.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.1667</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('tr44','#E9F3FF')" id="tr44">
+                    <td width="30">44</td>
+                    <td width="80"><p>185</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">X</div></td>
+                    <td width="100"><p>ZY</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>500&nbsp;</p></td>
+                    <td width="110"><p>GREEN</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4267','FAL-15-00185','8','1','89','114','1','req_qty_main_short')">20.83</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>40.00</p></td>
+                    <td width="80" align="right"><p>-19.17&nbsp;</p></td> 
+                    <td width="80" align="right"><p>40.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.0417</p></td>
+                    <td width="80" align="right"><p>960</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr45','#FFFFFF')" id="tr45">
+                    <td width="30">45</td>
+                    <td width="80"><p>185</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                    <td width="90"><div style="word-break:break-all">X</div></td>
+                    <td width="100"><p>ZY</p></td>
+                    <td width="100"><p>Main Fabric Top</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>180</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>500&nbsp;</p></td>
+                    <td width="110"><p>TARQISH</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4267','FAL-15-00185','8','1','3236','114','1','req_qty_main_short')">20.83</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>20.83&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td>
+                    <td width="50" align="right"><p>0.0417</p></td>
+                    <td width="80" align="right"><p>0</p></td>
+                    <td width="" align="right"><p>0</p></td>
+                </tr>
+                        </table>
+            <table width="1790" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" > 
+                <tfoot>
+                    <th width="30"></th>
+                    <th width="80"></th>
+                    <th width="100"></th>
+                    <th width="90"></th>
+                    <th width="100"></th>
+                    <th width="100"></th>
+                    <th width="80"></th>
+                    <th width="120"></th>
+                    <th width="120"></th>
+                    <th width="45"></th>
+                    <th width="40"></th>
+                    <th width="75" align="right" id=""></th>
+                    <th width="80" align="right" id="">89,632</th>
+                    <th width="110">&nbsp;</th>
+                    <th width="80" align="right">14052.63</th>
+                    <th width="80" align="right">1894.77</th>
+                    <th width="80" align="right">12157.86</th>
+                    <th width="80" align="right">322.00</th>
+                    <th width="80" align="right">1572.77</th>
+                    <th width="50" align="right">6</th>
+                    <th width="80" align="right">13,591</th>
+                    <th width="" align="right">2,400</th>
+                </tfoot>
+            </table> 
+        </div> 
+         </fieldset> 
+         <br/>    
+         <fieldset style="width:155px;">     
+        <div align="left"><b>Other Fabric </b>
+        </div>
+		<table width="1590" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table">            	
+            <thead>
+                <th width="30">SL</th>
+                <th width="90">Job</th>
+                <th width="100">Buyer</th>
+                <th width="80">Order No</th>
+                <th width="100">Style</th> 
+                <th width="100">Body Part</th>
+				<th width="80">Color Type</th>
+                <th width="120">F.Construction</th>
+                <th width="120">F.Composition</th>
+                <th width="45">GSM</th>
+                <th width="40">Fab.Dia</th>
+                <th width="75">Ship Date</th>
+                <th width="80">Order Qty(Pcs)</th>
+                <th width="110">Color</th>
+                <th width="80">Req. Qty</th>
+                <th width="80">Total Recv.</th>
+                <th width="80">Recv. Balance</th>
+                <th width="80">Total Issued</th>
+                <th width="">Stock</th>
+            </thead>
+        </table>
+        <div style="width:1610px; max-height:350px; overflow-y:scroll;" id="scroll_body2">
+			<table width="1590" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" id="table_body2" > 
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother1','#FFFFFF')" id="trother1">
+                    <td width="30">1</td>
+                    <td width="90"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Test-RI</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>220</p></td>
+                    <td width="40"><p>30</p></td>
+                    <td width="75" align="right"><p>10-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4054','FAL-15-00013','8','4','1','','1','req_qty_main_short_other')">58.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>58.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother2','#E9F3FF')" id="trother2">
+                    <td width="30">2</td>
+                    <td width="90"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Booking-1</div></td>
+                    <td width="100"><p>Booking</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4310','FAL-15-00211','8','4','1','','1','req_qty_main_short_other')">166.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>166.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother3','#FFFFFF')" id="trother3">
+                    <td width="30">3</td>
+                    <td width="90"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Test-RR</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>220</p></td>
+                    <td width="40"><p>30</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,500&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4053','FAL-15-00013','8','4','2','','1','req_qty_main_short_other')">72.92</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>491.00</p></td>
+                    <td width="80" align="right"><p>-418.08&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>491.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother4','#E9F3FF')" id="trother4">
+                    <td width="30">4</td>
+                    <td width="90"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Booking-4</div></td>
+                    <td width="100"><p>Booking</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>24-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4313','FAL-15-00211','8','4','2','','1','req_qty_main_short_other')">25.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>25.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother5','#FFFFFF')" id="trother5">
+                    <td width="30">5</td>
+                    <td width="90"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Test-RR</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>220</p></td>
+                    <td width="40"><p>30</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,500&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4053','FAL-15-00013','8','4','7','','1','req_qty_main_short_other')">72.92</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>72.92&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother6','#E9F3FF')" id="trother6">
+                    <td width="30">6</td>
+                    <td width="90"><p>47</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Dyeing</div></td>
+                    <td width="100"><p>Dyeing Machine</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,800&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4094','FAL-15-00047','8','4','14','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother7','#FFFFFF')" id="trother7">
+                    <td width="30">7</td>
+                    <td width="90"><p>13</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Test-RE</div></td>
+                    <td width="100"><p>TNA-Test</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>220</p></td>
+                    <td width="40"><p>30</p></td>
+                    <td width="75" align="right"><p>20-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4055','FAL-15-00013','8','4','43','','1','req_qty_main_short_other')">87.50</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>87.50&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother8','#E9F3FF')" id="trother8">
+                    <td width="30">8</td>
+                    <td width="90"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Booking-2</div></td>
+                    <td width="100"><p>Booking</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>27-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4311','FAL-15-00211','8','4','43','','1','req_qty_main_short_other')">25.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>25.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother9','#FFFFFF')" id="trother9">
+                    <td width="30">9</td>
+                    <td width="90"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Booking-3</div></td>
+                    <td width="100"><p>Booking</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>25-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,000&nbsp;</p></td>
+                    <td width="110"><p>GREEN</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4312','FAL-15-00211','8','4','89','','1','req_qty_main_short_other')">75.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>75.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother10','#E9F3FF')" id="trother10">
+                    <td width="30">10</td>
+                    <td width="90"><p>211</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Booking-5</div></td>
+                    <td width="100"><p>Booking</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>23-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>ORANGE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4314','FAL-15-00211','8','4','287','','1','req_qty_main_short_other')">50.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>50.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother11','#FFFFFF')" id="trother11">
+                    <td width="30">11</td>
+                    <td width="90"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 83% Viscose 14% Spandex 3%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>7,639&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','4','1','','1','req_qty_main_short_other')">636.58</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>636.58&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother12','#E9F3FF')" id="trother12">
+                    <td width="30">12</td>
+                    <td width="90"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 83% Viscose 14% Spandex 3%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>10,200&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','4','7','','1','req_qty_main_short_other')">850.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>850.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother13','#FFFFFF')" id="trother13">
+                    <td width="30">13</td>
+                    <td width="90"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 83% Viscose 14% Spandex 3%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,969&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','4','14','','1','req_qty_main_short_other')">407.17</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>407.17&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother14','#E9F3FF')" id="trother14">
+                    <td width="30">14</td>
+                    <td width="90"><p>74</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">DD</div></td>
+                    <td width="100"><p>T-Shirt</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 83% Viscose 14% Spandex 3%</p></td>
+                    <td width="45"><p>200</p></td>
+                    <td width="40"><p>48</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,970&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4132','FAL-15-00074','8','4','43','','1','req_qty_main_short_other')">486.33</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>486.33&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother15','#FFFFFF')" id="trother15">
+                    <td width="30">15</td>
+                    <td width="90"><p>138</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">TH</div></td>
+                    <td width="100"><p>TH</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>AOP</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>250</p></td>
+                    <td width="40"><p>42</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4207','FAL-15-00138','8','4','1','','1','req_qty_main_short_other')">41.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>20.00</p></td>
+                    <td width="80" align="right"><p>21.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>72.00</p></td>
+                    <td width="" align="right"><p>-52.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother16','#E9F3FF')" id="trother16">
+                    <td width="30">16</td>
+                    <td width="90"><p>138</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">TH</div></td>
+                    <td width="100"><p>TH</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>AOP</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>250</p></td>
+                    <td width="40"><p>42</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,000&nbsp;</p></td>
+                    <td width="110"><p>WHITE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4207','FAL-15-00138','8','4','2','','1','req_qty_main_short_other')">41.67</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>41.67&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother17','#FFFFFF')" id="trother17">
+                    <td width="30">17</td>
+                    <td width="90"><p>47</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Dyeing</div></td>
+                    <td width="100"><p>Dyeing Machine</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>1X1 Rib Lycra</p></td>
+                    <td width="120"><p>Cotton 95% Spandex 5%</p></td>
+                    <td width="45"><p>250</p></td>
+                    <td width="40"><p>62</p></td>
+                    <td width="75" align="right"><p>31-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>3,200&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4094','FAL-15-00047','8','4','43','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother18','#E9F3FF')" id="trother18">
+                    <td width="30">18</td>
+                    <td width="90"><p>94</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">ASRO-2015</div></td>
+                    <td width="100"><p>ASRO-2015</p></td>
+                   
+                    <td width="100"><p>Collar</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>2X2 Rib</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>220</p></td>
+                    <td width="40"><p>44</p></td>
+                    <td width="75" align="right"><p>26-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,560&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4153','FAL-15-00094','8','2','1','','1','req_qty_main_short_other')">97.50</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>97.50&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother19','#FFFFFF')" id="trother19">
+                    <td width="30">19</td>
+                    <td width="90"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                   
+                    <td width="100"><p>Neck Binding</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','75','1','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother20','#E9F3FF')" id="trother20">
+                    <td width="30">20</td>
+                    <td width="90"><p>273</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">2536</div></td>
+                    <td width="100"><p>202120</p></td>
+                   
+                    <td width="100"><p>Binding</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>28</p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>1,052&nbsp;</p></td>
+                    <td width="110"><p>BLACK</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4412','FAL-15-00273','8','13','1','','1','req_qty_main_short_other')">19.29</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>19.29&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother21','#FFFFFF')" id="trother21">
+                    <td width="30">21</td>
+                    <td width="90"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                   
+                    <td width="100"><p>Neck Binding</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>RED</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','75','7','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother22','#E9F3FF')" id="trother22">
+                    <td width="30">22</td>
+                    <td width="90"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                   
+                    <td width="100"><p>Neck Binding</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>BLUE</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','75','14','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother23','#FFFFFF')" id="trother23">
+                    <td width="30">23</td>
+                    <td width="90"><p>75</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Order</div></td>
+                    <td width="100"><p>Order</p></td>
+                   
+                    <td width="100"><p>Neck Binding</p></td>
+                    <td width="80"><p>Solid</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>160</p></td>
+                    <td width="40"><p>76</p></td>
+                    <td width="75" align="right"><p>30-01-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>0&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4133','FAL-15-00075','8','75','43','','1','req_qty_main_short_other')">0.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>0.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#E9F3FF" onClick="change_color('trother24','#E9F3FF')" id="trother24">
+                    <td width="30">24</td>
+                    <td width="90"><p>233</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Copy-2</div></td>
+                    <td width="100"><p>Copy</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>120</p></td>
+                    <td width="40"><p></p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>100&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4348','FAL-15-00233','8','4','43','','1','req_qty_main_short_other')">2.50</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>2.50&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                            <tr bgcolor="#FFFFFF" onClick="change_color('trother25','#FFFFFF')" id="trother25">
+                    <td width="30">25</td>
+                    <td width="90"><p>233</p></td>
+                    <td width="100"><p>Axstores AB</p></td>
+                   
+                    <td width="80"><div style="word-break:break-all">Copy-3</div></td>
+                    <td width="100"><p>Copy</p></td>
+                   
+                    <td width="100"><p>Rib</p></td>
+                    <td width="80"><p>Stripe (Y/D)</p></td>
+                    <td width="120"><p>Single Jersey</p></td>
+                    <td width="120"><p>Cotton 100%</p></td>
+                    <td width="45"><p>120</p></td>
+                    <td width="40"><p></p></td>
+                    <td width="75" align="right"><p>28-02-2015&nbsp;</p></td>
+                    <td width="80" align="right"><p>2,000&nbsp;</p></td>
+                    <td width="110"><p>YELLOW</p></td>
+                    <td width="80" align="right"><p><a href="##" onClick="generate_req_qty_report('4349','FAL-15-00233','8','4','43','','1','req_qty_main_short_other')">50.00</a>&nbsp;</p></td>
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="80" align="right"><p>50.00&nbsp;</p></td> 
+                    <td width="80" align="right"><p>0.00</p></td>
+                    <td width="" align="right"><p>0.00</p></td>
+                </tr>
+                        </table>
+            <table width="1590" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" > 
+                <tfoot>
+                    <th width="30"></th>
+                     <th width="90"></th>
+                    <th width="100"></th>
+                   
+                    <th width="80"></th>
+                    <th width="100"></th>
+                   
+                    <th width="100"></th>
+                    <th width="80">&nbsp;</th>
+                    <th width="120">&nbsp;</th>
+                    <th width="120">&nbsp;</th>
+                    <th width="45">&nbsp;</th>
+                    <th width="40">&nbsp;</th>
+                    <th width="75" align="right" id=""></th>
+                    <th width="80" align="right" id="">54,490</th>
+                    <th width="110">&nbsp;</th>
+                    <th width="80" align="right">3266.04</th>
+                    <th width="80" align="right">511.00</th>
+                    <th width="80" align="right">2755.04</th>
+                    <th width="80" align="right">72</th>
+                    <th width="" align="right">439</th>
+                </tfoot>
+            </table> 
+        </div>   
+    </fieldset>         
+	

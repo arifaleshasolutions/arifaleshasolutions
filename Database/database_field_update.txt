@@ -1,0 +1,61 @@
+==============================by ashraful***11-03-2014=========================================
+ALTER TABLE `lib_trim_costing_temp` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_trim_costing_temp` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_cost_component` CHANGE `inserted_by` `inserted_by` INT( 4 ) NULL DEFAULT NULL COMMENT 'Employee Code'
+ALTER TABLE `lib_cost_component` CHANGE `updated_by` `updated_by` INT( 4 ) NULL DEFAULT NULL COMMENT 'Employee Code'
+ALTER TABLE `lib_capacity_allocation_dtls` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_capacity_allocation_dtls` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_sewing_operation_entry` CHANGE `inserted_by` `inserted_by` INT( 4 ) NULL DEFAULT NULL COMMENT 'Employee Code'
+ALTER TABLE `lib_sewing_operation_entry` CHANGE `updated_by` `updated_by` INT( 4 ) NULL DEFAULT NULL COMMENT 'Employee Code'
+ALTER TABLE `lib_wages_rate_variable` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `lib_wages_rate_variable` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `lib_machine_name` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `lib_machine_name` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `lib_account_journal` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `lib_account_journal` CHANGE `updated_by` `updated_by` INT( 50 ) NOT NULL 
+ALTER TABLE `ac_lib_share_details` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `ac_lib_share_details` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `variable_settings_inventory` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL COMMENT 'Employee Code'
+ALTER TABLE `variable_settings_inventory` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `inv_quot_evalu_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `inv_quot_evalu_mst` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `wo_po_sample_approval_info` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `wo_po_sample_approval_info` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `ac_lib_nominee_details` CHANGE `inserted_by` `inserted_by` INT( 4 ) NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `ac_lib_nominee_details` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `ac_lib_nominee_details` CHANGE `updated_by` `updated_by` BIGINT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `ac_lib_share_details` CHANGE `insert_date` `insert_date` DATETIME NOT NULL 
+ALTER TABLE `ac_lib_share_details` CHANGE `update_date` `update_date` DATETIME NOT NULL 
+ALTER TABLE `lib_report_template` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_report_template` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL 
+ALTER TABLE `lib_country` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `lib_country` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `pro_ex_factory_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `pro_ex_factory_mst` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `sub_finis_bill_iss_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `sub_finis_bill_iss_mst` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `user_priv_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `var_prod_excess_cutting_slab` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `var_prod_excess_cutting_slab` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `wo_sales_target_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `wo_sales_target_mst` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `lib_profit_center` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+ALTER TABLE `lib_profit_center` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0' COMMENT 'Employee Code'
+
+
+======================********=======================*******===============================*****=============================****=============================
+
+ALTER TABLE `bil_knitting_bill_issue_dtls` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `bil_knitting_bill_issue_dtls` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `bil_knitting_bill_issue_mst` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `bil_knitting_bill_issue_mst` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `lib_item_creation` CHANGE `inserted_by` `inserted_by` INT( 4 ) NOT NULL DEFAULT '0'
+ALTER TABLE `lib_item_creation` CHANGE `updated_by` `updated_by` INT( 4 ) NOT NULL DEFAULT '0'
+
+============================for cut and lay entry=ashraful============================================================
+ALTER TABLE `ppl_cut_lay_mst` ADD `entry_time` VARCHAR( 10 ) NOT NULL DEFAULT '0:00' AFTER `entry_date` 
+
+
+=====================================4-22-2014====================================================================
+ALTER TABLE `variable_settings_production` ADD `cutting_input_hcode` VARCHAR( 50 ) NOT NULL AFTER `cutting_update` ,
+ADD `cutting_input` INT NOT NULL AFTER `cutting_input_hcode` 

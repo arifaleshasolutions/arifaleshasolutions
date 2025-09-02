@@ -1,0 +1,866 @@
+    <div> 
+        <table style="width:1670px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" id="table_header_1" > 
+            <thead>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="19" align="center" style="border:none;font-size:16px; font-weight:bold" >Closing Stock</td> 
+                </tr>
+                <tr style="border:none;">
+                    <td colspan="19" align="center" style="border:none; font-size:14px;">
+                       <b>Company Name : Fakir Apparels Ltd.</b>                               
+                    </td>
+                </tr>
+                <tr style="border:none;">
+                    <td colspan="19" align="center" style="border:none;font-size:12px; font-weight:bold">
+                        From : 18-02-2015 To : 18-02-2015                    </td>
+                </tr>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th colspan="7">Description</th>
+                    <th rowspan="2" width="110">Opening Stock</th>
+                    <th colspan="3">Receive</th>
+                    <th colspan="3">Issue</th>
+                    <th rowspan="2" width="100">Closing Stock</th>
+                    <th rowspan="2" width="100">Avg. Rate</th>
+                    <th rowspan="2" width="100">Stock Value</th>
+                    <th rowspan="2" width="60">DOH</th>
+                </tr> 
+                <tr>                         
+                    <th width="60">Prod.ID</th>
+                    <th width="100">Item Category</th>
+                    <th width="100">Item Group</th>
+                    <th width="70">Item Sub-group</th>
+                    <th width="180">Item Description</th>
+                    <th width="70">Item Size</th>
+                    <th width="60">UoM</th>
+                    
+                    <th width="80">Purchase</th>
+                    <th width="80">Issue Return</th> 
+                    <th width="100">Total Received</th>
+                    
+                    <th width="80">Issue</th>
+                    <th width="80">Receive Return</th>
+                    <th width="100">Total Issue</th> 
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:1690px; max-height:350px; overflow-y:scroll;" id="scroll_body"  > 
+        <table style="width:1670px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_body">
+        					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+						<td width="40">1</td>								
+						<td width="60">716</td>                                 
+						<td width="100"><p>Spare Parts & Machinaries</p></td>
+						<td width="100"><p>Sewing machine</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Pegasus M-852-90-6 OverLock</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">6.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">6.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">6.00&nbsp;</td>
+                        <td width="100" align="right">9,285.71&nbsp;</td>
+                        <td width="100" align="right">55,714.29&nbsp;</td>
+						
+						<td width="60" align="center">100</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+						<td width="40">2</td>								
+						<td width="60">3416</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>Strationary</p></td> 
+						<td width="70"><p>St</p></td> 
+						<td width="180"><p>Ball Pen</p></td> 
+						<td width="70"><p>1</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">489.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">489.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">489.00&nbsp;</td>
+                        <td width="100" align="right">238.55&nbsp;</td>
+                        <td width="100" align="right">116,652.00&nbsp;</td>
+						
+						<td width="60" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+						<td width="40">3</td>								
+						<td width="60">3433</td>                                 
+						<td width="100"><p>Electical</p></td>
+						<td width="100"><p>Cable</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Electical Cable</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Mtr</p></td>  
+						<td width="110" align="right">1,670.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">1,670.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">1,670.00&nbsp;</td>
+                        <td width="100" align="right">167.13&nbsp;</td>
+                        <td width="100" align="right">279,098.75&nbsp;</td>
+						
+						<td width="60" align="center">82</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+						<td width="40">4</td>								
+						<td width="60">3434</td>                                 
+						<td width="100"><p>Construction Materials</p></td>
+						<td width="100"><p>Metal</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Metal</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right">1,050.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">1,050.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">1,050.00&nbsp;</td>
+                        <td width="100" align="right">0.00&nbsp;</td>
+                        <td width="100" align="right">0.00&nbsp;</td>
+						
+						<td width="60" align="center">217</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+						<td width="40">5</td>								
+						<td width="60">3446</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Paper</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Tissue</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">2,020.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">2,020.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">2,020.00&nbsp;</td>
+                        <td width="100" align="right">24.08&nbsp;</td>
+                        <td width="100" align="right">48,642.83&nbsp;</td>
+						
+						<td width="60" align="center">1</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+						<td width="40">6</td>								
+						<td width="60">3447</td>                                 
+						<td width="100"><p>Print & Publication</p></td>
+						<td width="100"><p>print and publication</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>paint</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">40.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">40.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">40.00&nbsp;</td>
+                        <td width="100" align="right">160.00&nbsp;</td>
+                        <td width="100" align="right">6,400.00&nbsp;</td>
+						
+						<td width="60" align="center">173</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+						<td width="40">7</td>								
+						<td width="60">3500</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Paper</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>SAeed Paper</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">53.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">53.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">53.00&nbsp;</td>
+                        <td width="100" align="right">471.72&nbsp;</td>
+                        <td width="100" align="right">25,001.42&nbsp;</td>
+						
+						<td width="60" align="center">22</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+						<td width="40">8</td>								
+						<td width="60">3516</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Spare</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>CALCULTOR</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">156.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">156.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">156.00&nbsp;</td>
+                        <td width="100" align="right">1,097.46&nbsp;</td>
+                        <td width="100" align="right">171,203.14&nbsp;</td>
+						
+						<td width="60" align="center">1</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+						<td width="40">9</td>								
+						<td width="60">3517</td>                                 
+						<td width="100"><p>Other Capital Items</p></td>
+						<td width="100"><p>All</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>PEN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">75.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">75.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">75.00&nbsp;</td>
+                        <td width="100" align="right">234.00&nbsp;</td>
+                        <td width="100" align="right">17,550.00&nbsp;</td>
+						
+						<td width="60" align="center">117</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+						<td width="40">10</td>								
+						<td width="60">3608</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Parts</p></td> 
+						<td width="70"><p>S</p></td> 
+						<td width="180"><p>Sp</p></td> 
+						<td width="70"><p>21</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">1.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">1.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">1.00&nbsp;</td>
+                        <td width="100" align="right">538.03&nbsp;</td>
+                        <td width="100" align="right">538.03&nbsp;</td>
+						
+						<td width="60" align="center">1</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+						<td width="40">11</td>								
+						<td width="60">3609</td>                                 
+						<td width="100"><p>ICT</p></td>
+						<td width="100"><p>Monitor</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>21.5 Inch</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">13.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">13.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">13.00&nbsp;</td>
+                        <td width="100" align="right">10,000.00&nbsp;</td>
+                        <td width="100" align="right">130,000.00&nbsp;</td>
+						
+						<td width="60" align="center">29</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+						<td width="40">12</td>								
+						<td width="60">3633</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>Strationary</p></td> 
+						<td width="70"><p>apparel test</p></td> 
+						<td width="180"><p>apparel test  item</p></td> 
+						<td width="70"><p>20x12</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">54.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">54.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">54.00&nbsp;</td>
+                        <td width="100" align="right">396.60&nbsp;</td>
+                        <td width="100" align="right">21,416.22&nbsp;</td>
+						
+						<td width="60" align="center">34</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+						<td width="40">13</td>								
+						<td width="60">3714</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>Fakir fashion logo</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Logo FFL</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">255.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">255.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">255.00&nbsp;</td>
+                        <td width="100" align="right">159.00&nbsp;</td>
+                        <td width="100" align="right">40,544.00&nbsp;</td>
+						
+						<td width="60" align="center">28</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+						<td width="40">14</td>								
+						<td width="60">3715</td>                                 
+						<td width="100"><p>Print & Publication</p></td>
+						<td width="100"><p>logic soft logo</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>hgfjh</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">5.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">5.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">5.00&nbsp;</td>
+                        <td width="100" align="right">156.00&nbsp;</td>
+                        <td width="100" align="right">780.00&nbsp;</td>
+						
+						<td width="60" align="center">29</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+						<td width="40">15</td>								
+						<td width="60">3860</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>test group</p></td> 
+						<td width="70"><p>test sub</p></td> 
+						<td width="180"><p>gidder</p></td> 
+						<td width="70"><p>30x36</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">51.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">51.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">51.00&nbsp;</td>
+                        <td width="100" align="right">2,338.46&nbsp;</td>
+                        <td width="100" align="right">119,261.54&nbsp;</td>
+						
+						<td width="60" align="center">34</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+						<td width="40">16</td>								
+						<td width="60">3863</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p></p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>CALCULATOR</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">111.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">111.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">111.00&nbsp;</td>
+                        <td width="100" align="right">156.00&nbsp;</td>
+                        <td width="100" align="right">17,316.00&nbsp;</td>
+						
+						<td width="60" align="center">34</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+						<td width="40">17</td>								
+						<td width="60">3864</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Iron</p></td> 
+						<td width="70"><p>Iron-</p></td> 
+						<td width="180"><p>Finishing iron</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">50.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">50.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">50.00&nbsp;</td>
+                        <td width="100" align="right">500.00&nbsp;</td>
+                        <td width="100" align="right">25,000.00&nbsp;</td>
+						
+						<td width="60" align="center">71</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+						<td width="40">18</td>								
+						<td width="60">3867</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Cutting Parts</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Hydrolic Hose Pipe</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">20.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">20.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">20.00&nbsp;</td>
+                        <td width="100" align="right">22.00&nbsp;</td>
+                        <td width="100" align="right">440.00&nbsp;</td>
+						
+						<td width="60" align="center">68</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_19','#FFFFFF')" id="tr_19">
+						<td width="40">19</td>								
+						<td width="60">3881</td>                                 
+						<td width="100"><p>Medical</p></td>
+						<td width="100"><p>Napa</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Paracitamol Plus</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">384.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">384.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">384.00&nbsp;</td>
+                        <td width="100" align="right">-1.52&nbsp;</td>
+                        <td width="100" align="right">-585.50&nbsp;</td>
+						
+						<td width="60" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_20','#E9F3FF')" id="tr_20">
+						<td width="40">20</td>								
+						<td width="60">4267</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Belt</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Belt Japan</p></td> 
+						<td width="70"><p>12</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">225.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">225.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">225.00&nbsp;</td>
+                        <td width="100" align="right">5.53&nbsp;</td>
+                        <td width="100" align="right">1,245.00&nbsp;</td>
+						
+						<td width="60" align="center">8</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_21','#FFFFFF')" id="tr_21">
+						<td width="40">21</td>								
+						<td width="60">4284</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Belt</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Belt14</p></td> 
+						<td width="70"><p>14</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">20.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">20.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">20.00&nbsp;</td>
+                        <td width="100" align="right">8.00&nbsp;</td>
+                        <td width="100" align="right">160.00&nbsp;</td>
+						
+						<td width="60" align="center">12</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_22','#E9F3FF')" id="tr_22">
+						<td width="40">22</td>								
+						<td width="60">4285</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>Test</p></td> 
+						<td width="70"><p>test</p></td> 
+						<td width="180"><p>TEst Test Test</p></td> 
+						<td width="70"><p>test</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">330.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">330.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">330.00&nbsp;</td>
+                        <td width="100" align="right">9.32&nbsp;</td>
+                        <td width="100" align="right">3,075.98&nbsp;</td>
+						
+						<td width="60" align="center">10</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_23','#FFFFFF')" id="tr_23">
+						<td width="40">23</td>								
+						<td width="60">4287</td>                                 
+						<td width="100"><p>Stationaries</p></td>
+						<td width="100"><p>House keeping SFT</p></td> 
+						<td width="70"><p>tree</p></td> 
+						<td width="180"><p>tree tree</p></td> 
+						<td width="70"><p>5x5</p></td>
+                        <td width="60" align="center"><p>Km</p></td>  
+						<td width="110" align="right">715.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">715.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">715.00&nbsp;</td>
+                        <td width="100" align="right">20.00&nbsp;</td>
+                        <td width="100" align="right">14,300.00&nbsp;</td>
+						
+						<td width="60" align="center">11</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_24','#E9F3FF')" id="tr_24">
+						<td width="40">24</td>								
+						<td width="60">4288</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Iron</p></td> 
+						<td width="70"><p>try to learn</p></td> 
+						<td width="180"><p>try to learn des</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">280.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">280.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">280.00&nbsp;</td>
+                        <td width="100" align="right">10.00&nbsp;</td>
+                        <td width="100" align="right">2,800.00&nbsp;</td>
+						
+						<td width="60" align="center">11</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_25','#FFFFFF')" id="tr_25">
+						<td width="40">25</td>								
+						<td width="60">4292</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Spare</p></td> 
+						<td width="70"><p>GS</p></td> 
+						<td width="180"><p>GS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">20.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">20.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">20.00&nbsp;</td>
+                        <td width="100" align="right">1.50&nbsp;</td>
+                        <td width="100" align="right">30.00&nbsp;</td>
+						
+						<td width="60" align="center">10</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_26','#E9F3FF')" id="tr_26">
+						<td width="40">26</td>								
+						<td width="60">4299</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Parts</p></td> 
+						<td width="70"><p>r test</p></td> 
+						<td width="180"><p>general test</p></td> 
+						<td width="70"><p>13</p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">3.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">3.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">3.00&nbsp;</td>
+                        <td width="100" align="right">10.00&nbsp;</td>
+                        <td width="100" align="right">30.00&nbsp;</td>
+						
+						<td width="60" align="center">8</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_27','#FFFFFF')" id="tr_27">
+						<td width="40">27</td>								
+						<td width="60">4300</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Needle</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>F/L SP</p></td> 
+						<td width="70"><p>14</p></td>
+                        <td width="60" align="center"><p>Box</p></td>  
+						<td width="110" align="right">130.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">130.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">130.00&nbsp;</td>
+                        <td width="100" align="right">28.08&nbsp;</td>
+                        <td width="100" align="right">3,650.00&nbsp;</td>
+						
+						<td width="60" align="center">9</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_28','#E9F3FF')" id="tr_28">
+						<td width="40">28</td>								
+						<td width="60">4301</td>                                 
+						<td width="100"><p>Spare Parts</p></td>
+						<td width="100"><p>Spot Lifter</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Cane</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">70.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">70.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">70.00&nbsp;</td>
+                        <td width="100" align="right">55.00&nbsp;</td>
+                        <td width="100" align="right">3,850.00&nbsp;</td>
+						
+						<td width="60" align="center">9</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_29','#FFFFFF')" id="tr_29">
+						<td width="40">29</td>								
+						<td width="60">4306</td>                                 
+						<td width="100"><p>ICT</p></td>
+						<td width="100"><p>Pen Drive</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Toshiba Pen Drive</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">0.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">0.00&nbsp;</td>
+                        <td width="100" align="right">1,000.00&nbsp;</td>
+                        <td width="100" align="right">0.00&nbsp;</td>
+						
+						<td width="60" align="center">8</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_30','#E9F3FF')" id="tr_30">
+						<td width="40">30</td>								
+						<td width="60">4307</td>                                 
+						<td width="100"><p>ICT</p></td>
+						<td width="100"><p>Mouse Pad</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Mouse pad rubber</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">10.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">10.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">10.00&nbsp;</td>
+                        <td width="100" align="right">10.00&nbsp;</td>
+                        <td width="100" align="right">100.00&nbsp;</td>
+						
+						<td width="60" align="center">7</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_31','#FFFFFF')" id="tr_31">
+						<td width="40">31</td>								
+						<td width="60">4308</td>                                 
+						<td width="100"><p>ICT</p></td>
+						<td width="100"><p>Mouse Pad</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>Plastic Pad</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">0.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">0.00&nbsp;</td>
+                        <td width="100" align="right">20.00&nbsp;</td>
+                        <td width="100" align="right">0.00&nbsp;</td>
+						
+						<td width="60" align="center">7</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_32','#E9F3FF')" id="tr_32">
+						<td width="40">32</td>								
+						<td width="60">4314</td>                                 
+						<td width="100"><p>ICT</p></td>
+						<td width="100"><p>Pen Drive</p></td> 
+						<td width="70"><p></p></td> 
+						<td width="180"><p>TRANSTAC PEN DRIVE</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right">1,000.00&nbsp;</td>
+						
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">1,000.00&nbsp;</td>
+                        
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="80" align="right">0.00&nbsp;</td>
+						<td width="100" align="right">0.00&nbsp;</td>
+                        
+                        <td width="100" align="right">1,000.00&nbsp;</td>
+                        <td width="100" align="right">15.00&nbsp;</td>
+                        <td width="100" align="right">15,000.00&nbsp;</td>
+						
+						<td width="60" align="center">8</td>
+					</tr>
+                            <tr bgcolor="#CCCCCC" style="font-weight:bold">
+            	
+                <td colspan="8" align="right"><strong>Grand Total</strong></td>
+                <td  align="right">9,306.00</td>
+                <td align="right">0.00</td>
+                <td align="right">0.00</td>
+                <td align="right">9,306.00</td>
+                <td align="right">0.00</td>
+                <td align="right">0.00</td>
+                <td  align="right">0.00</td>
+                <td  align="right">9,306.00</td>
+                <td>&nbsp;</td>
+                <td  align="right">1,119,213.70</td>
+                <td>&nbsp;</td>
+            </tr>
+        </table>
+        </div>  
+        </div> 
+    

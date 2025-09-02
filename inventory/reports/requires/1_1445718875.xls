@@ -1,0 +1,85 @@
+				</table>
+			 </div>
+			<br /><br />
+			 				  <div style="width:1790px;">
+				<table width="1770" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="" align="left"> 
+							<tr class="form_caption" style="border:none;">
+								<td colspan="19" align="center" style="border:none;font-size:16px; font-weight:bold" >Daily Gate Out Report </td> 
+							</tr>
+							<tr style="border:none;">
+								<td colspan="19" align="center" style="border:none; font-size:14px;">
+									Company Name : Dyes and Chemical QC                                
+								</td>
+							</tr>
+					   </table>
+					   <br />
+					<table width="1770" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_header_2" align="left"> 
+						<thead>
+							<tr>
+								<th width="30" >SL</th>
+								<th width="80" >Out date</th>
+								<th width="120">Gate Pass No</th>
+								<th width="120">Sample Type</th>
+								<th width="120">Item Category</th>
+								<th width="150">Description</th>
+								<th width="80">Quantity</th>
+								<th width="60">UOM</th>
+								<th width="100">Sent By</th>
+								<th width="100">Sent to</th>
+								<th width="60">Return able</th>
+                                <th width="70">Est.Return Date</th>
+								<th width="110">Buyer Order</th>
+                                <th width="90">Buyer</th>
+                            	<th width="100">Style</th>
+								<th width="100" >Purpose</th>
+								<th width="80">Out time</th>
+								<th width="100" >Carried By</th>
+								<th>Remarks</th>
+							</tr>
+						</thead>
+				   </table> 
+				  <div style="width:1790px; overflow-y: scroll; max-height:500px;" id="scroll_body" align="left">
+					<table width="1770" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body_1" align="left">
+						<tbody>
+													<tr  bgcolor="#FFFFFF" onClick="change_color('trout_1','#FFFFFF')" id="trout_1">
+                            										<td width="30" align="center"><p>1&nbsp;</p></td>
+                                    								<td width="80"><p>25-10-2015&nbsp;</p></td>
+								<td width="120"><p><a href='#report_details' onClick="fnc_get_pass_print('3','OG-GPE-15-00062');">OG-GPE-15-00062</a> &nbsp;</p></td>
+								<td width="120"><p>PP Sample&nbsp;</p></td>
+								<td width="120"><p>Garments&nbsp;</p></td>
+								<td width="150"><p>sample for approved&nbsp;</p></td>
+								<td width="80" align="right"><p>4&nbsp;</p></td>
+								<td width="60" align="center"><p>Pcs&nbsp;</p></td>
+								<td width="100" align="center"><p>rasel&nbsp;</p></td>
+								<td width="100" align="center"><p>Kamal&nbsp;</p></td>
+								<td width="60" align="center"><p>Yes&nbsp;</p></td>
+                                <td width="70"><p>28-10-2015&nbsp;</p></td>
+								<td width="110"  align="center"><p>7856&nbsp;</p></td>
+                                <td width="90"  align="center"><p>G-Star Raw&nbsp;</p></td>
+                                <td width="100"  align="center"><p>458&nbsp;</p></td>
+								<td width="100" align="center"><p>&nbsp;</p></td>
+								
+								<td width="80" align="center"><p>12:35:47 am&nbsp;</p></td>
+								<td width="100" align="center"><p>&nbsp;</p></td>
+								<td width=""><p>&nbsp;</p></td>
+							</tr>
+							   
+						</tbody>
+						<tfoot>
+							<th colspan="6">Total</th><th>4</th>
+							<th></th><th></th> <th></th> <th></th><th></th> <th></th><th></th>
+                            <th></th> <th></th> <th></th> <th></th> <th></th> <th></th>
+						</tfoot>
+										</table>
+                </div>
+                </div>
+                <br /><br />
+			 				</table>
+                </div>
+                </div>
+                  <br /><br />
+			 				</table>
+                </div>
+                </div>
+       </fieldset>
+			

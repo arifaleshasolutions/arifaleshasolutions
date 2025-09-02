@@ -1,0 +1,996 @@
+<table width='1400'>
+									 <tr>
+										<th colspan='14' align='center'>Dyes and Chemical QC</th>
+									 </tr>
+									 <tr>
+										<th colspan='14' align='center'>From 01-07-2015 To 31-07-2015</th>
+									 </tr>
+								</table>
+								<table class='rpt_table' border='1' rules='all' width='100%'>
+									<thead>
+										<th>SL</th>
+										<th>Main Fabric<br/> Booking No</th>
+										<th>Sample Fabric<br/> Booking No</th>
+										<th>Order Number</th>
+										<th>Buyer Name</th>
+										<th>Order Qnty.</th>
+										<th>Shipment Date</th>
+										<th>Yarn Issue</th>
+										<th>Grey Req<br/> (As per Booking)</th>
+										<th>Grey Knitted</th>
+										<th>Fabric Color</th>
+										<th>Dyeing Qnty</th>
+										<th>Finish Fabric Qnty</th>
+										<th>Issue to Cutting</th>
+									</thead>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>1</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>12345</td>
+											<td>GS</td>
+											<td align='right'>3000</td>
+											<td align='left'>01-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>2</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00159(01-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F963</td>
+													<td>GS</td>
+													<td align='right'>3000</td>
+													<td align='left'>01-07-2015</td><td>0.00<hr/>12.00</td><td bgcolor=''>750.75</td><td>0.00</td><td bgcolor='#FF9BFF'>YELLOW</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>3</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00159(01-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F852</td>
+													<td>GS</td>
+													<td align='right'>3000</td>
+													<td align='left'>01-07-2015</td><td>0.00<hr/>12.00</td><td bgcolor=''>750.75</td><td>0.00</td><td bgcolor='#FF9BFF'>PINK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>4</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00165(06-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5013/1</td>
+													<td>GS</td>
+													<td align='right'>800</td>
+													<td align='left'>01-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>186.67</td><td>0.00</td><td bgcolor='#FF9BFF'>PINK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>5</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>7586</td>
+											<td>GS</td>
+											<td align='right'>2000</td>
+											<td align='left'>01-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>6</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00161(02-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F159</td>
+													<td>GS</td>
+													<td align='right'>2000</td>
+													<td align='left'>02-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>550.00</td><td>0.00</td><td bgcolor='#FF9BFF'>NAVY</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>7</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>EXTENTION QC</td>
+											<td>ALD</td>
+											<td align='right'>390000</td>
+											<td align='left'>05-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>8</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0153</td>
+											<td>WG</td>
+											<td align='right'>20000</td>
+											<td align='left'>05-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>9</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0165</td>
+											<td>GS</td>
+											<td align='right'>50000</td>
+											<td align='left'>05-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>10</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0197</td>
+											<td>TT</td>
+											<td align='right'>30000</td>
+											<td align='left'>05-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>5,000.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>11</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>6543</td>
+											<td>BB</td>
+											<td align='right'>50000</td>
+											<td align='left'>05-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>12</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0152</td>
+											<td>BB</td>
+											<td align='right'>25000</td>
+											<td align='left'>06-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>13</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>3232323</td>
+											<td>WG</td>
+											<td align='right'>6000</td>
+											<td align='left'>09-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>14</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>g 65</td>
+											<td>BB</td>
+											<td align='right'>4000</td>
+											<td align='left'>10-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>15</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0198</td>
+											<td>BB</td>
+											<td align='right'>15000</td>
+											<td align='left'>11-07-2015</td><td>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>16</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>180018</td>
+											<td>WG</td>
+											<td align='right'>5000</td>
+											<td align='left'>12-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>17</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>567567585</td>
+											<td>NKD</td>
+											<td align='right'>4000</td>
+											<td align='left'>15-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>18</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00142(31-May-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>11014999</td>
+													<td>BB</td>
+													<td align='right'>4500</td>
+													<td align='left'>15-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>730.39</td><td>0.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>19</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00163(04-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>HC-701-011</td>
+													<td>BB</td>
+													<td align='right'>3039</td>
+													<td align='left'>15-07-2015</td><td>547.00<hr/>0.00</td><td bgcolor=''>574.15</td><td>547.00</td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>547.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>20</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>O-1</td>
+											<td>NKD</td>
+											<td align='right'>6000</td>
+											<td align='left'>21-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>21</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>1234</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>21-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>22</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>1235</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>21-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>23</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>I-2</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>22-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>24</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00198(09-Aug-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>00012</td>
+													<td>BB</td>
+													<td align='right'>20000</td>
+													<td align='left'>22-07-2015</td><td>0.00<hr/>3,850.00</td><td bgcolor=''>7,700.00</td><td>11,135.00</td><td bgcolor='#FF9BFF'>RED</td><td>1,600.00</td><td>4,500.00</td><td>545.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>25</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>O-1</td>
+											<td>NKD</td>
+											<td align='right'>7000</td>
+											<td align='left'>23-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>26</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00187(01-Aug-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>st-10</td>
+													<td>BB</td>
+													<td align='right'>5000</td>
+													<td align='left'>25-07-2015</td><td>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>1,166.67</td><td>0.00</td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>27</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00164(06-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5012</td>
+													<td>GS</td>
+													<td align='right'>1500</td>
+													<td align='left'>27-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>433.13</td><td>3.33</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>28</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00134(28-May-2015)S</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00131(26-May-2015)M</font><br></td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-SM-15-00015(22-Jun-2015)</font><br></td>
+													<td align='left'>01744</td>
+													<td>BB</td>
+													<td align='right'>5000</td>
+													<td align='left'>28-07-2015</td><td>0.00<hr/>300.00</td><td bgcolor=''>564.24</td><td>70.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>29</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>01744</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>28-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>30</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00141(31-May-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00145(09-Jun-2015)S</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>SN-01</td>
+													<td>BB</td>
+													<td align='right'>6000</td>
+													<td align='left'>28-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>1,206.43</td><td>672.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>PINK</td><td>200.00</td><td>154.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>40.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>31</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>I-1</td>
+											<td>BB</td>
+											<td align='right'>2000</td>
+											<td align='left'>28-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>32</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0110</td>
+											<td>TT</td>
+											<td align='right'>25000</td>
+											<td align='left'>28-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>33</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>1452</td>
+											<td>GS</td>
+											<td align='right'>20000</td>
+											<td align='left'>28-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>34</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00158(01-Jul-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00160(01-Jul-2015)S</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F123</td>
+													<td>GS</td>
+													<td align='right'>2000</td>
+													<td align='left'>29-07-2015</td><td>10.00<hr/>0.00</td><td bgcolor=''>0.00</td><td>0.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>-</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>35</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00160(01-Jul-2015)S</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00158(01-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F456</td>
+													<td>GS</td>
+													<td align='right'>2000</td>
+													<td align='left'>29-07-2015</td><td>20.00<hr/>0.00</td><td bgcolor=''>0.00</td><td>0.00</td><td bgcolor='#FF9BFF'>-</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>36</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00158(01-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F789</td>
+													<td>GS</td>
+													<td align='right'>2000</td>
+													<td align='left'>29-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td><td>0.00</td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>37</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00165(06-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5013</td>
+													<td>GS</td>
+													<td align='right'>1200</td>
+													<td align='left'>29-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>294.00</td><td>0.00</td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>38</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00169(09-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>20011</td>
+													<td>GS</td>
+													<td align='right'>3000</td>
+													<td align='left'>29-07-2015</td><td>0.00<hr/>577.00</td><td bgcolor=''>866.25</td><td>577.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>39</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>157</td>
+											<td>GS</td>
+											<td align='right'>20000</td>
+											<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>40</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00132(26-May-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>MSM 001</td>
+													<td>TT</td>
+													<td align='right'>30000</td>
+													<td align='left'>30-07-2015</td><td>0.00<hr/>0.00<hr/>650.00</td><td bgcolor=''>2,277.45</td><td>0.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>41</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>1000</td>
+											<td>BB</td>
+											<td align='right'>39870</td>
+											<td align='left'>30-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>42</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00156(01-Jul-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00157(01-Jul-2015)S</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>F741</td>
+													<td>GS</td>
+													<td align='right'>5000</td>
+													<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>1,375.00</td><td>1,000.00</td><td bgcolor='#FF9BFF'>SKY</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>-</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>43</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00207(12-Aug-2015)S</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00206(12-Aug-2015)S</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>01915</td>
+													<td>GS</td>
+													<td align='right'>50000</td>
+													<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>22.30</td><td>0.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>44</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>7896</td>
+											<td>GS</td>
+											<td align='right'>2000</td>
+											<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+													<td align='left'>45</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00164(06-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5011</td>
+													<td>GS</td>
+													<td align='right'>3000</td>
+													<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>866.25</td><td>11.67</td><td bgcolor='#FF9BFF'>PINK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>46</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00166(06-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5014</td>
+													<td>GS</td>
+													<td align='right'>500</td>
+													<td align='left'>30-07-2015</td><td>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>91.67</td><td>0.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>47</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>Test Pre-cost</td>
+											<td>GS</td>
+											<td align='right'>1500</td>
+											<td align='left'>30-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>48</td>
+													<td align='left'>No Booking</td>
+													<td align='left'>No Booking</td>
+													<td align='left'>Bud-01</td>
+													<td>BB</td>
+													<td align='right'>10000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td><td>0.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>49</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00062(30-Mar-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00063(30-Mar-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>QVP-01</td>
+													<td>BB</td>
+													<td align='right'>8000</td>
+													<td align='left'>31-07-2015</td><td>110.00<hr/>4,650.44</td><td bgcolor=''>1,246.00</td><td>300.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>50</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>15454564</td>
+											<td>WG</td>
+											<td align='right'>5000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+													<td align='left'>51</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00085(21-Apr-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00087(22-Apr-2015)S</font><br></td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-SM-15-00009(22-Apr-2015)</font><br></td>
+													<td align='left'>NB-01</td>
+													<td>TT</td>
+													<td align='right'>3000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>609.41</td><td>570.56</td><td bgcolor='#FF9BFF'>ROYEL</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>NEVY</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>BLUE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+													<td align='left'>52</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00195(08-Aug-2015)S</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00086(21-Apr-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00254(06-Oct-2015)S</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>NB-02</td>
+													<td>TT</td>
+													<td align='right'>4000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>5.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>487.25</td><td>0.00</td><td bgcolor='#FF9BFF'>ROYEL</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>NEVY</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>-</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>BLUE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>DK B</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>PINK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+											<td align='left'>53</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>BN-0001</td>
+											<td>TT</td>
+											<td align='right'>2000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>54</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00100(09-May-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>B-001</td>
+													<td>TT</td>
+													<td align='right'>2000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>378.95</td><td>40.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>YELLOE</td><td>0.00</td><td>200.00</td><td>81.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>55</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00100(09-May-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>B-002</td>
+													<td>TT</td>
+													<td align='right'>4000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>378.95</td><td>35.00</td><td bgcolor='#FF9BFF'>YELLOE</td><td>0.00</td><td>150.00</td><td>63.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>WHITE</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>56</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>778</td>
+											<td>TT</td>
+											<td align='right'>100</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>57</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>11</td>
+											<td>BB</td>
+											<td align='right'>1000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>58</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>Kab-01</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>59</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>Kab-02</td>
+											<td>BB</td>
+											<td align='right'>15000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>60</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>35453</td>
+											<td>BB</td>
+											<td align='right'>5000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+													<td align='left'>61</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00127(20-May-2015)M</font><br><font style='font-weight:bold' color=';'>OG-Fb-15-00130(23-May-2015)S</font><br></td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-SM-15-00013(23-May-2015)</font><br></td>
+													<td align='left'>111</td>
+													<td>NKD</td>
+													<td align='right'>2000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>200.00</td><td bgcolor=''>405.87</td><td>200.00</td><td bgcolor='#FF9BFF'>RED</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>62</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>101</td>
+											<td>BB</td>
+											<td align='right'>20000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>63</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>S-Q 01</td>
+											<td>BB</td>
+											<td align='right'>6000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>64</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>1234</td>
+											<td>ALD</td>
+											<td align='right'>2000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>65</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>k98978</td>
+											<td>BB</td>
+											<td align='right'>1500</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>66</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>uuu-2</td>
+											<td>BB</td>
+											<td align='right'>1000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>67</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>AS-779</td>
+											<td>GS</td>
+											<td align='right'>5000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+											<td align='left'>68</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0199</td>
+											<td>WG</td>
+											<td align='right'>20000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>69</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>0111</td>
+											<td>NKD</td>
+											<td align='right'>30000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>70</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00175(14-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>3015</td>
+													<td>WG</td>
+													<td align='right'>4000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>1,113.33</td><td>0.00</td><td bgcolor='#FF9BFF'>TBA</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#FFFFFF'>
+													<td align='left'>71</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00175(14-Jul-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>5015</td>
+													<td>WG</td>
+													<td align='right'>4000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>1,113.33</td><td>0.00</td><td bgcolor='#FF9BFF'>TBA</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr bgcolor='#E9F3FF'>
+											<td align='left'>72</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>4015</td>
+											<td>WG</td>
+											<td align='right'>5000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#FFFFFF'>
+											<td align='left'>73</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>No Booking</td>
+											<td align='left'>78541</td>
+											<td>GS</td>
+											<td align='right'>3000</td>
+											<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>0.00</td>
+									<td>0.00</td>
+									<td></td>
+									<td></td>
+									<td></td>
+									<td></td>
+									</tr>
+									<tr bgcolor='#E9F3FF'>
+													<td align='left'>74</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00253(06-Oct-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>578</td>
+													<td>GS</td>
+													<td align='right'>25000</td>
+													<td align='left'>31-07-2015</td><td>0.00<hr/>0.00<hr/>0.00</td><td bgcolor=''>5,293.75</td><td>0.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tfoot>
+								<th></th>
+								<th></th>
+								<th></th>
+								<th></th>
+								<th>Total</th>
+								<th align='right'>1,092,509</th>
+								<th></th>
+								<th align='right'>10,943.44</th>
+								<th align='right'>31,432.92</th>
+								<th align='right'>20,161.56</th>
+								<th></th
+								<th align='right'>1,800.00</th>
+								<th align='right'>5,004.00</th>
+								<th align='right'>1,276.00</th>
+							</tfoot>
+						</table>
+						<br />
+						

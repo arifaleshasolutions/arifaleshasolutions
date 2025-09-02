@@ -1,0 +1,1753 @@
+<br>
+ <fieldset style="width:920px;">
+        	<table cellpadding="0" cellspacing="0" width="900">
+                <tr>
+                   <td align="center" width="100%" colspan="8" class="form_caption" style="font-size:16px;">Fakir Apparels Ltd.</td>
+                </tr>
+                 <tr>
+                   <td align="center" width="100%" colspan="8" class="form_caption"><strong>Sales Forecasting </strong></td>
+                </tr>
+            </table>	
+            <table cellspacing="0" cellpadding="0" border="1" rules="all" width="900" class="rpt_table" >
+                <thead>
+                	<tr>
+                        <th width="40" rowspan="2">SL</th>
+                        <th width="100" rowspan="2">Buyer Name</th>
+                        <th width="100" rowspan="2">Agent Name</th>
+                        <th width="100" rowspan="2">Perticulars</th>
+                                                    	<th width="200" colspan="2"><p>January</p></th>
+                                                <th colspan="2" width="200">Total</th>
+                    <th rowspan="2">Team Leader</th>
+                    </tr>
+                    <tr>
+                    	                            	<th width="90">Quantity</th>
+                                <th width="110">Value</th>
+                                                    <th width="90">Quantity</th>
+                        <th width="110">Value</th>
+                    </tr>
+                </thead>
+            </table>
+			<div style="width:918px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+                <table cellspacing="0" cellpadding="0" border="1" rules="all" width="900" class="rpt_table" id="table_body" >
+					<!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_1','#FFFFFF')" id="tr_1"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">1</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Tom Tailor&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Mr.Shibly</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_1','#FFFFFF')" id="tr_11"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_1','#FFFFFF')" id="tr_12"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">527,934</td>
+                                        <td width="90" align="right">536,878.91</td>
+                                                                    <td align="right" width="90">527,934.00</td>
+                                <td align="right">536,878.91</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_1','#FFFFFF')" id="tr_13"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>527,934</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>536,878.91</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>527,934</b></td>
+                                <td align="right" bgcolor=""><b>536,878.91</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_2','#E9F3FF')" id="tr_2"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">2</td>
+                                <td width="100" rowspan="4" valign="middle"><p>s.Oliver&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_2','#E9F3FF')" id="tr_21"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_2','#E9F3FF')" id="tr_22"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">20,000</td>
+                                        <td width="90" align="right">72,500.00</td>
+                                                                    <td align="right" width="90">20,000.00</td>
+                                <td align="right">72,500.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_2','#E9F3FF')" id="tr_23"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>20,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>72,500.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>20,000</b></td>
+                                <td align="right" bgcolor=""><b>72,500.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_3','#FFFFFF')" id="tr_3"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">3</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Clemens n August&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_3','#FFFFFF')" id="tr_31"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_3','#FFFFFF')" id="tr_32"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">12,100</td>
+                                        <td width="90" align="right">20,950.00</td>
+                                                                    <td align="right" width="90">12,100.00</td>
+                                <td align="right">20,950.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_3','#FFFFFF')" id="tr_33"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>12,100</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>20,950.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>12,100</b></td>
+                                <td align="right" bgcolor=""><b>20,950.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_4','#E9F3FF')" id="tr_4"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">4</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Axstores AB&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_4','#E9F3FF')" id="tr_41"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_4','#E9F3FF')" id="tr_42"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">116,926</td>
+                                        <td width="90" align="right">309,289.00</td>
+                                                                    <td align="right" width="90">116,926.00</td>
+                                <td align="right">309,289.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_4','#E9F3FF')" id="tr_43"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>116,926</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>309,289.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>116,926</b></td>
+                                <td align="right" bgcolor=""><b>309,289.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_5','#FFFFFF')" id="tr_5"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">5</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">35,000</td>
+                                        <td width="110" align="right">9,000,000.00</td>
+                                                                    <td align="right" width="90">35,000</td>
+                                <td align="right" width="110">9,000,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_5','#FFFFFF')" id="tr_51"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_5','#FFFFFF')" id="tr_52"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_5','#FFFFFF')" id="tr_53"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-35,000</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-9,000,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-35,000</b></td>
+                                <td align="right" bgcolor="#f00"><b>-9,000,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_6','#E9F3FF')" id="tr_6"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">6</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Woolworths (H.K.)&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_6','#E9F3FF')" id="tr_61"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_6','#E9F3FF')" id="tr_62"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">1,500</td>
+                                        <td width="90" align="right">2,250.00</td>
+                                                                    <td align="right" width="90">1,500.00</td>
+                                <td align="right">2,250.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_6','#E9F3FF')" id="tr_63"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>1,500</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>2,250.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>1,500</b></td>
+                                <td align="right" bgcolor=""><b>2,250.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_7','#FFFFFF')" id="tr_7"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">7</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Bonita&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Anisur Rahman</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_7','#FFFFFF')" id="tr_71"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_7','#FFFFFF')" id="tr_72"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">6,000</td>
+                                        <td width="90" align="right">11,454.00</td>
+                                                                    <td align="right" width="90">6,000.00</td>
+                                <td align="right">11,454.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_7','#FFFFFF')" id="tr_73"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>6,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>11,454.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>6,000</b></td>
+                                <td align="right" bgcolor=""><b>11,454.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_8','#E9F3FF')" id="tr_8"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">8</td>
+                                <td width="100" rowspan="4" valign="middle"><p>BIZZBEE&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_8','#E9F3FF')" id="tr_81"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_8','#E9F3FF')" id="tr_82"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">71,000</td>
+                                        <td width="90" align="right">117,250.00</td>
+                                                                    <td align="right" width="90">71,000.00</td>
+                                <td align="right">117,250.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_8','#E9F3FF')" id="tr_83"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>71,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>117,250.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>71,000</b></td>
+                                <td align="right" bgcolor=""><b>117,250.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_9','#FFFFFF')" id="tr_9"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">9</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Fakir knitwear Ltd.&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">10</td>
+                                        <td width="110" align="right">20.00</td>
+                                                                    <td align="right" width="90">10</td>
+                                <td align="right" width="110">20.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_9','#FFFFFF')" id="tr_91"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_9','#FFFFFF')" id="tr_92"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_9','#FFFFFF')" id="tr_93"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-10</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-20.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-10</b></td>
+                                <td align="right" bgcolor="#f00"><b>-20.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_10','#E9F3FF')" id="tr_10"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">10</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Fakir knitwear Ltd.&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Clemens n August&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">154,000</td>
+                                        <td width="110" align="right">308,000.00</td>
+                                                                    <td align="right" width="90">154,000</td>
+                                <td align="right" width="110">308,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>Anisur Rahman</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_10','#E9F3FF')" id="tr_101"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_10','#E9F3FF')" id="tr_102"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_10','#E9F3FF')" id="tr_103"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-154,000</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-308,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-154,000</b></td>
+                                <td align="right" bgcolor="#f00"><b>-308,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_11','#FFFFFF')" id="tr_11"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">11</td>
+                                <td width="100" rowspan="4" valign="middle"><p>CHOLOMAN&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_11','#FFFFFF')" id="tr_111"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_11','#FFFFFF')" id="tr_112"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">25,000</td>
+                                        <td width="90" align="right">200,000.00</td>
+                                                                    <td align="right" width="90">25,000.00</td>
+                                <td align="right">200,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_11','#FFFFFF')" id="tr_113"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>25,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>200,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>25,000</b></td>
+                                <td align="right" bgcolor=""><b>200,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_12','#E9F3FF')" id="tr_12"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">12</td>
+                                <td width="100" rowspan="4" valign="middle"><p>XYZ&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_12','#E9F3FF')" id="tr_121"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_12','#E9F3FF')" id="tr_122"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">2,000</td>
+                                        <td width="90" align="right">1,913.40</td>
+                                                                    <td align="right" width="90">2,000.00</td>
+                                <td align="right">1,913.40</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_12','#E9F3FF')" id="tr_123"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>2,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>1,913.40</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>2,000</b></td>
+                                <td align="right" bgcolor=""><b>1,913.40</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_13','#FFFFFF')" id="tr_13"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">13</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Aldi&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Clemens n August&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">5,000</td>
+                                        <td width="110" align="right">25,000.00</td>
+                                                                    <td align="right" width="90">5,000</td>
+                                <td align="right" width="110">25,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>Anisur Rahman</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_13','#FFFFFF')" id="tr_131"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_13','#FFFFFF')" id="tr_132"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_13','#FFFFFF')" id="tr_133"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-5,000</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-25,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-5,000</b></td>
+                                <td align="right" bgcolor="#f00"><b>-25,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_14','#E9F3FF')" id="tr_14"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">14</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Aldi&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_14','#E9F3FF')" id="tr_141"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_14','#E9F3FF')" id="tr_142"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">71,525</td>
+                                        <td width="90" align="right">216,030.00</td>
+                                                                    <td align="right" width="90">71,525.00</td>
+                                <td align="right">216,030.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_14','#E9F3FF')" id="tr_143"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>71,525</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>216,030.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>71,525</b></td>
+                                <td align="right" bgcolor=""><b>216,030.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_15','#FFFFFF')" id="tr_15"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">15</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Mothaer Hossen&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_15','#FFFFFF')" id="tr_151"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_15','#FFFFFF')" id="tr_152"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">56,500</td>
+                                        <td width="90" align="right">235,860.00</td>
+                                                                    <td align="right" width="90">56,500.00</td>
+                                <td align="right">235,860.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_15','#FFFFFF')" id="tr_153"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>56,500</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>235,860.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>56,500</b></td>
+                                <td align="right" bgcolor=""><b>235,860.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_16','#E9F3FF')" id="tr_16"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">16</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Willforce Group&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Ferrari&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_16','#E9F3FF')" id="tr_161"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_16','#E9F3FF')" id="tr_162"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">62,000</td>
+                                        <td width="90" align="right">173,000.00</td>
+                                                                    <td align="right" width="90">62,000.00</td>
+                                <td align="right">173,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_16','#E9F3FF')" id="tr_163"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>62,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>173,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>62,000</b></td>
+                                <td align="right" bgcolor=""><b>173,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_17','#FFFFFF')" id="tr_17"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">17</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Willforce Group&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">20,000</td>
+                                        <td width="110" align="right">50,000.00</td>
+                                                                    <td align="right" width="90">20,000</td>
+                                <td align="right" width="110">50,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_17','#FFFFFF')" id="tr_171"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_17','#FFFFFF')" id="tr_172"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">76,750</td>
+                                        <td width="90" align="right">379,393.45</td>
+                                                                    <td align="right" width="90">76,750.00</td>
+                                <td align="right">379,393.45</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_17','#FFFFFF')" id="tr_173"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>56,750</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>329,393.45</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>56,750</b></td>
+                                <td align="right" bgcolor=""><b>329,393.45</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_18','#E9F3FF')" id="tr_18"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">18</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Willforce Group&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Lack Sarcus&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_18','#E9F3FF')" id="tr_181"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_18','#E9F3FF')" id="tr_182"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">12,000</td>
+                                        <td width="90" align="right">96,000.00</td>
+                                                                    <td align="right" width="90">12,000.00</td>
+                                <td align="right">96,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_18','#E9F3FF')" id="tr_183"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>12,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>96,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>12,000</b></td>
+                                <td align="right" bgcolor=""><b>96,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_19','#FFFFFF')" id="tr_19"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">19</td>
+                                <td width="100" rowspan="4" valign="middle"><p>abc&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">20,000</td>
+                                        <td width="110" align="right">10,650,000.00</td>
+                                                                    <td align="right" width="90">20,000</td>
+                                <td align="right" width="110">10,650,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_19','#FFFFFF')" id="tr_191"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_19','#FFFFFF')" id="tr_192"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_19','#FFFFFF')" id="tr_193"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-20,000</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-10,650,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-20,000</b></td>
+                                <td align="right" bgcolor="#f00"><b>-10,650,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_20','#E9F3FF')" id="tr_20"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">20</td>
+                                <td width="100" rowspan="4" valign="middle"><p>xyz&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_20','#E9F3FF')" id="tr_201"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_20','#E9F3FF')" id="tr_202"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">10,000</td>
+                                        <td width="90" align="right">35,000.00</td>
+                                                                    <td align="right" width="90">10,000.00</td>
+                                <td align="right">35,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_20','#E9F3FF')" id="tr_203"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>10,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>35,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>10,000</b></td>
+                                <td align="right" bgcolor=""><b>35,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_21','#FFFFFF')" id="tr_21"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">21</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Haydar&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Mr.Shibly</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_21','#FFFFFF')" id="tr_211"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_21','#FFFFFF')" id="tr_212"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">11,000</td>
+                                        <td width="90" align="right">50,000.00</td>
+                                                                    <td align="right" width="90">11,000.00</td>
+                                <td align="right">50,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_21','#FFFFFF')" id="tr_213"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>11,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>50,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>11,000</b></td>
+                                <td align="right" bgcolor=""><b>50,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_22','#E9F3FF')" id="tr_22"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">22</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Rana&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Clemens n August&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">20</td>
+                                        <td width="110" align="right">30.00</td>
+                                                                    <td align="right" width="90">20</td>
+                                <td align="right" width="110">30.00</td>
+                           		<td rowspan="4" valign="middle"><p>Aiub baccu</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_22','#E9F3FF')" id="tr_221"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_22','#E9F3FF')" id="tr_222"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_22','#E9F3FF')" id="tr_223"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-20</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-30.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-20</b></td>
+                                <td align="right" bgcolor="#f00"><b>-30.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_23','#FFFFFF')" id="tr_23"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">23</td>
+                                <td width="100" rowspan="4" valign="middle"><p>HOLLISTER&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_23','#FFFFFF')" id="tr_231"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_23','#FFFFFF')" id="tr_232"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">17,900</td>
+                                        <td width="90" align="right">73,771.00</td>
+                                                                    <td align="right" width="90">17,900.00</td>
+                                <td align="right">73,771.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_23','#FFFFFF')" id="tr_233"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>17,900</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>73,771.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>17,900</b></td>
+                                <td align="right" bgcolor=""><b>73,771.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_24','#E9F3FF')" id="tr_24"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">24</td>
+                                <td width="100" rowspan="4" valign="middle"><p>HOLLISTER&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Ferrari&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_24','#E9F3FF')" id="tr_241"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_24','#E9F3FF')" id="tr_242"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">2,000</td>
+                                        <td width="90" align="right">4,000.00</td>
+                                                                    <td align="right" width="90">2,000.00</td>
+                                <td align="right">4,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_24','#E9F3FF')" id="tr_243"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>2,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>4,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>2,000</b></td>
+                                <td align="right" bgcolor=""><b>4,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_25','#FFFFFF')" id="tr_25"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">25</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Sumon&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Aiub baccu</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_25','#FFFFFF')" id="tr_251"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_25','#FFFFFF')" id="tr_252"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">35,000</td>
+                                        <td width="90" align="right">45,000.00</td>
+                                                                    <td align="right" width="90">35,000.00</td>
+                                <td align="right">45,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_25','#FFFFFF')" id="tr_253"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>35,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>45,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>35,000</b></td>
+                                <td align="right" bgcolor=""><b>45,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_26','#E9F3FF')" id="tr_26"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">26</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Levis&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Aiub baccu</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_26','#E9F3FF')" id="tr_261"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_26','#E9F3FF')" id="tr_262"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">5,000</td>
+                                        <td width="90" align="right">9,781.50</td>
+                                                                    <td align="right" width="90">5,000.00</td>
+                                <td align="right">9,781.50</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_26','#E9F3FF')" id="tr_263"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>5,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>9,781.50</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>5,000</b></td>
+                                <td align="right" bgcolor=""><b>9,781.50</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_27','#FFFFFF')" id="tr_27"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">27</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Ferrari&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_27','#FFFFFF')" id="tr_271"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_27','#FFFFFF')" id="tr_272"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">7,000</td>
+                                        <td width="90" align="right">26,000.00</td>
+                                                                    <td align="right" width="90">7,000.00</td>
+                                <td align="right">26,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_27','#FFFFFF')" id="tr_273"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>7,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>26,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>7,000</b></td>
+                                <td align="right" bgcolor=""><b>26,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_28','#E9F3FF')" id="tr_28"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">28</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Ferrari&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Aiub baccu</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_28','#E9F3FF')" id="tr_281"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_28','#E9F3FF')" id="tr_282"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">5,000</td>
+                                        <td width="90" align="right">9,860.00</td>
+                                                                    <td align="right" width="90">5,000.00</td>
+                                <td align="right">9,860.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_28','#E9F3FF')" id="tr_283"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>5,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>9,860.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>5,000</b></td>
+                                <td align="right" bgcolor=""><b>9,860.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_29','#FFFFFF')" id="tr_29"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">29</td>
+                                <td width="100" rowspan="4" valign="middle"><p>FSBN&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_29','#FFFFFF')" id="tr_291"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_29','#FFFFFF')" id="tr_292"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">35,000</td>
+                                        <td width="90" align="right">162,525.50</td>
+                                                                    <td align="right" width="90">35,000.00</td>
+                                <td align="right">162,525.50</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_29','#FFFFFF')" id="tr_293"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>35,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>162,525.50</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>35,000</b></td>
+                                <td align="right" bgcolor=""><b>162,525.50</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_30','#E9F3FF')" id="tr_30"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">30</td>
+                                <td width="100" rowspan="4" valign="middle"><p>FSBN&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_30','#E9F3FF')" id="tr_301"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_30','#E9F3FF')" id="tr_302"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">6,000</td>
+                                        <td width="90" align="right">20,150.00</td>
+                                                                    <td align="right" width="90">6,000.00</td>
+                                <td align="right">20,150.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_30','#E9F3FF')" id="tr_303"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>6,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>20,150.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>6,000</b></td>
+                                <td align="right" bgcolor=""><b>20,150.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_31','#FFFFFF')" id="tr_31"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">31</td>
+                                <td width="100" rowspan="4" valign="middle"><p>A-4-Tech Ltd.&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_31','#FFFFFF')" id="tr_311"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_31','#FFFFFF')" id="tr_312"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">34,500</td>
+                                        <td width="90" align="right">84,750.00</td>
+                                                                    <td align="right" width="90">34,500.00</td>
+                                <td align="right">84,750.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_31','#FFFFFF')" id="tr_313"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>34,500</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>84,750.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>34,500</b></td>
+                                <td align="right" bgcolor=""><b>84,750.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_32','#E9F3FF')" id="tr_32"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">32</td>
+                                <td width="100" rowspan="4" valign="middle"><p>ARK&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_32','#E9F3FF')" id="tr_321"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_32','#E9F3FF')" id="tr_322"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">55,400</td>
+                                        <td width="90" align="right">128,950.00</td>
+                                                                    <td align="right" width="90">55,400.00</td>
+                                <td align="right">128,950.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_32','#E9F3FF')" id="tr_323"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>55,400</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>128,950.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>55,400</b></td>
+                                <td align="right" bgcolor=""><b>128,950.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_33','#FFFFFF')" id="tr_33"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">33</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Lack Sarcus&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_33','#FFFFFF')" id="tr_331"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_33','#FFFFFF')" id="tr_332"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">43,277</td>
+                                        <td width="90" align="right">183,939.00</td>
+                                                                    <td align="right" width="90">43,277.00</td>
+                                <td align="right">183,939.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_33','#FFFFFF')" id="tr_333"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>43,277</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>183,939.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>43,277</b></td>
+                                <td align="right" bgcolor=""><b>183,939.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_34','#E9F3FF')" id="tr_34"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">34</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Lack Sarcus&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Willforce Group&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_34','#E9F3FF')" id="tr_341"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_34','#E9F3FF')" id="tr_342"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">25,000</td>
+                                        <td width="90" align="right">137,500.00</td>
+                                                                    <td align="right" width="90">25,000.00</td>
+                                <td align="right">137,500.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_34','#E9F3FF')" id="tr_343"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>25,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>137,500.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>25,000</b></td>
+                                <td align="right" bgcolor=""><b>137,500.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_35','#FFFFFF')" id="tr_35"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">35</td>
+                                <td width="100" rowspan="4" valign="middle"><p>SPS&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>Anisur Rahman</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_35','#FFFFFF')" id="tr_351"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_35','#FFFFFF')" id="tr_352"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">20,000</td>
+                                        <td width="90" align="right">17,500.00</td>
+                                                                    <td align="right" width="90">20,000.00</td>
+                                <td align="right">17,500.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_35','#FFFFFF')" id="tr_353"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>20,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>17,500.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>20,000</b></td>
+                                <td align="right" bgcolor=""><b>17,500.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_36','#E9F3FF')" id="tr_36"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">36</td>
+                                <td width="100" rowspan="4" valign="middle"><p>G-Star Raw&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>Calzedonia S.P.A&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">28,000</td>
+                                        <td width="110" align="right">23,500,000.00</td>
+                                                                    <td align="right" width="90">28,000</td>
+                                <td align="right" width="110">23,500,000.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_36','#E9F3FF')" id="tr_361"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_36','#E9F3FF')" id="tr_362"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_36','#E9F3FF')" id="tr_363"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor="#f00"><b>-28,000</b></td>
+                                        <td width="90" align="right" bgcolor="#f00"><b>-23,500,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor="#f00"><b>-28,000</b></td>
+                                <td align="right" bgcolor="#f00"><b>-23,500,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_37','#FFFFFF')" id="tr_37"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">37</td>
+                                <td width="100" rowspan="4" valign="middle"><p>G-Star Raw&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_37','#FFFFFF')" id="tr_371"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_37','#FFFFFF')" id="tr_372"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">34,300</td>
+                                        <td width="90" align="right">134,200.00</td>
+                                                                    <td align="right" width="90">34,300.00</td>
+                                <td align="right">134,200.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_37','#FFFFFF')" id="tr_373"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>34,300</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>134,200.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>34,300</b></td>
+                                <td align="right" bgcolor=""><b>134,200.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_38','#E9F3FF')" id="tr_38"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">38</td>
+                                <td width="100" rowspan="4" valign="middle"><p>Levies&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_38','#E9F3FF')" id="tr_381"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_38','#E9F3FF')" id="tr_382"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">5,000</td>
+                                        <td width="90" align="right">25,000.00</td>
+                                                                    <td align="right" width="90">5,000.00</td>
+                                <td align="right">25,000.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#E9F3FF" onClick="change_colors('tr_38','#E9F3FF')" id="tr_383"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>5,000</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>25,000.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>5,000</b></td>
+                                <td align="right" bgcolor=""><b>25,000.00</b></td>
+                            </tr>
+
+
+                            <!-- //Forecast.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_39','#FFFFFF')" id="tr_39"> 
+                                <td width="40" rowspan="4" valign="middle" align="center">39</td>
+                                <td width="100" rowspan="4" valign="middle"><p>New Buyer&nbsp;</p></td>
+                                <td width="100" rowspan="4" valign="middle"><p>&nbsp;</p></td>
+                                <td width="100"><p>Forecast</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="110" align="right">0.00</td>
+                                                                    <td align="right" width="90">0</td>
+                                <td align="right" width="110">0.00</td>
+                           		<td rowspan="4" valign="middle"><p>AKH Hayder</p></td>
+                            </tr>
+
+<!-- //Projection.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_39','#FFFFFF')" id="tr_391"> 
+                               <td width="100"><p>Projection</p></td>
+                                                                        <td width="90" align="right">0</td>
+                                        <td width="90" align="right">0.00</td>
+                                                                    <td align="right" width="90">0.00</td>
+                                <td align="right">0.00</td>
+                            </tr>
+
+
+
+<!-- //Confirm.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_39','#FFFFFF')" id="tr_392"> 
+                               <td width="100"><p>Confirm</p></td>
+                                                                        <td width="90" align="right">4,500</td>
+                                        <td width="90" align="right">11,250.00</td>
+                                                                    <td align="right" width="90">4,500.00</td>
+                                <td align="right">11,250.00</td>
+                            </tr>
+
+<!-- //Variance.......................................................--> 
+                            <tr bgcolor="#FFFFFF" onClick="change_colors('tr_39','#FFFFFF')" id="tr_393"> 
+                               <td width="100"><b>Variance</b></td>
+                                                                        <td width="90" align="right" bgcolor=""><b>4,500</b></td>
+                                        <td width="90" align="right" bgcolor=""><b>11,250.00</b></td>
+                                                                    <td align="right" width="90" bgcolor=""><b>4,500</b></td>
+                                <td align="right" bgcolor=""><b>11,250.00</b></td>
+                            </tr>
+
+
+                                                
+                	<tfoot>
+                    	<tr style="background:#FF9">
+                            <th rowspan="4" colspan="2" align="right">Total</th>
+                            <td colspan="2" align="right"><b>Forecast</b></td>
+							                            <td align="right"><b>262,030</b></td>
+                            <td align="right"><b>43,533,050.00</b></td>
+                                                            
+                           
+                            <td align="right"><b>262,030</b></td>
+                            <td align="right"><b>43,533,050.00</b></td>
+                            <th rowspan="4"></th>
+                        </tr>
+
+                    	<tr>
+                            <th colspan="2">Projection</th>
+                                                        <th align="right">0</th>
+                            <th align="right">0.00</th>
+                                                        <th align="right">0.00</th>
+                            <th align="right">0.00</th>
+                        </tr>
+                        
+                        <tr>
+                            <th colspan="2">Confirm</th>
+                                                        <th align="right">1,417,112</th>
+                            <th align="right">3,531,945.76</th>
+                                                        <th align="right">1,417,112</th>
+                            <th align="right">3,531,945.76</th>
+                        </tr>
+                        
+                    	<tr style="background:#FF9">
+                            <td align="right" colspan="2"><b>Variance(Proj+Conf)-Forecast</b></td>
+                                                        <td align="right" bgcolor=""><b>1,155,082</b></td>
+                            <td align="right" bgcolor="#f00"><b>-40,001,104.24</b></td>
+                                                        <td align="right" bgcolor=""><b>1,155,082</b></td>
+                            <td align="right" bgcolor="#f00"><b>-40,001,104.24</b></td>
+                        </tr>
+                        
+
+                        
+                	</tfoot>    
+				</table>
+			</div>
+                 
+      	</fieldset> 

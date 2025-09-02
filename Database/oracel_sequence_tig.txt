@@ -1,0 +1,192 @@
+
+##########################  Sajjad vi #################################
+
+1. CREATE SEQUENCE nonorder_seq;
+
+
+CREATE OR REPLACE TRIGGER nonorder_bir 
+BEFORE INSERT ON wo_nonord_samboo_msthtry 
+FOR EACH ROW
+
+BEGIN
+  SELECT nonorder_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+2. CREATE SEQUENCE nonorderdtls_seq;
+
+
+CREATE OR REPLACE TRIGGER nonorderdtls_bir 
+BEFORE INSERT ON wo_nonor_sambo_dtl_hstry 
+FOR EACH ROW
+
+BEGIN
+  SELECT nonorderdtls_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+3. CREATE SEQUENCE nonorderyarn_seq;
+
+CREATE OR REPLACE TRIGGER nonorderyarn_bir 
+BEFORE INSERT ON wo_nonord_samyar_dtlhstry 
+FOR EACH ROW
+
+BEGIN
+  SELECT nonorderyarn_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+================ashraful=================================
+
+CREATE SEQUENCE trim_booking_con_seq;
+
+CREATE OR REPLACE TRIGGER LOGICDB.trim_booking_con_tig
+before insert ON LOGICDB.WO_TRIM_BOOK_CON_DTLS_HSTRY for each row
+begin 
+select trim_booking_con_seq.nextval
+into :new.id
+from dual;
+end;
+
+
+
+
+
+
+CREATE SEQUENCE main_fb_seq;
+CREATE OR REPLACE TRIGGER dept_bir 
+BEFORE INSERT ON wo_booking_mst_hstry
+FOR EACH ROW
+BEGIN
+  SELECT main_fb_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+CREATE SEQUENCE main_db_dtls_seq;
+CREATE OR REPLACE TRIGGER dept_bir_dtls 
+BEFORE INSERT ON wo_booking_dtls_hstry 
+FOR EACH ROW
+BEGIN
+  SELECT main_db_dtls_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+CREATE SEQUENCE com_pi_master_seq;
+CREATE OR REPLACE TRIGGER com_pi_master_tig 
+BEFORE INSERT ON com_pi_master_details_history 
+FOR EACH ROW
+BEGIN
+  SELECT com_pi_master_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+CREATE SEQUENCE COM_PI_ITEM_SEQ;
+CREATE OR REPLACE TRIGGER com_pi_item_tig
+before insert on com_pi_item_details_history
+for each row
+begin 
+select COM_PI_ITEM_SEQ.nextval
+into :new.id
+from dual;
+end;
+
+
+
+CREATE SEQUENCE req_mst_seq;
+CREATE OR REPLACE TRIGGER req_mst_tig 
+BEFORE INSERT ON inv_purchase_rqsn_mst_htry 
+FOR EACH ROW
+BEGIN
+  SELECT req_mst_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+CREATE SEQUENCE req_dtls_seq;
+CREATE OR REPLACE TRIGGER req_dtls_tig
+BEFORE INSERT ON inv_purchase_rqsn_dtls_htry 
+FOR EACH ROW
+BEGIN
+  SELECT req_dtls_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+CREATE SEQUENCE inv_issue_master_seq;
+
+CREATE OR REPLACE TRIGGER inv_issue_master_tig 
+BEFORE INSERT ON inv_issue_master_history 
+FOR EACH ROW
+BEGIN
+  SELECT inv_issue_master_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+CREATE SEQUENCE inv_transaction_seq;
+CREATE OR REPLACE TRIGGER inv_transaction_tig 
+BEFORE INSERT ON inv_transaction_history 
+FOR EACH ROW
+BEGIN
+  SELECT inv_transaction_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+CREATE SEQUENCE propotion_dtls_history_seq;
+
+CREATE OR REPLACE TRIGGER propotion_dtls_history_tig 
+BEFORE INSERT ON order_wise_pro_detail_history 
+FOR EACH ROW
+BEGIN
+  SELECT propotion_dtls_history_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+CREATE SEQUENCE non_order_mst_seq;
+
+CREATE OR REPLACE TRIGGER non_order_mst_tig
+BEFORE INSERT ON wo_non_order_info_mst_history 
+FOR EACH ROW
+BEGIN
+  SELECT non_order_mst_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;
+
+
+
+
+CREATE SEQUENCE non_order_dtls_seq;
+
+CREATE OR REPLACE TRIGGER non_order_dtls_tig
+BEFORE INSERT ON wo_non_order_info_dtls_history 
+FOR EACH ROW
+BEGIN
+  SELECT non_order_dtls_seq.NEXTVAL
+  INTO   :new.id
+  FROM   dual;
+END;

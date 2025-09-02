@@ -1,0 +1,90 @@
+[10-Oct-2015 11:00:41] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 11:00:41] PHP Stack trace:
+[10-Oct-2015 11:00:41] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\others.php:0
+[10-Oct-2015 11:00:41] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\others.php:2
+[10-Oct-2015 11:00:41] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 11:00:41] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 13:20:34] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 13:20:34] PHP Stack trace:
+[10-Oct-2015 13:20:34] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:0
+[10-Oct-2015 13:20:34] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:2
+[10-Oct-2015 13:20:34] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 13:20:34] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 13:21:16] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 13:21:16] PHP Stack trace:
+[10-Oct-2015 13:21:16] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:0
+[10-Oct-2015 13:21:16] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:2
+[10-Oct-2015 13:21:16] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 13:21:16] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 13:21:21] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 13:21:21] PHP Stack trace:
+[10-Oct-2015 13:21:21] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:0
+[10-Oct-2015 13:21:21] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\emblishments.php:2
+[10-Oct-2015 13:21:21] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 13:21:21] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 16:38:51] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 16:38:51] PHP Stack trace:
+[10-Oct-2015 16:38:51] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 16:38:51] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 16:38:51] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 16:38:51] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:26:06] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:26:06] PHP Stack trace:
+[10-Oct-2015 17:26:06] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:26:06] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:26:06] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:26:06] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:32:50] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:32:50] PHP Stack trace:
+[10-Oct-2015 17:32:50] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:32:50] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:32:50] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:32:50] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:42:27] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:42:27] PHP Stack trace:
+[10-Oct-2015 17:42:27] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:42:27] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:42:27] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:42:27] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:42:42] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:42:42] PHP Stack trace:
+[10-Oct-2015 17:42:42] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:42:42] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:42:42] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:42:42] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:44:02] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:44:02] PHP Stack trace:
+[10-Oct-2015 17:44:02] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:44:02] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:44:02] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:44:02] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:46:21] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:46:21] PHP Stack trace:
+[10-Oct-2015 17:46:21] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:46:21] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:46:21] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:46:21] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:53:03] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:53:03] PHP Stack trace:
+[10-Oct-2015 17:53:03] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:53:03] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:53:03] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:53:03] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:53:30] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:53:30] PHP Stack trace:
+[10-Oct-2015 17:53:30] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:53:30] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:53:30] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:53:30] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:54:04] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:54:04] PHP Stack trace:
+[10-Oct-2015 17:54:04] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:54:04] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:54:04] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:54:04] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23
+[10-Oct-2015 17:54:33] PHP Notice:  Undefined variable: _SESSION in D:\wamp\www\PLATFORM_3RD_VERSION\includes\common_functions.php on line 8
+[10-Oct-2015 17:54:33] PHP Stack trace:
+[10-Oct-2015 17:54:33] PHP   1. {main}() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:0
+[10-Oct-2015 17:54:33] PHP   2. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\trims.php:2
+[10-Oct-2015 17:54:33] PHP   3. require_once() D:\wamp\www\PLATFORM_3RD_VERSION\order\woven_order\reports.php:7
+[10-Oct-2015 17:54:33] PHP   4. include() D:\wamp\www\PLATFORM_3RD_VERSION\includes\common.php:23

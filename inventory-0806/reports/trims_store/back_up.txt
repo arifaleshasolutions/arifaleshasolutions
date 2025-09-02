@@ -1,0 +1,665 @@
+<?
+
+header('Content-type:text/html; charset=utf-8');
+session_start();
+include('../../../../includes/common.php');
+
+
+$user_id=$_SESSION['logic_erp']['user_id'];
+if( $_SESSION['logic_erp']['user_id'] == "" ) { header("location:login.php"); die; }
+$permission=$_SESSION['page_permission'];
+
+$data=$_REQUEST['data'];
+$action=$_REQUEST['action'];
+
+//---------------------------------------------------- Start---------------------------------------------------------------------------
+$color_library=return_library_array("select id,color_name from lib_color", "id", "color_name");
+$size_library=return_library_array("select id,size_name from lib_size", "id", "size_name");
+$company_library=return_library_array("select id,company_name from lib_company", "id", "company_name");
+$buyer_arr=return_library_array("select id, short_name from lib_buyer",'id','short_name');
+$trim_group= return_library_array("select id, item_name from lib_item_group",'id','item_name');
+
+
+if ($action=="load_drop_down_buyer")
+{
+	//$data=explode('_',$data);
+	echo create_drop_down( "cbo_buyer_id", 150, "select buy.id, buy.buyer_name from lib_buyer buy, lib_buyer_tag_company b where buy.status_active =1 and buy.is_deleted=0 and b.buyer_id=buy.id and b.tag_company='$data' $buyer_cond and buy.id in (select buyer_id from lib_buyer_party_type where party_type in (1,3,21,90)) order by buy.buyer_name","id,buyer_name", 1, "-- Select Buyer --", $selected, "",0);  
+	exit();
+}
+
+if ($action=="style_popup")
+{
+	echo load_html_head_contents("Popup Info","../../../../", 1, 1, $unicode);
+	extract($_REQUEST);
+	$data=explode('_',$data);
+	//print_r ($data); 
+	?>
+	 <script>
+	var selected_id = new Array, selected_name = new Array(); selected_attach_id = new Array();
+	 
+	function toggle( x, origColor ) {
+			var newColor = 'yellow';
+			if ( x.style ) {
+				x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+			}
+		}
+		function check_all_data()
+		{
+			var row_num=$('#list_view tr').length-1;
+			for(var i=1;  i<=row_num;  i++)
+			{
+				$("#tr_"+i).click();
+			}
+			
+		}
+		
+	function js_set_value(id)
+	{
+		var str=id.split("_");
+		toggle( document.getElementById( 'tr_' + str[0] ), '#FFFFFF' );
+		var strdt=str[2];
+		str=str[1];
+	
+		if( jQuery.inArray(  str , selected_id ) == -1 ) {
+			selected_id.push( str );
+			selected_name.push( strdt );
+		}
+		else {
+			for( var i = 0; i < selected_id.length; i++ ) {
+				if( selected_id[i] == str  ) break;
+			}
+			selected_id.splice( i, 1 );
+			selected_name.splice( i,1 );
+		}
+		var id = '';
+		var ddd='';
+		for( var i = 0; i < selected_id.length; i++ ) {
+			id += selected_id[i] + ',';
+			ddd += selected_name[i] + ',';
+		}
+		id = id.substr( 0, id.length - 1 );
+		ddd = ddd.substr( 0, ddd.length - 1 );
+		$('#txt_po_id').val( id );
+		$('#txt_po_val').val( ddd );
+	} 
+		  
+	</script>
+	
+
+ <input type="text" id="txt_po_id" />
+     <input type="text" id="txt_po_val" />
+     <?
+	 if ($data[0]==0) $company_name=""; else $company_name="company_name='$data[0]'";
+	 if ($data[1]==0) $buyer_name=""; else $buyer_name=" and buyer_name='$data[1]'";
+	
+	$sql = "select id,style_ref_no,job_no_prefix_num as job_prefix,SUBSTRING_INDEX(`insert_date`, '-', 1) as year from wo_po_details_master where $company_name $buyer_name"; 
+	echo create_list_view("list_view", "Style Ref. No.,Job No,Year","200,100,100","450","310",0, $sql , "js_set_value", "id,style_ref_no", "", 1, "0", $arr, "style_ref_no,job_prefix,year", "","setFilterGrid('list_view',-1)","0","",1) ;	
+	exit();	 
+	
+}
+
+if ($action=="order_no_popup")
+{
+	echo load_html_head_contents("Popup Info","../../../../", 1, 1, $unicode);
+	extract($_REQUEST);
+	$data=explode('_',$data);
+	//print ($data[1]);
+	?>
+	 <script>
+	var selected_id = new Array, selected_name = new Array(); selected_attach_id = new Array();
+	 
+	function toggle( x, origColor ) {
+			var newColor = 'yellow';
+			if ( x.style ) {
+				x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+			}
+		}
+
+		function check_all_data()
+		{
+			var row_num=$('#list_view tr').length-1;
+			for(var i=1;  i<=row_num;  i++)
+			{
+				$("#tr_"+i).click();
+			}
+			
+		}
+		
+	function js_set_value(id)
+	{ //alert(id);
+		var str=id.split("_");
+		toggle( document.getElementById( 'tr_' + str[0] ), '#FFFFFF' );
+		var strdt=str[2];
+		str=str[1];
+	
+		if( jQuery.inArray(  str , selected_id ) == -1 ) {
+			selected_id.push( str );
+			selected_name.push( strdt );
+		}
+		else {
+			for( var i = 0; i < selected_id.length; i++ ) {
+				if( selected_id[i] == str  ) break;
+			}
+			selected_id.splice( i, 1 );
+			selected_name.splice( i,1 );
+		}
+		var id = '';
+		var ddd='';
+		for( var i = 0; i < selected_id.length; i++ ) {
+			id += selected_id[i] + ',';
+			ddd += selected_name[i] + ',';
+		}
+		id = id.substr( 0, id.length - 1 );
+		ddd = ddd.substr( 0, ddd.length - 1 );
+		$('#txt_po_id').val( id );
+		$('#txt_po_val').val( ddd );
+	} 
+		  
+	</script>
+      <input type="text" id="txt_po_id" />
+     <input type="text" id="txt_po_val" />
+ <?
+	if ($data[0]==0) $company_id=""; else $company_id=" and company_name=$data[0]";
+	if ($data[1]==0) $buyer_id=""; else $buyer_id=" and buyer_name=$data[1]";
+	if ($data[2]==0) $style=""; else $style=" and b.id in($data[2])";
+
+	$sql = "select distinct a.id,a.po_number,b.job_no_prefix_num as job_prefix,SUBSTRING_INDEX(b.insert_date, '-', 1) as year from wo_po_break_down a, wo_po_details_master b where a.job_no_mst=b.job_no $company_name  $buyer_name $style"; 
+	echo create_list_view("list_view", "Order Number,Job No, Year","150,100,50","500","310",0, $sql , "js_set_value", "id,po_number", "", 1, "0", $arr, "po_number,job_prefix,year", "","setFilterGrid('list_view',-1)","0","",1) ;	
+	exit();
+}
+// Item Description wise Search.
+if ($action=="report_generate_des")
+{
+	$process = array( &$_POST );
+	extract(check_magic_quote_gpc( $process )); 
+	
+	$cbo_company=str_replace("'","",$cbo_company_id);
+	$cbo_buyer=str_replace("'","",$cbo_buyer_id);
+	$txt_style=str_replace("'","",$txt_style);
+	//$txt_order_no=str_replace("'","",$txt_order_no);
+	//$txt_order_id=str_replace("'","",$txt_order_no_id);
+	$date_from=str_replace("'","",$txt_date_from);
+	$date_to=str_replace("'","",$txt_date_to);
+	
+	$company_library=return_library_array( "select id,company_name from lib_company", "id", "company_name"  );
+	$buyer_arr = return_library_array( "select id, buyer_name from lib_buyer",'id','buyer_name');
+	$trim_group= return_library_array( "select id, item_name from lib_item_group",'id','item_name');
+	$order_arr = return_library_array( "select id, po_number from wo_po_break_down",'id','po_number');
+	$item_des= return_library_array( "select id, item_description from inv_trims_entry_dtls",'id','item_description');
+	$description_arr =array(); 
+
+foreach($item_des as $row)
+{
+	$description_arr[$row[csf('id')]]['name']=$row[csf('item_description')];
+	
+}
+	ob_start();	
+	?>
+    <div style="width:1330px;"   >
+    
+        <table width="1300" cellspacing="0" cellpadding="0" border="0" rules="all" width="1300" >
+            <tr class="form_caption">
+                <td colspan="18" align="center" style="border:none;font-size:16px; font-weight:bold"> <? echo $report_title; ?></td>
+                  
+            </tr>
+            <tr class="form_caption">
+                <td colspan="18" align="center"><? echo $company_library[$cbo_company]; ?></td>
+            </tr>
+        </table>
+         <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1300" class="rpt_table" >
+            <thead>
+                <th width="40">SL</th>
+                <th width="70">Order No</th>
+                <th width="60">Buyer Name</th>
+                <th width="80">Style</th>
+                <th width="50">RMG Qty.</th>
+                <th width="60">RMG Qty(Dzn)</th>
+				<th width="60">Prod. Id</th>
+                <th width="130">Item Group</th>
+				<th width="150">Descp.</th>
+                <th width="40">UOM</th>
+                <th width="70">Req. Qty</th>
+                <th width="70">Rev. Qty</th>
+                <th width="70">Rev. Value</th>
+                <th width="70">Yet to Rev.</th>
+                <th width="70">Issue Qty.</th>
+                <th width="70">Left Over</th>
+                <th width="40">Rate</th>
+                <th>Left Over Val.</th>
+             
+            </thead>
+        </table>
+<!--      overflow-y:scroll; max-height:300px;font-size:12px; overflow-x:hidden;   <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1350px" class="rpt_table" id="" align="left" ><tr><td colspan="18">&nbsp;</td></tr></table>
+--> <div style="width:1300px; overflow-y:scroll; max-height:350px;font-size:12px; overflow-x:hidden;" id="scroll_body">
+
+        <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1300" class="rpt_table"  id="tbl_header" >
+           <tbody>
+		   <?
+				if ($cbo_buyer==0) $buyer_id=""; else $buyer_id=" and b.buyer_name=$cbo_buyer";
+			
+				//if ($txt_order_no=="") $order_no=""; else $order_no="  and a.po_number in('$txt_order_no')";
+				//echo $order_no;die;
+			//	if($txt_order_id="") $order_no=""; else  $order_no="  and a.id in(".str_replace("'","",$txt_order_id).")";
+				
+				if(str_replace("'","",$txt_order_id)!="") $order_cond=" and a.id in(".str_replace("'","",$txt_order_no_id).")";
+	//else if(str_replace("'","",$txt_order_no)!="") $order_cond=" and a.po_number in(".str_replace("'","",$txt_order_no).")"; 
+    else $order_cond="";
+				 
+				if(str_replace("'","",$txt_style)!="") $style=" and b.id in(".str_replace("'","",$txt_style).")"; else $style="";
+
+				if( $date_from==0 && $date_to==0 ) $pub_date=""; else $pub_date= "  and a.pub_shipment_date between '".change_date_format($date_from,'yyyy-mm-dd')."' and '".change_date_format($date_to,'yyyy-mm-dd')."'";
+			$i=1;
+						
+				$receive_qty_array=array();
+				//$rate_qty_recv=array();
+				$receive_prod_array=array();
+				$issue_qty_array=array();
+				$description_array=array();
+				//$rate_qty_issue=array();
+				$left_over=0;
+				
+				 $sql_re="select
+				a.po_number,
+				a.pub_shipment_date,
+				a.po_quantity,
+				b.style_ref_no,
+				b.buyer_name,
+				p.item_group_id,
+				t.transaction_type,
+				t.transaction_date,
+				o.entry_form ,
+				r.recv_number,
+				r.challan_no,
+				p.item_description,
+				p.id as prod_id,
+				
+				CASE WHEN o.entry_form =24 and  t.transaction_type=1 THEN  o.quantity ELSE 0 END AS receive_qty, 
+				CASE WHEN o.entry_form =25 and  t.transaction_type=2 THEN  o.quantity ELSE 0 END AS issue_qty
+				
+				from
+						wo_po_break_down a,wo_po_details_master b, inv_transaction t,order_wise_pro_details o, product_details_master p,inv_receive_master r
+				where 
+						a.job_no_mst=b.job_no and o.po_breakdown_id=a.id and t.id=o.trans_id and o.entry_form in(24,25) and t.transaction_type in(1,2)  and r.id=t.mst_id and t.prod_id=p.id and  b.company_name=$cbo_company
+						  $buyer_id $style $order_cond $pub_date 
+				group by a.po_number,p.item_group_id,p.item_description
+				order by a.po_number,p.item_group_id";
+				
+				echo $sql_re;
+				
+				
+				//$receive_qty_data=sql_select("select b.po_breakdown_id,c.id as prod_id,c.item_description, a.item_group_id,b.quantity as quantity,a.rate from inv_trims_entry_dtls a , order_wise_pro_details b,product_details_master c where a.trans_id=b.trans_id and b.trans_type=1 and b.entry_form=24 and a.prod_id=c.id and c.id=b.prod_id and a.status_active=1 and b.is_deleted=0 and b.status_active=1 and b.is_deleted=0 $order_cond  group by c.item_description,a.item_group_id");
+				//echo "select b.po_breakdown_id,c.id as prod_id,c.item_description, a.item_group_id,b.quantity as quantity,a.rate from inv_trims_entry_dtls a , order_wise_pro_details b,product_details_master c where a.trans_id=b.trans_id and b.trans_type=1 and b.entry_form=24 and a.prod_id=c.id and c.id=b.prod_id and a.status_active=1 and b.is_deleted=0 and b.status_active=1 and b.is_deleted=0 $order_cond ";
+				
+				/*foreach($receive_qty_data as $row)
+				{
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][receive_qty]=$row[csf('quantity')];
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][rate]=$row[csf('rate')];
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][product]=$row[csf('prod_id')];
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][description]=$row[csf('item_description')];
+					$total_recv_value=0;
+				}*/
+				//var_dump($receive_qty_array[1276]);
+				
+				
+				//$issue_qty_data=sql_select("select b.po_breakdown_id,a.item_description, a.item_group_id,b.quantity as quantity , a.rate from inv_trims_issue_dtls a , order_wise_pro_details b where a.trans_id=b.trans_id and b.trans_type=2 and b.entry_form=25 and a.status_active=1 and b.is_deleted=0 and b.status_active=1 and b.is_deleted=0 ");
+				/*foreach($issue_qty_data as $row)
+				{
+					$issue_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][issue_qty]=$row[csf('quantity')];
+					$issue_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][rate]=$row[csf('rate')];
+					//$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][value]+=$row[csf('rate')];
+					$descrp=$issue_qty_array[$row[csf('item_description')]];
+				}*/
+								
+				/*$sql="
+				Select id,buyer_name,job_no_prefix_num,job_no,style_ref_no,po_id,po_number,po_quantity,trim_group as trim_group,description,brand_sup_ref,req_qnty,cons_uom,rate 
+				from (
+				select  d.id as id,
+				a.job_no_prefix_num,
+				a.job_no,
+				a.company_name,
+				b.pub_shipment_date,
+				
+				b.po_quantity,
+				c.id as wo_pre_cost_trim_cost_dtls,
+				d.cons,
+				e.costing_per,
+				a.buyer_name,
+				a.style_ref_no,
+				b.id as po_id,
+				b.po_number,
+				c.trim_group,
+				c.description,
+				c.brand_sup_ref,
+				CASE e.costing_per WHEN 1 
+				THEN round(((d.cons/12)*b.plan_cut),4) WHEN 2 
+				THEN round(((d.cons/1)*b.plan_cut),4)  WHEN 3 
+				THEN round(((d.cons/24)*b.plan_cut),4) WHEN 4 
+				THEN round(((d.cons/36)*b.plan_cut),4) WHEN 5 
+				THEN round(((d.cons/48)*b.plan_cut),4) ELSE 0 END as req_qnty,
+				cc.order_uom as cons_uom,
+				
+				round((c.rate),8) as rate 
+				from wo_po_details_master a, 
+				wo_po_break_down b ,
+				wo_pre_cost_mst e,
+				wo_pre_cost_trim_cost_dtls c,
+				lib_item_group cc, 
+				wo_pre_cost_trim_co_cons_dtls d 
+				
+				where a.job_no=b.job_no_mst and  
+				a.job_no=c.job_no and 
+				a.job_no=e.job_no and  
+				a.job_no=d.job_no and 
+				c.id=d.wo_pre_cost_trim_cost_dtls_id and 
+				b.id=d.po_break_down_id and 
+				cc.id=c.trim_group and  
+				a.company_name=$cbo_company 
+				$buyer_id 
+				$pub_date 
+				$order_no 
+				$style  
+				group by d.id 
+				order by b.id
+				) m  
+				where  company_name=$cbo_company $pub_date  
+				group by po_id,trim_group,description
+				order by  po_id,trim_group";*/
+				//echo $sql;
+				
+				$sl=1; $i=1; $k=0;
+				$total_left_value=0;
+				$total_rec_value=0;$left_val=0;$total_left=0;
+				$order_id_array=array();
+				$nameArray=sql_select( $sql_re );
+				foreach ($nameArray as $selectResult)
+				{
+					
+					if ($i%2==0)  
+						$bgcolor="#E9F3FF";
+					else
+						$bgcolor="#FFFFFF";
+				?> 
+					<tr bgcolor="<? echo $bgcolor; ?>"  onclick="change_color('tr_<? echo $i; ?>','<? echo $bgcolor; ?>')" id="tr_<? echo $i; ?>">
+                         <?
+					if (!in_array($selectResult[csf('po_number')],$order_id_array) )
+						{
+							$k++;
+				 	   ?><td width="40"> <? echo $k;?> </td>
+						<td width="70"> <? echo $selectResult[csf('po_number')];?></td>
+						<td width="60"><? echo $buyer_arr[$selectResult[csf('buyer_name')]];?></td>
+						<td width="80"><? echo $selectResult[csf('style_ref_no')];?></td>
+						<td width="50" align="right"> <? echo number_format($selectResult[csf('po_quantity')]);?> &nbsp;</td>
+                        <? 
+						$order_id_array[]=$selectResult[csf('po_number')];
+						
+						}
+						else
+						{
+						?>
+						<td width="40"> <? // echo $i;?> </td>
+						<td width="70"> <? //echo $order_arr[$selectResult[csf('po_id')]];?></td>
+						<td width="60"><? //echo $buyer_arr[$selectResult[csf('buyer_name')]];?></td>
+						<td width="80"><? //echo $selectResult[csf('style_ref_no')];?></td>
+						<td width="50" align="right"> <? //echo $selectResult[csf('po_quantity')];?> </td>	
+						<?
+						
+                        } 
+					?>
+						<td width="60" align="right"><? echo number_format($selectResult[csf('po_quantity')]/12,0);?> &nbsp;</td>
+						<td width="60" title="Prod. Id" align="center"><? echo $selectResult[csf('prod_id')] ; //$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][product]; //$receive_prod_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][prod_id]; ?></td>
+						<td width="130" align="left"><? echo $trim_group[$selectResult[csf('item_group_id')]]; ?></td>
+						<td width="150" title="Item Description" align="center"> <? echo $selectResult[csf('item_description')]; //$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][description]; ?></td>
+						<td width="40" align="center"><? echo  $unit_of_measurement[$selectResult[csf('cons_uom')]]; ?></td>
+						<td width="70" title="Req. Qty" align="right"><? echo number_format($selectResult[csf('req_qnty')],4); ?> &nbsp;</td>
+						<td width="70"  align="right" title="Received Qty"><? echo $selectResult[csf('receive_qty')];//number_format($receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty],4); ?>  &nbsp;</td>
+						<td width="70" title="<? echo "Rate: ".$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; ?>" align="right"> <? $rec_value= $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]* $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; echo $rec_value; ?>   &nbsp;</td>
+						<td width="70" title="yet" align="right"> <? $yet_recv=$selectResult[csf('req_qnty')]-$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]; echo number_format($yet_recv,4); ?> &nbsp;</td>
+						<td width="70" align="right">
+						<? echo $selectResult[csf('issue_qty')];//number_format($issue_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][issue_qty],4); ?> &nbsp;  
+						</td>
+						<td width="70" title="Left Over"><? $left_over=$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]-$issue_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][issue_qty]; echo number_format($left_over); ?> &nbsp;</td>
+						<td width="40" title="Rate" align="right" > <? echo  number_format($rate=$rec_value/$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty],4); ?> &nbsp;</td>
+						<td title="Left Over Value" align="right"> <?  $total_left=$left_over*$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; echo  number_format($total_left,4); $left_val+=$total_left;  ?> &nbsp; </td>
+					</tr>
+				  <?
+				$i++;
+				 
+				 $total_rec=$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]* $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate];
+				 $total_rec_value+=$total_rec;
+			}
+			?>     
+           <tr>
+               <td colspan="12" align="right"><b> Sum </b></td>
+               <td align="right"><b><?  echo number_format($total_rec_value,4); ?></b> &nbsp;</td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td align="right"> <b> Sum </b></td>
+               <td align="right"><b><? echo number_format($left_val,4); ?></b>&nbsp;</td>
+           </tr>    
+        </tbody>
+    </table>
+  
+<?
+    
+}
+?>
+ 
+   </div>
+  </div>
+<?
+if ($action=="report_generate")
+{
+	$process = array( &$_POST );
+	extract(check_magic_quote_gpc( $process )); 
+	$cbo_company=str_replace("'","",$cbo_company_id);
+	$cbo_buyer=str_replace("'","",$cbo_buyer_id);
+	//$txt_style_id=str_replace("'","",$txt_style);
+	$txt_style=str_replace("'","",$txt_style);
+
+	//$txt_style=str_replace("'","",$txt_style);
+	$txt_order_no=str_replace("'","",$txt_order_no);
+	$txt_order_id=str_replace("'","",$txt_order_no_id);
+	$date_from=str_replace("'","",$txt_date_from);
+	$date_to=str_replace("'","",$txt_date_to);
+
+	$company_library=return_library_array( "select id,company_name from lib_company", "id", "company_name"  );
+	$buyer_arr = return_library_array( "select id, buyer_name from lib_buyer",'id','buyer_name');
+	$trim_group= return_library_array( "select id, item_name from lib_item_group",'id','item_name');
+	$order_arr = return_library_array( "select id, po_number from wo_po_break_down",'id','po_number');
+	//print_r( $order_arr);die;
+	ob_start();	
+	?>
+    <fieldset style="width:1330px;">
+        <table width="1320">
+            <tr class="form_caption">
+                <td colspan="15" align="center" style="border:none;font-size:16px; font-weight:bold"> <? echo $report_title; ?></td>
+            </tr>
+            <tr class="form_caption">
+                <td colspan="15" align="center"><? echo $company_library[$cbo_company]; ?></td>
+            </tr>
+        </table>
+         <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1320" class="rpt_table" >
+            <thead>
+                <th width="40">SL</th>
+                <th width="100">Order No</th>
+                <th width="80">Buyer Name</th>
+                <th width="80">Style</th>
+                <th width="80">RMG Qty</th>
+                <th width="80">RMG Qty(Dzn)</th>
+                <th width="200">Item Group</th>
+                <th width="40">UOM</th>
+                <th width="80">Req. Qty</th>
+                <th width="80">Rev. Qty</th>
+                <th width="80">Rev. Value</th>
+                <th width="80">Yet to Rev.</th>
+                <th width="80">Issue Qty.</th>
+                <th width="80">Left Over</th>
+                <th width="40">Rate</th>
+                <th width="100">Left Over Val.</th>
+            </thead>
+        </table>
+        <div style="width:1320px; verflow-y:hidden; max-height:300px;font-size:12px; overflow-x:hidden;" id="scroll_body">
+        <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1320px" class="rpt_table" id="tbl_issue_status" >
+           <tbody>
+		   <?
+				// if ($cbo_company==0) $cbo_company1=""; else $cbo_company1="  company_name=$cbo_company";
+				if ($cbo_buyer==0) $buyer_id=""; else $buyer_id=" and buyer_name=$cbo_buyer";
+				if ($txt_order_no=="") $order_no=""; else $order_no="  and FIND_IN_SET(po_number,'$txt_order_no')";
+				if($txt_order_id="") $order_cond=""; else  $order_cond="  and FIND_IN_SET(b.id,$txt_order_id)"; 
+				//if ($txt_style_id=="") $style=""; else $style="  and  FIND_IN_SET( style_ref_no,'$txt_style_id' )";
+				if(str_replace("'","",$txt_style)!="") $style=" and a.id in(".str_replace("'","",$txt_style).")"; else $style="";
+
+				if( $date_from==0 && $date_to==0 ) $pub_date=""; else $pub_date= "  and pub_shipment_date between '".change_date_format($date_from,'yyyy-mm-dd')."' and '".change_date_format($date_to,'yyyy-mm-dd')."'";
+				
+			$i=1;
+				$receive_qty_array=array();
+				$issue_qty_array=array();
+				$left_over=0;
+				$receive_qty_data=sql_select("select b.po_breakdown_id, a.item_group_id,sum(b.quantity) as quantity , a.rate  from inv_trims_entry_dtls a , order_wise_pro_details b where a.trans_id=b.trans_id and b.trans_type=1 and b.entry_form=24 and a.status_active=1 and b.is_deleted=0 and b.status_active=1 and b.is_deleted=0 group by b.po_breakdown_id, a.item_group_id");
+				foreach($receive_qty_data as $row)
+				{
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][receive_qty]=$row[csf('quantity')];
+					$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][rate]=$row[csf('rate')];
+					//$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][value]+=$row[csf('rate')];
+					$total_recv_value=0;
+				}
+				
+				$issue_qty_data=sql_select("select b.po_breakdown_id, a.item_group_id,sum(b.quantity) as quantity , a.rate from inv_trims_issue_dtls a , order_wise_pro_details b where a.trans_id=b.trans_id and b.trans_type=2 and b.entry_form=25 and a.status_active=1 and b.is_deleted=0 and b.status_active=1 and b.is_deleted=0 group by b.po_breakdown_id, a.item_group_id");
+				foreach($issue_qty_data as $row)
+				{
+					$issue_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][issue_qty]=$row[csf('quantity')];
+					$issue_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][rate]=$row[csf('rate')];
+					//$receive_qty_array[$row[csf('po_breakdown_id')]][$row[csf('item_group_id')]][value]+=$row[csf('rate')];
+				}
+								
+				$sql="
+				Select id,buyer_name,job_no_prefix_num,job_no,style_ref_no,po_id,po_number,po_quantity,trim_group as trim_group,description,brand_sup_ref,req_qnty,cons_uom,rate 
+				from (
+				select  d.id as id,
+				a.job_no_prefix_num,
+				a.job_no,
+				a.company_name,
+				b.pub_shipment_date,
+				
+				b.po_quantity,
+				c.id as wo_pre_cost_trim_cost_dtls,
+				d.cons,
+				e.costing_per,
+				a.buyer_name,
+				a.style_ref_no,
+				b.id as po_id,
+				b.po_number,
+				c.trim_group,
+				c.description,
+				c.brand_sup_ref,
+				CASE e.costing_per WHEN 1 
+				THEN round(((d.cons/12)*b.plan_cut),4) WHEN 2 
+				THEN round(((d.cons/1)*b.plan_cut),4)  WHEN 3 
+				THEN round(((d.cons/24)*b.plan_cut),4) WHEN 4 
+				THEN round(((d.cons/36)*b.plan_cut),4) WHEN 5 
+				THEN round(((d.cons/48)*b.plan_cut),4) ELSE 0 END as req_qnty,
+				cc.order_uom as cons_uom,
+				
+				round((c.rate),8) as rate 
+				from wo_po_details_master a, 
+				wo_po_break_down b ,
+				wo_pre_cost_mst e,
+				wo_pre_cost_trim_cost_dtls c,
+				lib_item_group cc, 
+				wo_pre_cost_trim_co_cons_dtls d 
+				
+				where a.job_no=b.job_no_mst and  
+				a.job_no=c.job_no and 
+				a.job_no=e.job_no and  
+				a.job_no=d.job_no and 
+				c.id=d.wo_pre_cost_trim_cost_dtls_id and 
+				b.id=d.po_break_down_id and 
+				cc.id=c.trim_group and  
+				a.company_name=$cbo_company 
+				$buyer_id 
+				$pub_date 
+				$order_no 
+				$style  
+				group by d.id 
+				order by b.id
+				) m  
+				where  company_name=$cbo_company $pub_date  
+				group by po_id,trim_group 
+				order by  po_id,trim_group";
+				//echo $sql;
+			
+				$sl=1; $i=1; $k=0;
+				$total_left_value=0;
+				$total_rec_value=0;$left_val=0;$total_left=0;
+				$order_id_array=array();
+				$nameArray=sql_select( $sql );
+				foreach ($nameArray as $selectResult)
+				{
+					if ($i%2==0)  
+						$bgcolor="#E9F3FF";
+					else
+						$bgcolor="#FFFFFF";
+				?> 
+					<tr bgcolor="<? echo $bgcolor; ?>"  onclick="change_color('tr_<? echo $i; ?>','<? echo $bgcolor; ?>')" id="tr_<? echo $i; ?>">
+						
+                         <?
+					if (!in_array($selectResult[csf('po_number')],$order_id_array) )
+					{ $k++;
+				  ?>	<td width="40"> <? echo $k;?> </td>
+						<td width="100" align="center"> <? echo $order_arr[$selectResult[csf('po_id')]];?></td>
+						<td width="80" align="center"><? echo $buyer_arr[$selectResult[csf('buyer_name')]];?></td>
+						<td width="80" align="center"><? echo $selectResult[csf('style_ref_no')];?></td>
+						<td width="80" align="right"> <? echo number_format($selectResult[csf('po_quantity')]);?> &nbsp;</td>
+                        <? 
+						$order_id_array[]=$selectResult[csf('po_number')];
+						}
+						else
+						{
+						?>
+						<td width="40"> <? // echo $i;?> </td>
+						<td width="100"> <? //echo $order_arr[$selectResult[csf('po_id')]];?></td>
+						<td width="80"><? //echo $buyer_arr[$selectResult[csf('buyer_name')]];?></td>
+						<td width="80"><? //echo $selectResult[csf('style_ref_no')];?></td>
+						<td width="80" align="right"> <? //echo $selectResult[csf('po_quantity')];?> </td>	
+						<?
+                        }
+                        					
+					?>
+						<td width="80" align="right"><? echo number_format($selectResult[csf('po_quantity')]/12,0); ?> &nbsp;</td>
+						<td width="200" align="left"><? echo $trim_group[$selectResult[csf('trim_group')]]; ?></td>
+						<td width="40" align="center"> <? echo $unit_of_measurement[$selectResult[csf('cons_uom')]];   ?></td>
+						<td width="80" title="Req. Qnty" align="right"><? echo number_format($selectResult[csf('req_qnty')],4); //$total_req+=$selectResult[csf('req_qnty')];?> &nbsp;</td>
+						<td width="80"  align="right"><? echo $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]; ?>  &nbsp;</td>
+						<td width="80" title="<? echo "Rate: ".$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; ?>" align="right"> <? $rec_value= $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]* $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; echo number_format($rec_value,4); ?> &nbsp;  </td>
+						<td width="80" title="yet" align="right"> <? $yet_recv=$selectResult[csf('req_qnty')]-$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]; echo number_format($yet_recv,4); ?> &nbsp;</td>
+						<td width="80" align="right">
+						<? echo number_format($issue_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][issue_qty],4); ?>  
+						</td>
+						<td width="80" title="Left Over" align="right"><? $left_over=$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]-$issue_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][issue_qty]; echo number_format($left_over,4); ?> &nbsp;</td>
+						<td width="40" title="Rate" align="right" ><? echo number_format($rec_value/$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty],4); ?> &nbsp;</td>
+						<td width="100" title="Left Over Value" align="right"> <?  $total_left=$left_over*$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate]; echo  number_format($total_left,4); $left_val+=$total_left;  ?> &nbsp; </td>
+					</tr>
+				  <?
+				 $i++;
+				 
+				 $total_rec=$receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][receive_qty]* $receive_qty_array[$selectResult[csf('po_id')]][$selectResult[csf('trim_group')]][rate];
+				 $total_rec_value+=$total_rec;
+			}
+			?>     
+           <tr>
+               <td colspan="10" align="right"><b> Sum </b> </td>
+               <td align="right"> <b><?  echo number_format($total_rec_value,4); ?> </b> &nbsp;</td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td align="right"> <b> Sum </b></td>
+               <td align="right" > <b><? echo number_format($left_val,4); ?> </b> &nbsp;</td>
+           </tr>    
+        </tbody>
+    </table>
+    </div>
+    </fieldset>
+<?
+}
+?>

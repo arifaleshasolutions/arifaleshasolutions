@@ -1,0 +1,95 @@
+		<fieldset style="width:1910px">
+			<table cellpadding="0" cellspacing="0" width="1810">
+				<tr  class="form_caption" style="border:none;">
+				   <td align="center" width="100%" colspan="20" style="font-size:18px"><strong>Order Wise Grey Fabrics Stock Report</strong></td>
+				</tr>
+				<tr  class="form_caption" style="border:none;">
+				   <td align="center" width="100%" colspan="20" style="font-size:16px"><strong>Dyes and Chemical QC</strong></td>
+				</tr>
+				<tr  class="form_caption" style="border:none;">
+				   <td align="center" width="100%" colspan="20" style="font-size:14px"><strong> </strong></td>
+				</tr>
+			</table>
+			<table width="1910" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" align="left">            	
+				<thead>
+					<tr>
+						<th width="40" rowspan="2">SL</th>
+                        <th width="100" rowspan="2">Order No</th>
+                        <th width="100" rowspan="2">Job No</th>
+                        <th width="100" rowspan="2">Style No</th>
+                        <th width="100" rowspan="2">Buyer</th>
+                        <th width="100" rowspan="2">Booking Qnty</th>
+						<th colspan="5">Fabric Details</th>
+						<th colspan="4">Receive Details</th>
+						<th colspan="4">Issue Details</th>
+						<th colspan="2">Stock Details</th>
+					</tr>
+					<tr>
+						<th width="100">Program No.</th>
+						<th width="70">Product ID</th>
+						<th width="150">Const. & Comp</th>
+						<th width="70">GSM</th>
+						<th width="60">F/Dia</th>
+						<th width="90">Recv. Qty.</th>
+						<th width="90">Issue Return Qty.</th>
+						<th width="90">Transf. In Qty.</th>
+						<th width="90">Total Recv.</th>
+						<th width="90">Issue Qty.</th>
+						<th width="90">Receive Return Qty.</th>
+						<th width="90">Transf. Out Qty.</th>
+						<th width="90">Total Issue</th>
+						<th width="90">Stock Qty.</th>
+						<th>DOH</th>
+					</tr>
+				</thead>
+			</table>
+			<div style="width:1930px; overflow-y: scroll; max-height:380px;" id="scroll_body">
+				<table width="1910" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" align="left"> 
+												<tr bgcolor="#FFFFFF" onClick="change_color('tr1','#FFFFFF')" id="tr1">
+									<td width="40">1</td>
+                                    										<td width="100"><p>KNITTING&nbsp;</p></td>
+										<td width="100"><p>OG-15-00450&nbsp;</p></td>
+										<td width="100"><p>KNITTING&nbsp;</p></td>
+										<td width="100"><p>BB&nbsp;</p></td>
+                                        <td width="100" align="right"><p>603.75</p></td>
+																			<td width="100"><p>&nbsp;</p></td>
+									<td width="70"><p>4602</p></td>
+									<td width="150"><p>1X1 Rib, Cotton 100%</p></td>
+									<td width="70"><p>200&nbsp;</p></td>
+									<td width="60"><p>30&nbsp;</p></td>
+									<td width="90" align="right">250.00</td>
+									<td width="90" align="right">100.00</td>
+									<td width="90" align="right">0.00</td>
+									<td width="90" align="right">350.00</td>
+									<td width="90" align="right">325.00</p></td>
+									<td width="90" align="right">0.00</p></td>
+									<td width="90" align="right">140.00</td>
+									<td width="90" align="right">465.00</td>
+									<td width="90" align="right">-115.00</td>
+																		<td align="center">&nbsp;</td>
+								</tr>
+												<tfoot>
+						<tr>
+							<th colspan="5" align="right"><b>Grand Total</b></th>
+                            <th align="right">603.75</th>
+                            <th align="right">&nbsp;</th>
+                            <th align="right">&nbsp;</th>
+                            <th align="right">&nbsp;</th>
+                            <th align="right">&nbsp;</th>
+                            <th align="right">&nbsp;</th>
+							<th align="right">250.00</th>
+							<th align="right">100.00</th>
+							<th align="right">0.00</th>
+							<th align="right">350.00</th>
+							<th align="right">325.00</th>
+							<th align="right">0.00</th>
+							<th align="right">140.00</th>
+							<th align="right">465.00</th>
+							<th align="right">-115.00</th>
+							<th align="right">&nbsp;</th>
+						</tr>
+					</tfoot>
+				</table>
+			</div>
+		</fieldset>
+	

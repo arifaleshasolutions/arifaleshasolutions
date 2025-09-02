@@ -1,0 +1,279 @@
+	<div id="" align="center" style="height:auto; width:auto; margin:0 auto; padding:0;">
+        <table width="1900px" cellpadding="0" cellspacing="0" id="caption" align="center">
+            <thead>
+                <tr style="border:none;">
+                    <td colspan="20" align="center" class="form_caption" style="border:none;font-size:16px; font-weight:bold" >Batch wise Dyeing and Finishing Cost</td 
+                ></tr>
+                <tr style="border:none;">
+                    <td colspan="20" class="form_caption" align="center" style="border:none; font-size:14px;">
+                       <b>Company Name : Fakir Apparels Ltd.</b>                               
+                    </td>
+                </tr>
+                <tr style="border:none;">
+                    <td colspan="20" align="center" class="form_caption" style="border:none;font-size:12px; font-weight:bold">
+                        From : 01-05-2015 To : 31-05-2015                    </td>
+                </tr>
+            </thead>
+        </table>
+ <div>
+ 
+        <div  align="left" style="font-size:25px">Single Batch</div>
+        <table width="2470" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="caption" >
+        	<thead>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th rowspan="2" width="80">Date</th>
+                    <th rowspan="2" width="100">Batch No</th>
+                    <th rowspan="2"width="100">Floor Name</th>
+                    <th rowspan="2" width="100">Buyer</th>
+                    <th rowspan="2" width="100">Booking No</th>
+                    <th rowspan="2" width="100">Job no</th>
+                    <th rowspan="2" width="100">Style</th>
+                    <th rowspan="2" width="100">Order No</th>
+                    <th rowspan="2" width="100">Color Name</th>
+                    <th rowspan="2" width="100">Batch Qty (Kg)</th>
+                    <th colspan="4"  width="">First Dying And Finishing Cost</th>
+                    <th colspan="7" width="">Subsequent Dyeing and Finishing Cost</th>
+                    <th rowspan="2" width="100">Total Cost (Tk)</th>
+                    <th rowspan="2" width="100">Total Per Kg Cost (Tk)</th>
+                    <th rowspan="2" width="">Result</th>
+                </tr> 
+                <tr>                         
+                    <th width="100">Ttl Chem Cost (Tk)</th>
+                    <th width="100">Ttl Dyes Cost (Tk)</th>
+                    <th width="100"><p>Ttl Chem + Dyes Cost (Tk)</p></th>
+                    <th width="100">Cost Per Kg (Tk)</th>
+                    <th width="100">Extention Batch Date</th>
+                    <th width="70">Extention No</th>
+                    <th width="100">Floor Name</th>
+                    <th width="100">Ttl Chem Cost(Tk)</th>
+                    <th width="100"> Ttl Dyes Cost(Tk)</th> 
+                    <th width="100"><p>Ttl Chem + Dyes Cost (Tk)</p></th>
+                    <th width="100"><p>Re-Dye Cost per kg (Tk)</th>
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:2490px; max-height:400px;  overflow-y:scroll" id="scroll_body">
+         <table width="2470" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="table_body_id" >
+            <tbody>
+       				<tr bgcolor="#FFFFFF"  onClick="change_color('tr_1','#FFFFFF')" id="tr_1">
+					<td width="40">1</td>								
+					<td width="80">21-05-2015</td>                                 
+					<td width="100"><p>3507</p></td>
+					<td width="100"><p>1st Floor (FAL-1)</p></td> 
+										<td width="100"><p>BIZZBEE</p></td> 
+					<td width="100"><p>FAL-Fb-15-00263</p></td>
+					<td width="100" align="center"><p>
+					FAL-15-00494</p></td>
+					<td width="100" align="center"><p> 
+					PRE</p></td>
+					<td width="100" align="center"><p> 447</p></td>
+										<td width="100" align="center"><p>BLACK</p></td> 
+					<td width="100" align="right"><p>
+					110					</p></td> 
+					<td width="100" align="right"><p>
+					11.1669					</p></td>
+					<td width="100" align="right"><p>
+					74.3995					</p></td>
+					<td width="100" align="right"><p>
+					85.5664					</p></td>
+					<td width="100" align="right"><p>0.7779</p></td>
+					<td width="100" align="right"><p>
+					21-05-2015</p></td>
+					<td width="70" align="right"><p>
+					1					
+					
+					</p></td>
+					<td width="100" align="right"><p></p></td>
+
+					<td width="100" align="right"><p>
+					0.0000					 </p></td>
+					<td width="100" align="right"><p>0.0000</p></td>
+					<td width="100" align="right"><p>0.0000</p></td>
+					<td width="100" align="right">0.0000</td>
+					<td width="100" align="right">85.5664</td>
+					<td width="100" align="right">0.7779</td>
+					<td width="" align="center"></td>
+				</tr>
+							<tr bgcolor="#E9F3FF"  onClick="change_color('tr_2','#E9F3FF')" id="tr_2">
+					<td width="40">2</td>								
+					<td width="80">13-05-2015</td>                                 
+					<td width="100"><p>sam100</p></td>
+					<td width="100"><p></p></td> 
+										<td width="100"><p>Tom Tailor</p></td> 
+					<td width="100"><p>FAL-SM-14-00011</p></td>
+					<td width="100" align="center"><p>
+					FAL-14-00335</p></td>
+					<td width="100" align="center"><p> 
+					10 27518 00 40</p></td>
+					<td width="100" align="center"><p> 163232 163233 163234 1632</p></td>
+										<td width="100" align="center"><p>6668[NAVY]</p></td> 
+					<td width="100" align="right"><p>
+					100					</p></td> 
+					<td width="100" align="right"><p>
+					6,018.1336					</p></td>
+					<td width="100" align="right"><p>
+					0.0000					</p></td>
+					<td width="100" align="right"><p>
+					6,018.1336					</p></td>
+					<td width="100" align="right"><p>60.1813</p></td>
+					<td width="100" align="right"><p>
+					</p></td>
+					<td width="70" align="right"><p>
+										
+					
+					</p></td>
+					<td width="100" align="right"><p></p></td>
+
+					<td width="100" align="right"><p>
+					0.0000					 </p></td>
+					<td width="100" align="right"><p>0.0000</p></td>
+					<td width="100" align="right"><p>0.0000</p></td>
+					<td width="100" align="right">0.0000</td>
+					<td width="100" align="right">6,018.1336</td>
+					<td width="100" align="right">60.1813</td>
+					<td width="" align="center"></td>
+				</tr>
+			            </tbody>
+      </table>
+       <table width="2470" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="table_body_footer" >
+             <tfoot>
+            	<tr>
+                	<th width="40">&nbsp;</th>
+                	<th width="80">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                    <th width="100">&nbsp;</th>
+                    <th width="100">&nbsp;</th>
+                	<th width="100">Total</th>
+                    <th width="100" id="value_total_batch_weight_single">210.0000</th>
+                	<th width="100" id="value_total_chemical_cost_single">6,029.3005</th>
+                	<th width="100" id="value_total_dyeing_cost_single">74.3995</th>
+                    <th width="100" id="value_total_chemical_price_single">6,103.7000</th>
+                    <th width="100" id="value_total_cost_per_single">29.0652</th>
+                    <th width="100"></th>
+                    <th width="70"></th>
+                    <th width="100"></th>
+                    <th width="100" id="value_total_redying_chemic_oost_single">0.0000</th>
+                    <th width="100" id="value_total_redying_dying_cost_single"><p>0.0000</p></th>
+                    <th width="100" id="value_total_redying_all_cost_single"><p>0.0000</p></th>
+                    <th width="100" id="value_total_redying_cost_per_single">0.0000</th>
+                    <th width="100" id="value_grand_total_cost_single">6,103.7000</th>
+                    <th width="100" id="value_grand_total_cost_per_single">29.0652</th>
+                    <th width="">&nbsp;</th>
+                </tr>
+            </tfoot>
+        </table>
+      
+        </div>
+      </div>
+      
+       <div>
+       <div  align="left" style="font-size:25px">Multiple Batch</div>
+       
+        <table width="2430" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="caption" >
+        	<thead>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th rowspan="2" width="80">Date</th>
+                    <th rowspan="2" width="100">Batch No</th>
+                    <th rowspan="2"width="100">Floor Name</th>
+                    <th rowspan="2" width="80">Buyer</th>
+                    <th rowspan="2" width="100">Booking No</th>
+                    <th rowspan="2" width="100">Job no</th>
+                    <th rowspan="2" width="100">Style</th>
+                    <th rowspan="2" width="100">Order No</th>
+                    <th rowspan="2" width="100">Color Name</th>
+                    <th rowspan="2" width="80">Batch Qty (Kg)</th>
+                    <th colspan="4"  width="430">First Dying And Finishing Cost</th>
+                    <th colspan="7" width="660">Subsequent Dyeing and Finishing Cost</th>
+                    <th rowspan="2" width="70">Total Cost (Tk)</th>
+                    <th rowspan="2" width="70">Total Per Kg Cost (Tk)</th>
+                    <th rowspan="2" width="">Result</th>
+                </tr> 
+                <tr>                         
+                    <th width="100">Ttl Chem Cost (Tk)</th>
+                    <th width="110">Ttl Dyes Cost (Tk)</th>
+                    <th width="110">Ttl Chem + Dyes Cost (Tk)</th>
+                    <th width="110">Cost Per Kg(Tk)</th>
+                    <th width="80">Extention Batch Date</th>
+                    <th width="70">Extention No</th>
+                    <th width="100">Floor Name</th>
+                    <th width="100">Ttl Chem Cost(Tk)</th>
+                    <th width="100"> Ttl Dyes Cost(Tk)</th> 
+                    <th width="100">Ttl Chem + Dyes Cost (Tk)</th>
+                    <th width="110">Re-Dye Cost per kg (Tk)</th>
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:2445px; max-height:400px; overflow-y:scroll" id="">
+        <table width="2430" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="table_body_multibatch_id">
+                   <tr bgcolor="#FFFFFF"  onClick="change_color('tr_3','#FFFFFF')" id="tr_3">
+                <td width="40">1</td>								
+                <td width="80" style="word-break:break-all;">
+                <p>23-05-2015</p></td>                                 
+                <td width="100"><p>nasim-23,nasim-24</p> </td>
+                <td width="100"><p>1st Floor (FAL-1)</p></td> 
+                <td width="80" align="center"><p>BIZZBEE</p></td>  
+                <td width="100" align="center"><p>FAL-Fb-15-00263</p></td> 
+                <td width="100" align="center"><p>FAL-15-00494</p></td> 
+                <td width="100" align="center"><p>PRE</p></td> 
+                <td width="100" align="center"><p>447</p></td>
+                <td width="100" align="center"><p>BLACK</p></td>  
+                <td width="80" align="right"><p>25</p></td>
+                <td width="100" align="right"><p>52.8296</p></td>
+                <td width="110" align="right"><p>15.8928</p></td>
+                <td width="110" align="right"><p>68.7224</p></td>
+                <td width="110" align="right"><p>2.7489</p></td>
+                <td width="80" align="right"><p>23-05-2015,24-05-2015</p></td>
+                <td width="70" align="right"><p>1*1,2</p></td>
+                <td width="100" align="right"><p>1st Floor (FAL-1)</p></td>
+                <td width="100" align="right"><p>
+                6.3448</p>
+                </td>
+                <td width="100" align="right"><p>102.2690</p></td>
+                <td width="100" align="right"><p>108.6138</p></td>
+                <td width="110" align="right">4.3446</td>
+                <td width="70" align="right">177.3362</td>
+                <td width="70" align="right">7.0934</td>
+                <td width="" align="center"></td>
+            </tr>
+			        </table>
+        <table width="2430" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table" id="caption" id="table_body_footer">
+	         <tfoot>
+            	<tr>
+                	<th width="40">&nbsp;</th>
+                	<th width="80">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="80">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                    <th width="100">&nbsp;</th>
+                    <th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                    <th width="80" id="value_total_batch_weight_multiple">25.0000</th>
+                	<th width="100" id="value_total_chemical_cost_multiple">52.8296</th>
+                	<th width="110" id="value_total_dyeing_cost_multiple">15.8928</th>
+                    <th width="110" id="value_total_chemical_price_multiple">68.7224</th>
+                    <th width="110" id="">2.749</th>
+                    <th width="80"></th>
+                    <th width="70"></th>
+                    <th width="100"></th>
+                    <th width="100" id="value_total_chemical_cost_multi">6.3448</th>
+                    <th width="100" id="value_total_redying_dying_cost_multiple"><p>102.2690</p></th>
+                    <th width="100" id="value_total_redying_all_cost_multiple"><p>108.6138</p></th>
+                    <th width="110" id="">4.3446</th>
+                    <th width="70" id="value_grand_total_cost_multiple">177.3362</th>
+                    <th width="70" id="">7.0934</th>
+                    <th width="">&nbsp;</th>
+                </tr>
+            </tfoot>
+        </table>
+        </div>
+      </div>
+  </div>
+    

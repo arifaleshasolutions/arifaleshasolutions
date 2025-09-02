@@ -1,0 +1,514 @@
+	<fieldset style="width:1200px; margin-left:5px">	
+        <table width="1200">
+            <tr>
+                <td align="center" width="100%" colspan="12" class="form_caption">Dyes and Chemical QC</td>
+            </tr>
+        </table>
+                <div style="width:100%"> 
+            <table width="1000" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+                <thead>
+                    <th width="30">SL</th>
+                    <th width="110">Order No</th>
+                    <th width="100">Job No</th>
+                    <th width="100">Buyer</th>
+                    <th width="100">Style</th>
+                    <th width="100">Gmts. Item</th>					
+                    <th width="100">Order Qty. (Pcs)</th>
+                    <th width="80">Shipment Date</th>
+                    <th width="100">Ex-Fact. Qty.</th>
+                    <th width="70">Ship Out %</th>
+                    <th>Short / Exces</th>
+                </thead>
+                                        <tr bgcolor="#FFFFFF" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+                            <td width="30">1</td>
+                            <td width="110"><div style="word-wrap:break-word; width:110px">S123</div></td>
+                            <td width="100"><div style="word-wrap:break-word; width:100px">OG-15-00466</div></td>
+                            <td width="100"><div style="word-wrap:break-word; width:100px">G-Star Raw</div></td>
+                            <td width="100"><div style="word-wrap:break-word; width:100px">Style closing report</div></td>
+                            <td width="100"><div style="word-wrap:break-word; width:100px">Tank Top</div></td>
+                            <td width="100" align="right">2000&nbsp;</td>
+                            <td width="80" align="center">28-09-2015</td>
+                            <td width="100" align="right">&nbsp;</td>
+                            <td width="70" align="right">0.00&nbsp;</td>
+                            <td align="right">2000&nbsp;</td>
+                        </tr>
+                                    <tfoot>
+                    <th align="right" colspan="6">Total</th>					
+                    <th>2000&nbsp;</th>
+                    <th>&nbsp;</th>
+                    <th>0&nbsp;</th>
+                    <th>&nbsp;</th>
+                    <th>2000&nbsp;</th>
+                </tfoot>
+            </table>
+        </div>
+        <br />
+                <table width="1000" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+			<thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="7" width="630">Yarn Status</th>
+                    <th colspan="3" width="270">Dyed Yarn Status</th>
+                </tr>
+                <tr>
+                    <th width="90">Required</th>
+                    <th width="90">Issued Inside</th>
+                    <th width="90">Issued SubCon</th>
+                    <th width="90">Transfer In</th>
+                    <th width="90">Transfer Out</th>
+                    <th width="90">Total Issued</th>
+                    <th width="90">Under or Over Issued</th>
+                    <th width="90">Grey Yarn Issued</th>
+                    <th width="90">Dyed Yarn Received</th>
+                    <th>Balance</th>
+                </tr>
+			</thead>
+            <tr bgcolor="#FFFFFF">
+            	<td>Quantity</td>
+                <td align="right">577.50&nbsp;</td>
+                <td align="right">200.01&nbsp;</td>
+                <td align="right">100.00&nbsp;</td>
+                <td align="right">5.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">295.01&nbsp;</td>
+                <td align="right">282.49&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+            	<td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">34.63&nbsp;</td>
+                <td align="right">17.32&nbsp;</td>
+                <td align="right">0.87&nbsp;</td>
+                <td align="right">1.73&nbsp;</td>
+                <td align="right">51.08&nbsp;</td>
+                <td align="right">48.92&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+            </tr>
+    	</table> 
+        <br />
+        <table width="1090" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+			<thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="11" width="1000">Knitting Production</th>
+                </tr>
+                <tr>
+                    <th width="90">Gray Fab Req.</th>
+                    <th width="90">Inside Prod.</th>
+                    <th width="90">SubCon Prod.</th>
+                    <th width="90">Transfer In</th>
+                    <th width="90">Transfer Out</th>
+                    <th width="90">Total Prod.</th>
+                    <th width="90">Grey Available</th>
+                    <th width="90">Process Loss</th>
+                    <th width="90">Under or Over Prod.</th>
+                    <th width="90">Issued To Dyeing</th>
+                    <th>Left Over</th>
+                </tr>
+			</thead>
+            <tr bgcolor="#FFFFFF">
+            	<td>Quantity</td>
+                <td align="right">577.50&nbsp;</td>
+                <td align="right">200.00&nbsp;</td>
+                <td align="right">100.00&nbsp;</td>
+                <td align="right">5.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">300.00&nbsp;</td>
+                <td align="right">295.00&nbsp;</td>
+                <td align="right">-4.99&nbsp;</td>
+                <td align="right">277.50&nbsp;</td>
+                <td align="right">290.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+            	<td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">34.63&nbsp;</td>
+                <td align="right">17.32&nbsp;</td>
+                <td align="right">0.87&nbsp;</td>
+                <td align="right">1.73&nbsp;</td>
+                <td align="right">51.95&nbsp;</td>
+                <td align="right">51.08&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">48.05&nbsp;</td>
+                <td align="right">50.22&nbsp;</td>
+                <td align="right">3.33&nbsp;</td>
+            </tr>
+    	</table>  
+        <br />
+        <table width="1250" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+			<thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="13" width="1170">Dyeing and Finish Fabric Production</th>
+                </tr>
+                <tr>
+                    <th width="90">Finish Fab Req.</th>
+                    <th width="90">Batch Qty.</th>
+                    <th width="90">Inside Prod.</th>
+                    <th width="90">SubCon Prod.</th>
+                    <th width="90">Transfer In</th>
+                    <th width="90">Transfer Out</th>
+                    <th width="90">Total Prod.</th>
+                    <th width="90">Finish Available</th>
+                    <th width="90">Process Loss</th>
+                    <th width="90">Under or Over Prod.</th>
+                    <th width="90">Purchase Qty.</th>
+                    <th width="90">Issued To Cutting</th>
+                    <th>Left Over</th>
+                </tr>
+			</thead>
+            <tr bgcolor="#FFFFFF">
+            	<td>Quantity</td>
+                <td align="right">525.00&nbsp;</td>
+                <td align="right">600.00&nbsp;</td>
+                <td align="right">500.00&nbsp;</td>
+                <td align="right">100.00&nbsp;</td>
+                <td align="right">5.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">600.00&nbsp;</td>
+                <td align="right">595.00&nbsp;</td>
+                <td align="right">-310.00&nbsp;</td>
+                <td align="right">-75.00&nbsp;</td>
+                 <td align="right">0.00&nbsp;</td>
+                <td align="right">300.00&nbsp;</td>
+                <td align="right">300.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+            	<td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">-106.90&nbsp;</td>
+                <td align="right">95.24&nbsp;</td>
+                <td align="right">19.05&nbsp;</td>
+                <td align="right">0.95&nbsp;</td>
+                <td align="right">1.90&nbsp;</td>
+                <td align="right">114.29&nbsp;</td>
+                <td align="right">113.33&nbsp;</td>
+                <td align="right">-106.90&nbsp;</td>
+                <td align="right">-14.29&nbsp;</td>
+                 <td align="right">0.00&nbsp;</td>
+                <td align="right">57.14&nbsp;</td>
+                <td align="right">50.00&nbsp;</td>
+            </tr>
+    	</table>
+         <br />
+        <table width="800" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+			<thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="8" width="910">Woven Fabric</th>
+                </tr>
+                <tr>
+                    <th width="90">Woven Fab Req.</th>
+                    <th width="90">Receive/Prod.</th>
+                    <th width="90">Transfer In.</th>
+                    <th width="90">Transfer Out</th>
+                    <th width="90">Total Available Qty.</th>
+                    <th width="90">Issued To Cutting</th>
+                   
+                    <th>Left Over</th>
+                </tr>
+			</thead>
+            <tr bgcolor="#FFFFFF">
+            	<td>Quantity</td>
+                <td align="right">175.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                
+            </tr>
+            <tr bgcolor="#E9F3FF">
+            	<td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                
+            </tr>
+    	</table>
+        <br />
+        <table width="730" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+			<thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="7" width="640">Cutting Production</th>
+                </tr>
+                <tr>
+                    <th width="90">Fabric Req.</th>
+                    <th width="90">Fabric Recv.</th>
+                    <th width="90">Finish Consumption</th>
+                    <th width="90">Possible Cut (Pcs)</th>
+                    <th width="90">Gmts. Req.</th>
+                    <th width="90">Actual Cut (Pcs)</th>
+                    <th>Process Loss</th>
+                </tr>
+			</thead>
+            <tr bgcolor="#FFFFFF">
+            	<td>Quantity</td>
+                <td align="right">525.00&nbsp;</td>
+                <td align="right">300.00&nbsp;</td>
+                <td align="right">0.00000&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">2100&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">-300.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+            	<td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">57.14&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">&nbsp;</td>
+                <td align="right">14.29&nbsp;</td>
+                <td align="right">-100.00&nbsp;</td>
+            </tr>
+    	</table> 
+            
+        <br />
+        <table width="550" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="5" width="460">Input</th>
+                </tr>
+                <tr>
+                    <th width="90">Gmts. Req.</th>
+                    <th width="90">Input Inside</th>
+                    <th width="90">Input SubCon</th>
+                    <th width="90">Total Input</th>
+                    <th>Balance</th>
+                </tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">2000&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">2000&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">100.00&nbsp;</td>
+             </tr>
+        </table>   
+        <br />
+        <table width="720" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="7" width="630">Accessories Status</th>
+                </tr>
+                <tr>
+                    <th width="110">Item</th>
+                    <th width="70">UOM</th>
+                    <th width="90">Req. Qty.</th>
+                    <th width="90">Received</th>
+                    <th width="90">Recv. Balance</th>
+                    <th width="90">Issued</th>
+                    <th>Left Over</th>
+                </tr>
+            </thead>
+                        <tfoot>
+                <tr>
+                    <th>Total</th>
+                    <th align="right">&nbsp;</th>
+                    <th align="right">&nbsp;</th>
+                    <th align="right">0&nbsp;</th>
+                    <th align="right">0&nbsp;</th>
+                    <th align="right">0&nbsp;</th>
+                    <th align="right">0&nbsp;</th>
+                    <th align="right">0&nbsp;</th>
+                </tr>
+             </tfoot>
+        </table>    
+        <br />
+                <table width="720" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="7" width="630">Sewing Production</th>
+                </tr>
+                <tr>
+                    <th width="90">Gmts. Req.</th>
+                    <th width="90">Input Revd</th>
+                    <th width="90">Sew Inside</th>
+                    <th width="90">Sew SubCon</th>
+                    <th width="90">Total Sew</th>
+                    <th width="90">Sew Balance</th>
+                    <th>Reject</th>
+                </tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">2000&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">200&nbsp;</td>
+                <td align="right">100&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">1700&nbsp;</td>
+                <td align="right">4&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">5.00&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+                <td align="right">85.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+             </tr>
+        </table>  
+                <br />
+        <table width="720" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="7" width="630">Garment Finishing</th>
+                </tr>
+                <tr>
+                    <th width="90">Gmts. Req.</th>
+                    <th width="90">Received</th>
+                    <th width="90">Finish Inside</th>
+                    <th width="90">Finish SubCon</th>
+                    <th width="90">Total Finish</th>
+                    <th width="90">Finish Balance</th>
+                    <th>Reject</th>
+                </tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">2000&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">200&nbsp;</td>
+                <td align="right">100&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">1700&nbsp;</td>
+                <td align="right">4&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">5.00&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+             </tr>
+        </table> 
+        <br />
+                <table width="450" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="4" width="360">Garment Delivery</th>
+                </tr>
+                <tr>
+                    <th width="90">Gmts. Req.</th>
+                    <th width="90">Total Finish</th>
+                    <th width="90">Ex-Factory</th>
+                    <th>Left Over</th>
+                </tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">2000&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td>&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+             </tr>
+        </table>  
+        <br />
+        <table width="450" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+                <tr>
+                    <th width="90" rowspan="2">Particulars</th>
+                    <th colspan="4" width="360">Left Over</th>
+                </tr>
+                <tr>
+                    <th width="90">Gray Fab.</th>
+                    <th width="90">Finish Fab.</th>
+                    <th width="90">Garment</th>
+                    <th>Trims</th>
+                </tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">10.00&nbsp;</td>
+                <td align="right">300.00&nbsp;</td>
+                <td align="right">300&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td align="right">3.33&nbsp;</td>
+                <td align="right">50.00&nbsp;</td>
+                <td align="right">15.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+             </tr>
+        </table> 
+        <br />
+        <table width="720" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all">
+            <thead>
+            	<tr>
+                    <th width="450" colspan="5">Reject</th>
+                    <th width="270" colspan="3">Process Loss</th>
+                </tr>
+                <tr>
+                    <th width="90">Particulars</th>
+                    <th width="90">Print Gmts.</th>
+                    <th width="90">Emb Gmts.</th>
+                    <th width="90">Sewing Gmts.</th>
+                    <th width="90">Finishing Gmts.</th>
+                    <th width="90">Yarn</th>
+                    <th width="90">Dyeing</th>
+                    <th>Cutting</th>
+            	</tr>
+            </thead>
+            <tr bgcolor="#FFFFFF">
+                <td>Quantity</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">0&nbsp;</td>
+                <td align="right">4&nbsp;</td>
+                <td align="right">4&nbsp;</td>
+                <td align="right">-4.99&nbsp;</td>
+                <td align="right">-310.00&nbsp;</td>
+                <td align="right">-300.00&nbsp;</td>
+            </tr>
+            <tr bgcolor="#E9F3FF">
+                <td>In %</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">0.00&nbsp;</td>
+                <td align="right">-1.69&nbsp;</td>
+                <td align="right">-106.90&nbsp;</td>
+                <td align="right">-100.00&nbsp;</td>
+             </tr>
+        </table>     
+	</fieldset>

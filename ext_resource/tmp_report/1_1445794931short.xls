@@ -1,0 +1,58 @@
+<table width='1400'>
+									 <tr>
+										<th colspan='14' align='center'>Dyes and Chemical QC</th>
+									 </tr>
+									 <tr>
+										<th colspan='14' align='center'>From 01-09-2015 To 30-09-2015</th>
+									 </tr>
+								</table>
+								<table class='rpt_table' border='1' rules='all' width='100%'>
+									<thead>
+										<th>SL</th>
+										<th>Main Fabric<br/> Booking No</th>
+										<th>Sample Fabric<br/> Booking No</th>
+										<th>Order Number</th>
+										<th>Buyer Name</th>
+										<th>Order Qnty.</th>
+										<th>Shipment Date</th>
+										<th>Yarn Issue</th>
+										<th>Grey Req<br/> (As per Booking)</th>
+										<th>Grey Knitted</th>
+										<th>Fabric Color</th>
+										<th>Dyeing Qnty</th>
+										<th>Finish Fabric Qnty</th>
+										<th>Issue to Cutting</th>
+									</thead>
+									<tr bgcolor='#FFFFFF'>
+													<td align='left'>1</td>
+													<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00242(12-Sep-2015)M</font><br></td>
+													<td align='left'>No Booking</td>
+													<td align='left'>S123</td>
+													<td>GS</td>
+													<td align='right'>2000</td>
+													<td align='left'>28-09-2015</td><td>0.00<hr/>300.01</td><td bgcolor=''>577.50</td><td>300.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>200.00</td><td>200.00</td><td>200.00</td></tr><tr bgcolor='#FFFFFF'>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td>
+														<td></td><td></td><td bgcolor=''></td><td></td><td bgcolor='#FF9BFF'>PINK</td><td>100.00</td><td>100.00</td><td>100.00</td></tr><tfoot>
+								<th></th>
+								<th></th>
+								<th></th>
+								<th></th>
+								<th>Total</th>
+								<th align='right'>2,000</th>
+								<th></th>
+								<th align='right'>300.01</th>
+								<th align='right'>577.50</th>
+								<th align='right'>300.00</th>
+								<th></th
+								<th align='right'>300.00</th>
+								<th align='right'>300.00</th>
+								<th align='right'>300.00</th>
+							</tfoot>
+						</table>
+						<br />
+						

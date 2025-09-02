@@ -1,0 +1,109 @@
+		<div> 
+            <table width="2660" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" > 
+                <thead>
+                    <tr class="form_caption" style="border:none;">
+                        <td colspan="33" align="center" style="border:none;font-size:16px; font-weight:bold" >Daily Yarn Stock </td> 
+                    </tr>
+                    <tr style="border:none;">
+                        <td colspan="33" align="center" style="border:none; font-size:14px;">
+                            Company Name : Fakir Apparels Ltd.                                
+                        </td>
+                    </tr>
+                    <tr style="border:none;">
+                        <td colspan="33" align="center" style="border:none;font-size:12px; font-weight:bold">
+                            From 08-06-2015 To 08-06-2015                        </td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2" width="30">SL</th>
+                        <th colspan="7">Description</th>
+                        <th rowspan="2" width="80">Wgt. Bag/Cone</th>
+                        <th rowspan="2" width="110">Opening Stock</th>
+                        <th colspan="6">Receive</th>
+                        <th colspan="6">Delivery</th>
+                        <th rowspan="2" width="100">Stock In Hand</th>
+                        <th rowspan="2" width="90">Avg. Rate (Tk)</th><th rowspan="2" width="110">Stock Value</th><th rowspan="2" width="100">Allocated to Order</th><th rowspan="2" width="100">Un Allocated Qty.</th>                        <th rowspan="2" width="50">Age (Days)</th>
+                        <th rowspan="2" width="50">DOH</th>
+                        <th rowspan="2">Remarks</th>
+                    </tr> 
+                    <tr>                         
+                        <th width="60">Prod.ID</th>
+                        <th width="60">Count</th>
+                        <th width="100">Composition</th>
+                        <th width="100">Yarn Type</th>
+                        <th width="80">Color</th>
+                        <th width="100">Lot</th>
+                        <th width="80">Supplier</th>
+                        <th width="90">Purchase</th>
+                        <th width="90">Inside Return</th> 
+                        <th width="90">Outside Return</th>
+                        <th width="90">Transfer In</th>
+                        <th width="90">Loan</th>
+                        <th width="100">Total Received</th>
+                        <th width="90">Inside</th>
+                        <th width="90">Outside</th>
+                        <th width="90">Receive Return</th>
+                        <th width="90">Transfer Out</th>
+                        <th width="90">Loan</th>
+                        <th width="100">Total Delivery</th> 
+                    </tr> 
+                </thead>
+			</table>  
+			<div style="width:2680px; overflow-y:scroll; max-height:350px" id="scroll_body" > 
+				<table width="2660" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_body">   
+					 
+                    <tr bgcolor="#CCCCCC" style="font-weight:bold">
+                        <td colspan="9" align="right">Sub Total</td>
+                        <td width="110" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="100" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="90" align="right">0.00</td>
+                        <td width="100" align="right">0.00</td>
+                        <td width="100" align="right">0.00</td>
+                        <td width="90" align="right">&nbsp;</td><td width="110" align="right">0.00</td><td width="100" align="right">0.00</td><td width="100" align="right">0.00</td> 
+                        <td width="50" align="right">&nbsp;</td> 
+                        <td width="50" align="right">&nbsp;</td>
+                        <td width="" align="right">&nbsp;</td>  
+                    </tr>
+                </table>  
+            </div>  
+            <table width="2660" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_footer">  
+                <tr class="tbl_bottom">
+                    <td width="30"></td>
+                    <td width="60"></td>
+                    <td width="60"></td>
+                    <td width="100"></td>
+                    <td width="100"></td>
+                    <td width="80"></td>
+                    <td width="100"></td>
+                    <td width="80"></td>
+                    <td width="80" align="right">Grand Total</td>
+                    <td width="110" align="right" id="value_total_opening_balance">0.00</td>
+                    <td width="90" align="right" id="value_total_purchase">0.00</td>
+                    <td width="90" align="right" id="value_total_inside_return">0.00</td>
+                    <td width="90" align="right" id="value_total_outside_return">0.00</td>
+                     <td width="90" align="right" id="value_total_transfer_in">0.00</td>
+                    <td width="90" align="right" id="value_total_rcv_loan">0.00</td>
+                    <td width="100" align="right" id="value_total_total_rcv">0.00</td>
+                    <td width="90" align="right" id="value_total_issue_inside">0.00</td>
+                    <td width="90" align="right" id="value_total_issue_outside">0.00</td>
+                    <td width="90" align="right" id="value_total_receive_return">0.00</td>
+                     <td width="90" align="right" id="value_total_transfer_out">0.00</td>
+                    <td width="90" align="right" id="value_total_issue_loan">0.00</td>
+                    <td width="100" align="right" id="value_total_total_delivery">0.00</td>
+                    <td width="100" align="right" id="value_total_stock_in_hand">0.00</td>
+                    <td width="90" align="right">&nbsp;</td><td width="110" align="right">0.00</td><td width="100" align="right" id="value_total_alocatted">0.00</td><td width="100" align="right" id="value_total_free_stock">0.00</td>  
+                    <td width="50" align="right">&nbsp;</td> 
+                    <td width="50" align="right">&nbsp;</td>
+                    <td width="" align="right">&nbsp;</td>  
+                </tr>
+            </table>
+		</div>    
+	

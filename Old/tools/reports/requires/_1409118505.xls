@@ -1,0 +1,46 @@
+      <div style="width:880px;">
+    
+   	  <table width="880" cellspacing="0" cellpadding="0" border="0" rules="all" >
+            <tr class="form_caption">
+                <td colspan="11" align="center" style="border:none;font-size:16px; font-weight:bold"> Login History</td>
+            </tr>
+           
+     </table>
+     <table cellspacing="0" cellpadding="0" border="1" rules="all" width="880" class="rpt_table" >
+        <thead>
+            <th width="30">SL</th>
+            <th width="80">Session</th>
+            <th width="80">User Name</th>
+            <th width="80">Log Date</th>
+            <th width="80">Login Time</th>
+            <th width="80">Logout Date</th>
+            <th width="80">Logout Time</th>
+            <th width="80">Login Status</th>
+            <th width="100">LAN IP</th>
+            <th width="100">WAN IP</th>
+            <th width="">LAN MAC</th>
+           
+         
+        </thead>
+     </table>
+     <div style="width:900px; overflow-y:scroll; max-height:350px;font-size:12px; overflow-x:hidden;" id="scroll_body">
+     <table cellspacing="0" cellpadding="0" border="1" rules="all" width="880" class="rpt_table"  id="tbl_header" >
+	        <tr bgcolor="#FFFFFF"  onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+           <td width="30">1</td>
+           <td width="80"><p>3</p></td>
+           <td width="80"><p>3</p></td>
+           <td width="80"><p>12-05-2014</p></td>
+           <td width="80"><p>30-12-1999</p></td>
+           <td width="80"><p>12-05-2014</p></td>
+           <td width="80"><p>30-12-1999</p></td>
+           <td width="80"><p>2</p></td>
+           <td width="100"><p>44.45</p></td>
+           <td width="100"><p>5433</p></td>
+            <td width=""><p>6</p></td>
+                
+       
+        </tr>
+                
+        </table>
+    </div>
+    

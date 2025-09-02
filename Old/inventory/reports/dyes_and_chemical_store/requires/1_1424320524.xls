@@ -1,0 +1,3301 @@
+	<div id="scroll_body" align="center" style="height:auto; width:auto; margin:0 auto; padding:0;">
+        <table width="1940px" cellpadding="0" cellspacing="0" id="caption" align="center">
+            <thead>
+                <tr style="border:none;">
+                    <td colspan="22" align="center" class="form_caption" style="border:none;font-size:16px; font-weight:bold" >Closing Stock</td> 
+                </tr>
+                <tr style="border:none;">
+                    <td colspan="22" class="form_caption" align="center" style="border:none; font-size:14px;">
+                       <b>Company Name : Fakir Apparels Ltd.</b>                               
+                    </td>
+                </tr>
+                <tr style="border:none;">
+                    <td colspan="22" align="center" class="form_caption" style="border:none;font-size:12px; font-weight:bold">
+                        From : 18-02-2015 To : 18-02-2015                    </td>
+                </tr>
+            </thead>
+        </table>
+        <table style="width:1940px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" id="caption" >
+        	<thead>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th colspan="7">Description</th>
+                    <th rowspan="2" width="110">Opening Stock</th>
+                    <th colspan="4">Receive</th>
+                    <th colspan="4">Issue</th>
+                    <th rowspan="2" width="100">Closing Stock</th>
+                    <th rowspan="2" width="80">Avg. Rate</th>
+                    <th rowspan="2" width="120">Stock Value</th>
+                    <th rowspan="2" width="80">Age(Days)</th>
+                    <th rowspan="2" width="">DOH</th>
+                </tr> 
+                <tr>                         
+                    <th width="65">Prod. ID</th>
+                    <th width="100">Item Category</th>
+                    <th width="100">Item Group</th>
+                    <th width="100">Item Sub-group</th>
+                    <th width="180">Item Description</th>
+                    <th width="70">Item Size</th>
+                    <th width="60">UoM</th>
+                    <th width="80">Purchase</th>
+                    <th width="80">Transfer In</th>
+                    <th width="80">Issue Return</th> 
+                    <th width="100">Total Received</th>
+                    <th width="80">Issue</th>
+                    <th width="80">Transfer Out</th>
+                    <th width="80">Receive Return</th>
+                    <th width="100">Total Issue</th> 
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:1960px; max-height:400px; overflow-y:scroll">
+        <table style="width:1940px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_body_id">
+        					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+						<td width="40">1</td>								
+						<td width="65">705</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Basic Chemical</p></td> 
+						<td width="100"><p>b</p></td> 
+						<td width="180"><p>Basic</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-350.160</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-350.160</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">265</td>
+						<td width="" align="center">60</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+						<td width="40">2</td>								
+						<td width="65">706</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Salt</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sodium Sulphate</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-35.503</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-35.503</p></td>
+                        <td width="80" align="right"><p>17.31</p></td>
+                        <td width="120" align="right"><p>-614.54</p></td>
+                        <td width="80" align="center">166</td>
+						<td width="" align="center">34</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+						<td width="40">3</td>								
+						<td width="65">708</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Enzyme Finishing Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Biotuch C 35</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-2.800</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-2.800</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">62</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+						<td width="40">4</td>								
+						<td width="65">709</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Blue RSPL</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Br Blue RSPL</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>165.020</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>165.020</p></td>
+                        <td width="80" align="right"><p>378.44</p></td>
+                        <td width="120" align="right"><p>62,450.00</p></td>
+                        <td width="80" align="center">51</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+						<td width="40">5</td>								
+						<td width="65">710</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Turquise Blue</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Turquise Blue G</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>19.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>19.000</p></td>
+                        <td width="80" align="right"><p>214.48</p></td>
+                        <td width="120" align="right"><p>4,075.17</p></td>
+                        <td width="80" align="center">62</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+						<td width="40">6</td>								
+						<td width="65">711</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Golden Yellow</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Yellow RR</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+						<td width="40">7</td>								
+						<td width="65">713</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Blue RR</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>760.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>760.000</p></td>
+                        <td width="80" align="right"><p>54.80</p></td>
+                        <td width="120" align="right"><p>41,650.00</p></td>
+                        <td width="80" align="center">127</td>
+						<td width="" align="center">17</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+						<td width="40">8</td>								
+						<td width="65">714</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Brillant Blue BB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>112.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>112.000</p></td>
+                        <td width="80" align="right"><p>21.47</p></td>
+                        <td width="120" align="right"><p>2,404.52</p></td>
+                        <td width="80" align="center">135</td>
+						<td width="" align="center">17</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+						<td width="40">9</td>								
+						<td width="65">717</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Cotton Leveling</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Serabid MIP</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.500</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.500</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">39</td>
+						<td width="" align="center">39</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+						<td width="40">10</td>								
+						<td width="65">718</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaktiv REd S2B</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-4.020</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-4.020</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+						<td width="40">11</td>								
+						<td width="65">719</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Cotton</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sapamine FPG</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-94.960</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-94.960</p></td>
+                        <td width="80" align="right"><p>311.64</p></td>
+                        <td width="120" align="right"><p>-29,592.99</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">34</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+						<td width="40">12</td>								
+						<td width="65">720</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Antifoam</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Albaflow FFC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-9.989</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-9.989</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>-7,991.04</p></td>
+                        <td width="80" align="center">122</td>
+						<td width="" align="center">53</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+						<td width="40">13</td>								
+						<td width="65">721</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Peroxide Stabilizer</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Clarite CBB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.292</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.292</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">83</td>
+						<td width="" align="center">72</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+						<td width="40">14</td>								
+						<td width="65">722</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Cotton</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sapamine CSN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+						<td width="40">15</td>								
+						<td width="65">723</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Sequesterent Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Ladiquest 1097 U</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>184.750</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>184.750</p></td>
+                        <td width="80" align="right"><p>129.03</p></td>
+                        <td width="120" align="right"><p>23,838.71</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+						<td width="40">16</td>								
+						<td width="65">724</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Detergent And Scouring Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invatex CS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>69.675</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>69.675</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>55,740.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+						<td width="40">17</td>								
+						<td width="65">725</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Detergent And Scouring Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invatex CRA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>118.300</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>118.300</p></td>
+                        <td width="80" align="right"><p>440.00</p></td>
+                        <td width="120" align="right"><p>52,052.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+						<td width="40">18</td>								
+						<td width="65">726</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Anitcreasing Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Albafluid C</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>38.526</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>38.526</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">45</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_19','#FFFFFF')" id="tr_19">
+						<td width="40">19</td>								
+						<td width="65">727</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Cotton Leveling</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Albatex DBC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-108.877</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-108.877</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>-87,101.60</p></td>
+                        <td width="80" align="center">122</td>
+						<td width="" align="center">60</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_20','#E9F3FF')" id="tr_20">
+						<td width="40">20</td>								
+						<td width="65">728</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Sequesterent Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invatex SA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>1.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_21','#FFFFFF')" id="tr_21">
+						<td width="40">21</td>								
+						<td width="65">729</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Sequesterent Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invadine DA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">129</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_22','#E9F3FF')" id="tr_22">
+						<td width="40">22</td>								
+						<td width="65">730</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Black</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Foron Black SWF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-34.605</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-34.605</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">60</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_23','#FFFFFF')" id="tr_23">
+						<td width="40">23</td>								
+						<td width="65">809</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_24','#E9F3FF')" id="tr_24">
+						<td width="40">24</td>								
+						<td width="65">810</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Fix 107D</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>1,500.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">88</td>
+						<td width="" align="center">88</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_25','#FFFFFF')" id="tr_25">
+						<td width="40">25</td>								
+						<td width="65">811</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Fix 257D</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_26','#E9F3FF')" id="tr_26">
+						<td width="40">26</td>								
+						<td width="65">812</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Couper EL-594HN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_27','#FFFFFF')" id="tr_27">
+						<td width="40">27</td>								
+						<td width="65">813</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Plaster EH-HN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_28','#E9F3FF')" id="tr_28">
+						<td width="40">28</td>								
+						<td width="65">883</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix Supra Yellow EXF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p></p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_29','#FFFFFF')" id="tr_29">
+						<td width="40">29</td>								
+						<td width="65">884</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix Supra Red EXF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p></p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_30','#E9F3FF')" id="tr_30">
+						<td width="40">30</td>								
+						<td width="65">885</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix Supra Yellow EXF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>88.148</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>88.148</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>70,518.40</p></td>
+                        <td width="80" align="center">122</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_31','#FFFFFF')" id="tr_31">
+						<td width="40">31</td>								
+						<td width="65">886</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix Supra Red EXF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_32','#E9F3FF')" id="tr_32">
+						<td width="40">32</td>								
+						<td width="65">887</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>PX 6000 W</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_33','#FFFFFF')" id="tr_33">
+						<td width="40">33</td>								
+						<td width="65">888</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>PB 50</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_34','#E9F3FF')" id="tr_34">
+						<td width="40">34</td>								
+						<td width="65">889</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Peroxide Killer</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invazime ZAT</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_35','#FFFFFF')" id="tr_35">
+						<td width="40">35</td>								
+						<td width="65">890</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>PW-100</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_36','#E9F3FF')" id="tr_36">
+						<td width="40">36</td>								
+						<td width="65">891</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>PC-50</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.260</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.260</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">59</td>
+						<td width="" align="center">59</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_37','#FFFFFF')" id="tr_37">
+						<td width="40">37</td>								
+						<td width="65">892</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Fixeing Agent</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.749</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.749</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">83</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_38','#E9F3FF')" id="tr_38">
+						<td width="40">38</td>								
+						<td width="65">893</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Remazol Br Yellow 3GL</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">129</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_39','#FFFFFF')" id="tr_39">
+						<td width="40">39</td>								
+						<td width="65">894</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Cotton</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Serasoft NSP</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_40','#E9F3FF')" id="tr_40">
+						<td width="40">40</td>								
+						<td width="65">895</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Silicone</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Forsoft FT-30</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>104.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>104.000</p></td>
+                        <td width="80" align="right"><p>65.00</p></td>
+                        <td width="120" align="right"><p>6,760.00</p></td>
+                        <td width="80" align="center">188</td>
+						<td width="" align="center">31</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_41','#FFFFFF')" id="tr_41">
+						<td width="40">41</td>								
+						<td width="65">896</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Silicone</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Forsoft NP</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-100.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-100.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">178</td>
+						<td width="" align="center">178</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_42','#E9F3FF')" id="tr_42">
+						<td width="40">42</td>								
+						<td width="65">897</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Red</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil Flavin 10GFF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_43','#FFFFFF')" id="tr_43">
+						<td width="40">43</td>								
+						<td width="65">898</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Red</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil Red GFF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_44','#E9F3FF')" id="tr_44">
+						<td width="40">44</td>								
+						<td width="65">899</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Red</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_45','#FFFFFF')" id="tr_45">
+						<td width="40">45</td>								
+						<td width="65">900</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Red</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil Red 3 BFF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_46','#E9F3FF')" id="tr_46">
+						<td width="40">46</td>								
+						<td width="65">901</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Soaping Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Innocol RD</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-19.200</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-19.200</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">93</td>
+						<td width="" align="center">93</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_47','#FFFFFF')" id="tr_47">
+						<td width="40">47</td>								
+						<td width="65">902</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Sequesterent Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Innoquest 1008</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_48','#E9F3FF')" id="tr_48">
+						<td width="40">48</td>								
+						<td width="65">903</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Golden Yellow</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaktive Yellow S3R</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-2.200</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-2.200</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">90</td>
+						<td width="" align="center">90</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_49','#FFFFFF')" id="tr_49">
+						<td width="40">49</td>								
+						<td width="65">904</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_50','#E9F3FF')" id="tr_50">
+						<td width="40">50</td>								
+						<td width="65">905</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaktive Red S2B</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">72</td>
+						<td width="" align="center">72</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_51','#FFFFFF')" id="tr_51">
+						<td width="40">51</td>								
+						<td width="65">906</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaktive Blue SGLD</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>730.872</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>730.872</p></td>
+                        <td width="80" align="right"><p>13.76</p></td>
+                        <td width="120" align="right"><p>10,060.23</p></td>
+                        <td width="80" align="center">125</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_52','#E9F3FF')" id="tr_52">
+						<td width="40">52</td>								
+						<td width="65">907</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment past</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Ryudye-W-KN PAI P-75</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_53','#FFFFFF')" id="tr_53">
+						<td width="40">53</td>								
+						<td width="65">908</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Washing Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>For Cat NCH</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>530.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>530.000</p></td>
+                        <td width="80" align="right"><p>37.16</p></td>
+                        <td width="120" align="right"><p>19,695.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">59</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_54','#E9F3FF')" id="tr_54">
+						<td width="40">54</td>								
+						<td width="65">909</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Washing Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>For Bind OB-45</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>120.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>120.000</p></td>
+                        <td width="80" align="right"><p>1,043.08</p></td>
+                        <td width="120" align="right"><p>125,169.23</p></td>
+                        <td width="80" align="center">125</td>
+						<td width="" align="center">72</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_55','#FFFFFF')" id="tr_55">
+						<td width="40">55</td>								
+						<td width="65">921</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Rubber Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Printperfect 226 EC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_56','#E9F3FF')" id="tr_56">
+						<td width="40">56</td>								
+						<td width="65">922</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Rubber Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Tubvinyl 235 MC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_57','#FFFFFF')" id="tr_57">
+						<td width="40">57</td>								
+						<td width="65">923</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Rubber Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Tubifast AS 30</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_58','#E9F3FF')" id="tr_58">
+						<td width="40">58</td>								
+						<td width="65">924</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Basic Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Caustic Soda Flakes</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_59','#FFFFFF')" id="tr_59">
+						<td width="40">59</td>								
+						<td width="65">925</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Basic Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Hydrogen Peroxide 35%</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Ton</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_60','#E9F3FF')" id="tr_60">
+						<td width="40">60</td>								
+						<td width="65">949</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Basic Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Acetic Acid</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>33,886.752</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>1.485</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>1.485</p></td>
+                        <td width="100" align="right"><p>33,885.267</p></td>
+                        <td width="80" align="right"><p>0.39</p></td>
+                        <td width="120" align="right"><p>13,075.89</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">2</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_61','#FFFFFF')" id="tr_61">
+						<td width="40">61</td>								
+						<td width="65">950</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Navy</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Zamafix Navy Blue BF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>20.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>20.000</p></td>
+                        <td width="80" align="right"><p>80.00</p></td>
+                        <td width="120" align="right"><p>1,600.00</p></td>
+                        <td width="80" align="center">51</td>
+						<td width="" align="center">48</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_62','#E9F3FF')" id="tr_62">
+						<td width="40">62</td>								
+						<td width="65">1420</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Reactive Fixing Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Albafix ECO</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>43.602</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>43.602</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">124</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_63','#FFFFFF')" id="tr_63">
+						<td width="40">63</td>								
+						<td width="65">1422</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Basic Chemical</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Soda Ash</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-170.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-170.000</p></td>
+                        <td width="80" align="right"><p>20.59</p></td>
+                        <td width="120" align="right"><p>-3,500.00</p></td>
+                        <td width="80" align="center">58</td>
+						<td width="" align="center">58</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_64','#E9F3FF')" id="tr_64">
+						<td width="40">64</td>								
+						<td width="65">1464</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Tubiscreen GD 200</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>12.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>12.000</p></td>
+                        <td width="80" align="right"><p>390.00</p></td>
+                        <td width="120" align="right"><p>4,680.00</p></td>
+                        <td width="80" align="center">29</td>
+						<td width="" align="center">29</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_65','#FFFFFF')" id="tr_65">
+						<td width="40">65</td>								
+						<td width="65">1465</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Fixer Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Tubassist FIX 104 W</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>161.358</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>161.358</p></td>
+                        <td width="80" align="right"><p>2.03</p></td>
+                        <td width="120" align="right"><p>327.50</p></td>
+                        <td width="80" align="center">125</td>
+						<td width="" align="center">25</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_66','#E9F3FF')" id="tr_66">
+						<td width="40">66</td>								
+						<td width="65">1466</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Detergent And Scouring Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Felosan NOF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_67','#FFFFFF')" id="tr_67">
+						<td width="40">67</td>								
+						<td width="65">1467</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Soaping Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Eriopon R</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.141</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.141</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">83</td>
+						<td width="" align="center">83</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_68','#E9F3FF')" id="tr_68">
+						<td width="40">68</td>								
+						<td width="65">1468</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Printperfect 226 EC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_69','#FFFFFF')" id="tr_69">
+						<td width="40">69</td>								
+						<td width="65">1469</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Translac Bond 55</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_70','#E9F3FF')" id="tr_70">
+						<td width="40">70</td>								
+						<td width="65">1470</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Tubivis DRL-170</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>210.500</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>210.500</p></td>
+                        <td width="80" align="right"><p>0.80</p></td>
+                        <td width="120" align="right"><p>168.40</p></td>
+                        <td width="80" align="center">124</td>
+						<td width="" align="center">44</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_71','#FFFFFF')" id="tr_71">
+						<td width="40">71</td>								
+						<td width="65">1473</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Binder R-5HN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_72','#E9F3FF')" id="tr_72">
+						<td width="40">72</td>								
+						<td width="65">1474</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Table Gum</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>NK Plaster EH-HN</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">129</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_73','#FFFFFF')" id="tr_73">
+						<td width="40">73</td>								
+						<td width="65">1478</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Black</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil Black WNS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_74','#E9F3FF')" id="tr_74">
+						<td width="40">74</td>								
+						<td width="65">1479</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Golden Yellow</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil G Yellow W3R</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_75','#FFFFFF')" id="tr_75">
+						<td width="40">75</td>								
+						<td width="65">1480</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Polyester Red</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Terasil Red W-4BS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_76','#E9F3FF')" id="tr_76">
+						<td width="40">76</td>								
+						<td width="65">1753</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Discharge Super White</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.500</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.500</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">72</td>
+						<td width="" align="center">72</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_77','#FFFFFF')" id="tr_77">
+						<td width="40">77</td>								
+						<td width="65">1754</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>ND Extra</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_78','#E9F3FF')" id="tr_78">
+						<td width="40">78</td>								
+						<td width="65">1755</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Pigment Paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Retardent Gel</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>188.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>188.000</p></td>
+                        <td width="80" align="right"><p>86.21</p></td>
+                        <td width="120" align="right"><p>16,207.58</p></td>
+                        <td width="80" align="center">142</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_79','#FFFFFF')" id="tr_79">
+						<td width="40">79</td>								
+						<td width="65">2265</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix supra broliant yellow 3GF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_80','#E9F3FF')" id="tr_80">
+						<td width="40">80</td>								
+						<td width="65">2292</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Turquise Blue</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sumifix Supra Turquise Blue G NCC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>49.600</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>49.600</p></td>
+                        <td width="80" align="right"><p>150.00</p></td>
+                        <td width="120" align="right"><p>7,440.00</p></td>
+                        <td width="80" align="center">53</td>
+						<td width="" align="center">51</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_81','#FFFFFF')" id="tr_81">
+						<td width="40">81</td>								
+						<td width="65">2294</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Detergent And Scouring Agent</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Serafil SBS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_82','#E9F3FF')" id="tr_82">
+						<td width="40">82</td>								
+						<td width="65">2295</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Cotton Leveling</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Seragel CFTR</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-1.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-1.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">129</td>
+						<td width="" align="center">129</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_83','#FFFFFF')" id="tr_83">
+						<td width="40">83</td>								
+						<td width="65">2296</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Blue BT</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-19.956</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-19.956</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">93</td>
+						<td width="" align="center">59</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_84','#E9F3FF')" id="tr_84">
+						<td width="40">84</td>								
+						<td width="65">2297</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Red KGC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_85','#FFFFFF')" id="tr_85">
+						<td width="40">85</td>								
+						<td width="65">2298</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Yellow 3GT</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_86','#E9F3FF')" id="tr_86">
+						<td width="40">86</td>								
+						<td width="65">2299</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Black DW</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_87','#FFFFFF')" id="tr_87">
+						<td width="40">87</td>								
+						<td width="65">2300</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Viloet FB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>58.800</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>58.800</p></td>
+                        <td width="80" align="right"><p>2,172.86</p></td>
+                        <td width="120" align="right"><p>127,764.00</p></td>
+                        <td width="80" align="center">90</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_88','#E9F3FF')" id="tr_88">
+						<td width="40">88</td>								
+						<td width="65">2302</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Orange R</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-27.700</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-27.700</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">72</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_89','#FFFFFF')" id="tr_89">
+						<td width="40">89</td>								
+						<td width="65">2303</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Red R</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-0.900</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-0.900</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">72</td>
+						<td width="" align="center">62</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_90','#E9F3FF')" id="tr_90">
+						<td width="40">90</td>								
+						<td width="65">2304</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaprint Pink BB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>8.040</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>8.040</p></td>
+                        <td width="80" align="right"><p>1,746.27</p></td>
+                        <td width="120" align="right"><p>14,040.00</p></td>
+                        <td width="80" align="center">93</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_91','#FFFFFF')" id="tr_91">
+						<td width="40">91</td>								
+						<td width="65">2305</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Printing Dyes</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Bezaflore Yellow BA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-175.900</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-175.900</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">60</td>
+						<td width="" align="center">60</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_92','#E9F3FF')" id="tr_92">
+						<td width="40">92</td>								
+						<td width="65">3344</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Jintex Rs</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_93','#FFFFFF')" id="tr_93">
+						<td width="40">93</td>								
+						<td width="65">3345</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Invatex CS</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invatex CS</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>3,111.884</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>3,111.884</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">264</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_94','#E9F3FF')" id="tr_94">
+						<td width="40">94</td>								
+						<td width="65">3350</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Hydrozen peroxide</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Hydrozen peroxide</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>4,721.989</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>4,721.989</p></td>
+                        <td width="80" align="right"><p>17.23</p></td>
+                        <td width="120" align="right"><p>81,365.81</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">83</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_95','#FFFFFF')" id="tr_95">
+						<td width="40">95</td>								
+						<td width="65">3351</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Castic Soda</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Castic Soda</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>9,000.958</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>9,000.958</p></td>
+                        <td width="80" align="right"><p>10.34</p></td>
+                        <td width="120" align="right"><p>93,034.15</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_96','#E9F3FF')" id="tr_96">
+						<td width="40">96</td>								
+						<td width="65">3352</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Supra Clearn PCLF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p></p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_97','#FFFFFF')" id="tr_97">
+						<td width="40">97</td>								
+						<td width="65">3353</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Supra Clearn PCLF</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Supra Clearn PCLF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_98','#E9F3FF')" id="tr_98">
+						<td width="40">98</td>								
+						<td width="65">3354</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Invatex CRA</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Invatex CRA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>4,748.733</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>4,748.733</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">53</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_99','#FFFFFF')" id="tr_99">
+						<td width="40">99</td>								
+						<td width="65">3355</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Albafluid C</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Albafluid c</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>11,961.664</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>11,961.664</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">264</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_100','#E9F3FF')" id="tr_100">
+						<td width="40">100</td>								
+						<td width="65">3445</td>                                 
+						<td width="100"><p>Auxilary Chemicals</p></td>
+						<td width="100"><p>TXR</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Auxilary</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>2.594</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>2.594</p></td>
+                        <td width="80" align="right"><p>195.00</p></td>
+                        <td width="120" align="right"><p>505.77</p></td>
+                        <td width="80" align="center">83</td>
+						<td width="" align="center">12</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_101','#FFFFFF')" id="tr_101">
+						<td width="40">101</td>								
+						<td width="65">3687</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>PECF</p></td> 
+						<td width="100"><p>FD</p></td> 
+						<td width="180"><p>FD/PECF</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>487.207</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>487.207</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">46</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_102','#E9F3FF')" id="tr_102">
+						<td width="40">102</td>								
+						<td width="65">3688</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>XPA</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/XPA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>477.676</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>477.676</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">17</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_103','#FFFFFF')" id="tr_103">
+						<td width="40">103</td>								
+						<td width="65">3689</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>CIBAC</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/CIBAC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>696.395</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>696.395</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_104','#E9F3FF')" id="tr_104">
+						<td width="40">104</td>								
+						<td width="65">3690</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>SODA</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/SODA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>862.414</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>862.414</p></td>
+                        <td width="80" align="right"><p>52.20</p></td>
+                        <td width="120" align="right"><p>45,017.38</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">26</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_105','#FFFFFF')" id="tr_105">
+						<td width="40">105</td>								
+						<td width="65">3691</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>H2O2</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/H2O2</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>815.851</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>815.851</p></td>
+                        <td width="80" align="right"><p>32.89</p></td>
+                        <td width="120" align="right"><p>26,837.20</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_106','#E9F3FF')" id="tr_106">
+						<td width="40">106</td>								
+						<td width="65">3692</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>EPK</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/EPK</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>1,041.010</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>1,041.010</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">53</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_107','#FFFFFF')" id="tr_107">
+						<td width="40">107</td>								
+						<td width="65">3693</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>ACID</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/ACID</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>608.247</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>608.247</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">17</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_108','#E9F3FF')" id="tr_108">
+						<td width="40">108</td>								
+						<td width="65">3694</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>ENZYME</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/ENZYME</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>762.210</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>762.210</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">53</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_109','#FFFFFF')" id="tr_109">
+						<td width="40">109</td>								
+						<td width="65">3695</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>SIFA</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/SIFA</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>188.060</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>188.060</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">13</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_110','#E9F3FF')" id="tr_110">
+						<td width="40">110</td>								
+						<td width="65">3696</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>COUSTIC</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>FD/COUSTIC</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>3,596.294</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>3,596.294</p></td>
+                        <td width="80" align="right"><p>47.40</p></td>
+                        <td width="120" align="right"><p>170,478.95</p></td>
+                        <td width="80" align="center">118</td>
+						<td width="" align="center">13</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_111','#FFFFFF')" id="tr_111">
+						<td width="40">111</td>								
+						<td width="65">3789</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>RSK</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>DYEING RSK</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>5,087.424</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>5,087.424</p></td>
+                        <td width="80" align="right"><p>1.76</p></td>
+                        <td width="120" align="right"><p>8,977.81</p></td>
+                        <td width="80" align="center">83</td>
+						<td width="" align="center">52</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_112','#E9F3FF')" id="tr_112">
+						<td width="40">112</td>								
+						<td width="65">3831</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Salt</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_113','#FFFFFF')" id="tr_113">
+						<td width="40">113</td>								
+						<td width="65">3893</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Navy</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>DYCH RED D-2B</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>138.800</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>138.800</p></td>
+                        <td width="80" align="right"><p>118.43</p></td>
+                        <td width="120" align="right"><p>16,438.56</p></td>
+                        <td width="80" align="center">61</td>
+						<td width="" align="center">3</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_114','#E9F3FF')" id="tr_114">
+						<td width="40">114</td>								
+						<td width="65">4018</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>65.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_115','#FFFFFF')" id="tr_115">
+						<td width="40">115</td>								
+						<td width="65">4019</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>65.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_116','#E9F3FF')" id="tr_116">
+						<td width="40">116</td>								
+						<td width="65">4020</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>2.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>2.000</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>1,600.00</p></td>
+                        <td width="80" align="center">40</td>
+						<td width="" align="center">40</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_117','#FFFFFF')" id="tr_117">
+						<td width="40">117</td>								
+						<td width="65">4021</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>120.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_118','#E9F3FF')" id="tr_118">
+						<td width="40">118</td>								
+						<td width="65">4022</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Pcs</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>800.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_119','#FFFFFF')" id="tr_119">
+						<td width="40">119</td>								
+						<td width="65">4023</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p></p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p></p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>2.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>2.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">40</td>
+						<td width="" align="center">40</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_120','#E9F3FF')" id="tr_120">
+						<td width="40">120</td>								
+						<td width="65">4026</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Reactive</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Rea-3GH nasim</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>2,997.110</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>2,997.110</p></td>
+                        <td width="80" align="right"><p>150.00</p></td>
+                        <td width="120" align="right"><p>449,566.50</p></td>
+                        <td width="80" align="center">40</td>
+						<td width="" align="center">12</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_121','#FFFFFF')" id="tr_121">
+						<td width="40">121</td>								
+						<td width="65">4030</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Glober Salt</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>B.Glober Salt</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">39</td>
+						<td width="" align="center">39</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_122','#E9F3FF')" id="tr_122">
+						<td width="40">122</td>								
+						<td width="65">4031</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Fucozol</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Ywllow-4gl</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-5.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-5.000</p></td>
+                        <td width="80" align="right"><p>500.00</p></td>
+                        <td width="120" align="right"><p>-2,500.00</p></td>
+                        <td width="80" align="center">40</td>
+						<td width="" align="center">40</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_123','#FFFFFF')" id="tr_123">
+						<td width="40">123</td>								
+						<td width="65">4069</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner Cotton</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Sapamine FPG</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>308.98</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">36</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_124','#E9F3FF')" id="tr_124">
+						<td width="40">124</td>								
+						<td width="65">4079</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Black</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Astrox DB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>-5.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>-5.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center">36</td>
+						<td width="" align="center">36</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_125','#FFFFFF')" id="tr_125">
+						<td width="40">125</td>								
+						<td width="65">4086</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Disperse</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Disperse nasim dyes</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>1,100.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>1,100.000</p></td>
+                        <td width="80" align="right"><p>120.00</p></td>
+                        <td width="120" align="right"><p>132,000.00</p></td>
+                        <td width="80" align="center">34</td>
+						<td width="" align="center">33</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_126','#E9F3FF')" id="tr_126">
+						<td width="40">126</td>								
+						<td width="65">4094</td>                                 
+						<td width="100"><p>Auxilary Chemicals</p></td>
+						<td width="100"><p>TXR</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Peroxide Killer NMTest</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>2,570.000</p></td>
+						<td width="80" align="right"><p>45.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>45.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>2,615.000</p></td>
+                        <td width="80" align="right"><p>82.76</p></td>
+                        <td width="120" align="right"><p>216,420.52</p></td>
+                        <td width="80" align="center">32</td>
+						<td width="" align="center">2</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_127','#FFFFFF')" id="tr_127">
+						<td width="40">127</td>								
+						<td width="65">4100</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>S2SO4</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Salfuric Acid-S2</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>320.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>320.000</p></td>
+                        <td width="80" align="right"><p>5,616.00</p></td>
+                        <td width="120" align="right"><p>1,797,120.00</p></td>
+                        <td width="80" align="center">31</td>
+						<td width="" align="center">25</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_128','#E9F3FF')" id="tr_128">
+						<td width="40">128</td>								
+						<td width="65">4101</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>DISPERSE 2015</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>DIS-CORA-RED-MD</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_129','#FFFFFF')" id="tr_129">
+						<td width="40">129</td>								
+						<td width="65">4102</td>                                 
+						<td width="100"><p>Dyes</p></td>
+						<td width="100"><p>Reactive</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>REMA BLUE BB</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>480.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>480.000</p></td>
+                        <td width="80" align="right"><p>92.00</p></td>
+                        <td width="120" align="right"><p>44,160.00</p></td>
+                        <td width="80" align="center">8</td>
+						<td width="" align="center">4</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_130','#E9F3FF')" id="tr_130">
+						<td width="40">130</td>								
+						<td width="65">4103</td>                                 
+						<td width="100"><p>Auxilary Chemicals</p></td>
+						<td width="100"><p>ANTI CREASING</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>CIBAFLUID-C</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_131','#FFFFFF')" id="tr_131">
+						<td width="40">131</td>								
+						<td width="65">4104</td>                                 
+						<td width="100"><p>Auxilary Chemicals</p></td>
+						<td width="100"><p>POLYESTER SOAP</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>BATGEN-DLP</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.00</p></td>
+                        <td width="120" align="right"><p>0.00</p></td>
+                        <td width="80" align="center"></td>
+						<td width="" align="center"></td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_132','#E9F3FF')" id="tr_132">
+						<td width="40">132</td>								
+						<td width="65">4142</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Enzyme paste</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Enzyme Paste-E2</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>6,850.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>6,850.000</p></td>
+                        <td width="80" align="right"><p>91.88</p></td>
+                        <td width="120" align="right"><p>629,343.75</p></td>
+                        <td width="80" align="center">29</td>
+						<td width="" align="center">25</td>
+					</tr>
+                					<tr bgcolor="#FFFFFF" style="color:#000000" onclick="change_color('tr_133','#FFFFFF')" id="tr_133">
+						<td width="40">133</td>								
+						<td width="65">4170</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Softner</p></td> 
+						<td width="100"><p></p></td> 
+						<td width="180"><p>Softner-R1</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>250.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>250.000</p></td>
+                        <td width="80" align="right"><p>71.43</p></td>
+                        <td width="120" align="right"><p>17,857.14</p></td>
+                        <td width="80" align="center">50</td>
+						<td width="" align="center">47</td>
+					</tr>
+                					<tr bgcolor="#E9F3FF" style="color:#000000" onclick="change_color('tr_134','#E9F3FF')" id="tr_134">
+						<td width="40">134</td>								
+						<td width="65">4171</td>                                 
+						<td width="100"><p>Chemicals</p></td>
+						<td width="100"><p>Albatex DBC</p></td> 
+						<td width="100"><p>Formic Acid</p></td> 
+						<td width="180"><p>Formic Acid liquid</p></td> 
+						<td width="70"><p></p></td>
+                        <td width="60" align="center"><p>Kg</p></td>  
+						<td width="110" align="right"><p>108.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+                        <td width="80" align="right"><p>0.000</p></td>
+						<td width="80" align="right"><p>0.000</p></td>
+						<td width="100" align="right"><p>0.000</p></td>
+                        <td width="100" align="right"><p>108.000</p></td>
+                        <td width="80" align="right"><p>664.23</p></td>
+                        <td width="120" align="right"><p>71,737.14</p></td>
+                        <td width="80" align="center">30</td>
+						<td width="" align="center">27</td>
+					</tr>
+                        </table>
+        <table style="width:1940px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_body_footer">
+        	<tfoot>
+            	<tr>
+                	<th width="40">&nbsp;</th>
+                	<th width="65">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="100">&nbsp;</th>
+                	<th width="180">&nbsp;</th>
+                	<th width="70">&nbsp;</th>
+                	<th width="60">&nbsp;</th>
+                	<th width="110">99,492.250</th>
+                	<th width="80">45.000</th>
+                    <th width="80">0.000</th>
+                    <th width="80">0.000</th>
+                    <th width="100">45.000</th>
+                    <th width="80">1.485</th>
+                    <th width="80">0.000</th>
+                    <th width="80">0.000</th>
+                    <th width="100">1.485</th>
+                    <th width="100">99,535.765</th>
+                    <th width="80"><p>43.51</p></th>
+                    <th width="120"><p>4,330,877.17</p></th>
+                    <th width="80"></th>
+                    <th width="">&nbsp;</th>
+                </tr>
+            </tfoot>
+
+        </table>
+        </div>
+        </div>
+    

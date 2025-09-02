@@ -1,0 +1,1779 @@
+﻿<? 
+header('Content-type:text/html; charset=utf-8');
+session_start();
+if( $_SESSION['logic_erp']['user_id'] == "" ) header("location:login.php");
+require_once('../../../includes/common.php');
+$user_id=$_SESSION['logic_erp']['user_id'];
+$data=$_REQUEST['data'];
+$action=$_REQUEST['action'];
+$colorname_arr=return_library_array( "select id, color_name from  lib_color", "id", "color_name"  );
+$country_arr=return_library_array( "select id, country_name from   lib_country", "id", "country_name");
+$company_arr=return_library_array( "select id, company_name from lib_company", "id", "company_name"  );
+$buyer_short_library=return_library_array( "select id,buyer_name from lib_buyer", "id", "buyer_name"  );
+
+/*if ($action=="load_drop_down_buyer")
+{
+	echo create_drop_down( "cbo_buyer_name", 150, "select a.id,a.buyer_name from lib_buyer a, lib_buyer_tag_company b where a.id=b.buyer_id and b.tag_company=$data and a.status_active=1 and a.is_deleted=0 order by a.buyer_name","id,buyer_name", 1, "-- Select buyer --", 0, "","" );//load_drop_down( 'requires/daily_knitting_production_report_controller',document.getElementById('cbo_company_id').value+'_'+this.value, 'load_drop_machine', 'machine_td' );$location_cond
+  exit();	 
+}*/
+
+if ($action=="load_drop_down_buyer")
+{
+	echo create_drop_down( "cbo_buyer_name", 150, "select buy.id,buy.buyer_name from lib_buyer buy, lib_buyer_tag_company b where buy.status_active =1 and buy.is_deleted=0 and b.buyer_id=buy.id and b.tag_company='$data' $buyer_cond  and buy.id in (select  buyer_id from  lib_buyer_party_type where party_type in (1,3,21,90)) order by buyer_name","id,buyer_name", 1, "-- Select Buyer --", $selected, "" );   	 
+} 
+
+
+
+
+if($db_type==0) $insert_year="SUBSTRING_INDEX(a.insert_date, '-', 1)";
+if($db_type==2) $insert_year="extract( year from b.insert_date)";
+//item style------------------------------//
+if($action=="style_wise_search")
+{		  
+	echo load_html_head_contents("Popup Info","../../../", 1, 1, $unicode);
+	?>
+<script>
+		
+		var selected_id = new Array;
+		var selected_name = new Array;
+    	function check_all_data() {
+			var tbl_row_count = document.getElementById( 'list_view' ).rows.length;
+			tbl_row_count = tbl_row_count - 0;
+			for( var i = 1; i <= tbl_row_count; i++ )
+			{
+			var onclickString = $('#tr_' + i).attr('onclick');
+			var paramArr = onclickString.split("'");
+		    var functionParam = paramArr[1];
+			js_set_value( functionParam );
+		   }
+		}
+		
+		function toggle( x, origColor )
+		 {
+			var newColor = 'yellow';
+			if ( x.style )
+		    { 
+			x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+		    }
+		}
+		
+		function js_set_value( strCon ) 
+		{
+		var splitSTR = strCon.split("_");
+		var str = splitSTR[0];
+		var selectID = splitSTR[1];
+		var selectDESC = splitSTR[2];
+		toggle( document.getElementById( 'tr_' + str ), '#FFFFCC' );
+		if( jQuery.inArray( selectID, selected_id ) == -1 ) {
+			selected_id.push( selectID );
+			selected_name.push( selectDESC );					
+		}
+		else {
+			for( var i = 0; i < selected_id.length; i++ ) {
+				if( selected_id[i] == selectID ) break;
+			}
+			selected_id.splice( i, 1 );
+			selected_name.splice( i, 1 ); 
+		}
+		var id = ''; var name = ''; var job = '';
+		for( var i = 0; i < selected_id.length; i++ ) {
+			id += selected_id[i] + ',';
+			name += selected_name[i] + ','; 
+		}
+		id 		= id.substr( 0, id.length - 1 );
+		name 	= name.substr( 0, name.length - 1 ); 
+		$('#txt_selected_id').val( id );
+		$('#txt_selected').val( name ); 
+		}
+    </script>
+<?
+	extract($_REQUEST);
+	if($company==0) $company_name=""; else $company_name="and a.company_name=$company";
+	if($buyer==0) $buyer_name=""; else $buyer_name="and a.buyer_name=$buyer";
+	if(str_replace("'","",$job_id)!="")  $job_cond="and b.id in(".str_replace("'","",$job_id).")";
+    else  if (str_replace("'","",$job_no)=="") $job_cond=""; else $job_cond="and b.job_no_mst='".$job_no."'";
+	$sql = "select a.id,a.style_ref_no,b.po_number,a.job_no_prefix_num,$insert_year as year from wo_po_details_master a,wo_po_break_down b where a.job_no=b.job_no_mst $company_name $buyer_name $job_cond order by job_no_prefix_num"; 
+	echo create_list_view("list_view", "Style Refference,Order Number,Job no,Year","150,120,100,100","480","310",0, $sql , "js_set_value", "id,style_ref_no", "", 1, "0", $arr, "style_ref_no,po_number,job_no_prefix_num,year", "","setFilterGrid('list_view',-1)","0","",1) ;	
+	echo "<input type='hidden' id='txt_selected_id' />";
+	echo "<input type='hidden' id='txt_selected' />";
+	exit();
+}
+
+//order wise browse------------------------------//
+if($action=="job_wise_search")
+{		  
+	echo load_html_head_contents("Popup Info","../../../", 1, 1, $unicode);
+	?>
+    <script>
+		var selected_id = new Array;
+		var selected_name = new Array;
+    	function check_all_data()
+		{
+			var tbl_row_count = document.getElementById( 'list_view' ).rows.length;
+			tbl_row_count = tbl_row_count - 0;
+			for( var i = 1; i <= tbl_row_count; i++ )
+		    {
+			var onclickString = $('#tr_' + i).attr('onclick');
+			var paramArr = onclickString.split("'");
+			var functionParam = paramArr[1];
+			js_set_value( functionParam );
+			}
+		}
+		
+		function toggle( x, origColor )
+			{
+			var newColor = 'yellow';
+			if ( x.style )
+			{ 
+			x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+			}
+		    }
+		
+		function js_set_value( strCon ) 
+		{
+			var splitSTR = strCon.split("_");
+			var str = splitSTR[0];
+			var selectID = splitSTR[1];
+			var selectDESC = splitSTR[2];
+			toggle( document.getElementById( 'tr_' + str ), '#FFFFCC' );
+			if( jQuery.inArray( selectID, selected_id ) == -1 )
+		    {
+			selected_id.push( selectID );
+			selected_name.push( selectDESC );					
+			}
+			else
+			{
+			for( var i = 0; i < selected_id.length; i++ ) 
+			{
+			if( selected_id[i] == selectID ) break;
+			}
+			selected_id.splice( i, 1 );
+			selected_name.splice( i, 1 ); 
+			}
+			var id = ''; var name = ''; var job = '';
+			for( var i = 0; i < selected_id.length; i++ ) 
+			{
+			id += selected_id[i] + ',';
+			name += selected_name[i] + ','; 
+			}
+			id 		= id.substr( 0, id.length - 1 );
+			name 	= name.substr( 0, name.length - 1 ); 
+			$('#txt_selected_id').val( id );
+			$('#txt_selected').val( name ); 
+		}
+    </script>
+<?
+	extract($_REQUEST);
+	if($company==0) $company_name=""; else $company_name=" and b.company_name=$company";//job_no
+	if($buyer==0) $buyer_name=""; else $buyer_name="and b.buyer_name=$buyer";
+	$sql = "select distinct b.id,a.po_number,a.job_no_mst,b.style_ref_no,b.job_no_prefix_num,$insert_year as year
+		    from wo_po_break_down a, wo_po_details_master b where a.job_no_mst=b.job_no and  a.is_deleted=0 and a.status_active=1 and 
+	        b.is_deleted=0 and b.is_deleted=0 $company_name  $buyer_name order by job_no_mst";
+	echo create_list_view("list_view", "Order Number,Job No,Year,Style Ref","130,130,80,80","500","310",0, $sql , "js_set_value", "id,job_no_mst", "", 1, "0", $arr, "po_number,job_no_prefix_num,year,style_ref_no", "","setFilterGrid('list_view',-1)","0","",1) ;	
+	echo "<input type='hidden' id='txt_selected_id' />";
+	echo "<input type='hidden' id='txt_selected' />";
+	exit();
+}
+
+
+//order wise browse------------------------------//
+if($action=="order_wise_search")
+{		  
+	echo load_html_head_contents("Popup Info","../../../", 1, 1, $unicode);
+	?>
+    <script>
+	var selected_id = new Array;
+	var selected_name = new Array;
+    function check_all_data()
+	{
+	var tbl_row_count = document.getElementById( 'list_view' ).rows.length;
+	tbl_row_count = tbl_row_count - 0;
+	for( var i = 1; i <= tbl_row_count; i++ ) 
+	{
+		var onclickString = $('#tr_' + i).attr('onclick');
+		var paramArr = onclickString.split("'");
+		var functionParam = paramArr[1];
+		js_set_value( functionParam );
+	}
+	}
+		
+	function toggle( x, origColor )
+	{
+		var newColor = 'yellow';
+		if ( x.style ) 
+		{ 
+		x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+		}
+	}
+		
+		function js_set_value( strCon ) 
+		{
+		var splitSTR = strCon.split("_");
+		var str = splitSTR[0];
+		var selectID = splitSTR[1];
+		var selectDESC = splitSTR[2];
+		toggle( document.getElementById( 'tr_' + str ), '#FFFFCC' );
+				
+		if( jQuery.inArray( selectID, selected_id ) == -1 )
+		{
+		selected_id.push( selectID );
+		selected_name.push( selectDESC );					
+		}
+		else
+	    {
+		for( var i = 0; i < selected_id.length; i++ )
+		 {
+		 if( selected_id[i] == selectID ) break;
+		 }
+		 selected_id.splice( i, 1 );
+		 selected_name.splice( i, 1 ); 
+		}
+		var id = ''; var name = ''; var job = '';
+		for( var i = 0; i < selected_id.length; i++ )
+		 {
+		 id += selected_id[i] + ',';
+		 name += selected_name[i] + ','; 
+		 }
+		id 		= id.substr( 0, id.length - 1 );
+		name 	= name.substr( 0, name.length - 1 ); 
+		$('#txt_selected_id').val( id );
+		$('#txt_selected').val( name ); 
+		}
+    </script>
+<?
+	extract($_REQUEST);
+	//echo $job_no;die;
+	if($company==0) $company_name=""; else $company_name=" and b.company_name=$company";
+	if($buyer==0) $buyer_name=""; else $buyer_name="and b.buyer_name=$buyer";
+	if(str_replace("'","",$job_id)!="")  $job_cond="and a.id in(".str_replace("'","",$job_id).")";
+    else  if (str_replace("'","",$job_no)=="") $job_cond=""; else $job_cond="and a.job_no_mst='".$job_no."'";
+	
+	if(str_replace("'","",$style_id)!="")  $style_cond="and b.id in(".str_replace("'","",$style_id).")";
+    else  if (str_replace("'","",$style_no)=="") $style_cond=""; else $style_cond="and b.style_ref_no='".$style_no."'";
+	$sql = "select distinct a.id,a.po_number,b.style_ref_no,b.job_no_prefix_num,$insert_year as year from wo_po_break_down a, wo_po_details_master b where a.job_no_mst=b.job_no $company_name $job_cond  $buyer_name $style_cond order by job_no_prefix_num";
+	//echo $sql;die;
+	echo create_list_view("list_view", "Order Number,Job No, Year,Style Ref","150,100,100,150","550","310",0, $sql , "js_set_value", "id,po_number", "", 1, "0", $arr, "po_number,job_no_prefix_num,year,style_ref_no", "","setFilterGrid('list_view',-1)","0","",1) ;	
+	echo "<input type='hidden' id='txt_selected_id' />";
+	echo "<input type='hidden' id='txt_selected' />";
+	exit();
+}
+
+
+
+if($action=="generate_report")
+{ 
+    $process = array( &$_POST );
+    extract(check_magic_quote_gpc( $process ));
+	$lineArr = return_library_array("select id,line_name from lib_sewing_line","id","line_name"); 
+	$prod_reso_arr=return_library_array( "select id, line_number from prod_resource_mst",'id','line_number');
+
+	$job_cond_id=""; 
+	$style_cond="";
+	$order_cond="";
+   	if(str_replace("'","",$cbo_company_name)==0) $company_name=""; else $company_name=" and b.company_name=".str_replace("'","",$cbo_company_name)."";
+	if(str_replace("'","",$cbo_buyer_name)==0)  $buyer_name=""; else $buyer_name="and b.buyer_name=".str_replace("'","",$cbo_buyer_name)."";
+	if(str_replace("'","",$hidden_job_id)!="")  $job_cond_id="and b.id in(".str_replace("'","",$hidden_job_id).")";
+	else  if (str_replace("'","",$txt_job_no)=="") $job_cond_id=""; else $job_cond_id="and b.job_no_prefix_num='".str_replace("'","",$txt_job_no)."'";
+	if(str_replace("'","",$hidden_style_id)!="")  $style_cond="and b.id in(".str_replace("'","",$hidden_style_id).")";
+	else  if (str_replace("'","",$txt_style_no)=="") $style_cond=""; else $style_cond="and b.style_ref_no like '%".str_replace("'","",$txt_style_no)."%' ";
+	if (str_replace("'","",$hidden_order_id)!=""){ $order_cond="and a.id in (".str_replace("'","",$hidden_order_id).")";$job_cond=""; }
+	else if (str_replace("'","",$txt_order_no)=="") $order_cond=""; else $order_cond="and a.po_number like '%".str_replace("'","",$txt_order_no)."%' "; 
+	$shipping_status_cond="";
+	if(str_replace("'","",$cbo_status)==3) $shipping_status_cond=" and d.shiping_status=3";
+	else if(str_replace("'","",$cbo_status)==2) $shipping_status_cond=" and d.shiping_status!=3";
+	else $shipping_status_cond="";
+	$prod_reso_allo=return_field_value("auto_update","variable_settings_production","company_name=$cbo_company_name and variable_list=23 and is_deleted=0 and status_active=1");
+    $variable_arr=sql_select("select cutting_update,printing_emb_production,sewing_production,cutting_input from variable_settings_production where company_name=".str_replace("'","",$cbo_company_name)." and variable_list=1 and status_active=1");
+	foreach($variable_arr as $row_var)
+	{
+    $variable_cutting=$row_var[csf('cutting_update')];
+    $variable_print=$row_var[csf('printing_emb_production')];	
+    $variable_delivery=$row_var[csf('cutting_input')];	
+    $variable_sew=$row_var[csf('sewing_production')];		
+	}
+    if($variable_cutting!=$variable_print || $variable_cutting!=$variable_delivery || $variable_cutting!=$variable_sew )
+	{ 
+       if($variable_cutting==1)
+	   {
+	   ?>	
+	   <script>
+	   alert("Report Can't be generated dew to mixed variable setting for production update.(Pls. contact to system admin)");
+		// return;
+	   </script>	
+	   <?
+	   die;	
+	  }
+  }
+ $po_number_data=array();
+ $production_data_arr=array();
+ $po_number_id=array();
+
+ if($variable_cutting==2 || $variable_cutting==3)
+      {
+	  if(str_replace("'","",trim($txt_date_from))=="" || str_replace("'","",trim($txt_date_to))=="") $country_ship_date="";
+	  else $country_ship_date=" and d.country_ship_date between $txt_date_from and $txt_date_to";
+
+      $pro_date_sql=sql_select ("SELECT  a.id,a.job_no_mst,a.po_number,d.order_quantity as order_qty,d.plan_cut_qnty as plan_qty,b.buyer_name,
+	  b.style_ref_no as style,d.country_ship_date,d.color_number_id,d.item_number_id
+	  from wo_po_break_down a,wo_po_details_master b, wo_po_color_size_breakdown d
+	  where a.job_no_mst=b.job_no and a.id=d.po_break_down_id and  a.job_no_mst=d.job_no_mst and  a.is_deleted=0 and a.status_active=1 and 
+	  b.is_deleted=0 and d.status_active=1 and d.is_deleted=0 and
+	  
+	  b.status_active=1 $company_name $buyer_name $style_cond $order_cond $job_cond_id $country_ship_date $shipping_status_cond order by a.job_no_mst,a.po_number,d.country_ship_date");
+	  $po_id_marge=array();
+	  $po_country_arr=array();
+	  $po_plan_cutqty_arr=array();
+	  foreach($pro_date_sql as $row)
+	  {
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['id']=$row[csf('id')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['job_no']=$row[csf('job_no_mst')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['po_number']=$row[csf('po_number')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['po_quantity']+=$row[csf('order_qty')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['plan_qty']+=$row[csf('plan_qty')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['buyer_name']=$row[csf('buyer_name')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['style']=$row[csf('style')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['item_number_id'][]=$row[csf('item_number_id')];
+	  $po_number_data[$row[csf('id')]][$row[csf('country_ship_date')]]['color_id']=$row[csf('color_number_id')];
+	  $po_plan_cutqty_arr[$row[csf('id')]]['plan_qty']+=$row[csf('plan_qty')];
+	  
+	  if(!in_array($row[csf('country_ship_date')],$po_country_arr[$row[csf('id')]]))
+   	  {
+		
+	  $po_id_marge[$row[csf('id')]]['marge_ship_date']+=1;
+	  }
+	  $po_country_arr[$row[csf('id')]][$row[csf('country_ship_date')]]=$row[csf('country_ship_date')];
+	  $po_number_id[]=$row[csf('id')];	
+	  }
+	   
+	  $sew_line_arr=array();
+	  if($db_type==0)
+	  {
+	  $sql_line=sql_select("select group_concat(distinct a.sewing_line) as line_id,a.po_break_down_id from pro_garments_production_mst a 
+	  where  a.production_type='4' and a.is_deleted=0 and a.status_active=1 and a.production_date=".$txt_production_date."
+	   group by a.po_break_down_id");
+	  }
+	  if($db_type==2)
+	  {
+	
+	  $sql_line=sql_select("select listagg(cast(a.sewing_line as varchar2(2000)),',') within group (order by a.sewing_line) as line_id,
+	  a.po_break_down_id ,c.country_ship_date
+	  from pro_garments_production_dtls b,pro_garments_production_mst a,wo_po_color_size_breakdown c 
+	  where a.id=b.mst_id and a.status_active=1 and a.is_deleted=0 and c.status_active=1 and c.is_deleted=0
+	  and b.color_size_break_down_id=c.id  and a.po_break_down_id=c.po_break_down_id and a.production_type='4' and a.is_deleted=0 and a.status_active=1
+	  and a.production_date=".$txt_production_date."
+	  group by a.po_break_down_id,c.country_ship_date");
+	  }
+	  foreach($sql_line as $row_sew)
+	  {
+	  $sew_line_arr[$row_sew[csf('po_break_down_id')]][$row_sew[csf('country_ship_date')]]['line']= implode(',',array_unique(explode(',',$row_sew[csf('line_id')])));
+	  }
+	  $po_number_id=implode(",",array_unique($po_number_id));
+	  if($po_number_id=="") $po_number_id=0;
+	 /* $min_production=" select a.po_break_down_id,c.color_number_id,
+	   min(CASE WHEN b.production_type =2 and a.embel_name=1 and a.production_date<='".$txt_production_date."' THEN a.production_date end) 
+	   AS min_printin_date,
+	   min(CASE WHEN b.production_type =2 and a.embel_name=1 and a.production_date<='".$txt_production_date."' THEN a.production_date end)
+	   as min_embl_date
+	   
+	   
+	    from  pro_garments_production_dtls b,pro_garments_production_mst a,wo_po_color_size_breakdown c where a.id=b.mst_id 
+	   and b.color_size_break_down_id=c.id  and a.po_break_down_id=c.po_break_down_id  and a.po_break_down_id in (".str_replace("'","",$po_number_id).") group by a.po_break_down_id,c.color_number_id" ;
+	   echo $min_production;die;*/
+	  if($db_type==0) $concate_item=" group_concat(distinct a.sewing_line) as line_id";
+	  if($db_type==2) $concate_item=" listagg(cast(a.sewing_line as varchar2(2000)),',') within group (order by a.sewing_line) as line_id "; 
+	  $production_mst_sql=sql_select("select a.po_break_down_id,c.country_ship_date, $concate_item,
+	  sum(CASE WHEN b.production_type =1 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS cutting_qnty,
+	  sum(CASE WHEN b.production_type =1 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS cutting_total,    
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=1 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS printing_qnty,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=1 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS printing_qnty_total ,
+	  sum(CASE WHEN b.production_type =3 and a.embel_name=1 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS printreceived_qnty,
+	  sum(CASE WHEN b.production_type =3 and a.embel_name=1 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS printreceived_total,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=2 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END)
+	  AS embl_qnty,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=2 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END)
+	  AS embl_total,
+	  sum(CASE WHEN b.production_type =3  and a.embel_name=2 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS emblreceived_qnty,
+	  sum(CASE WHEN b.production_type =3  and a.embel_name=2 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS emblreceived_total,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=3 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS wash_qnty,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=3 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS wash_total,
+	  sum(CASE WHEN b.production_type =3 and a.embel_name=3 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS washreceived_qnty,
+	  sum(CASE WHEN b.production_type =3 and a.embel_name=3 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS washreceived_total,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=4 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END)
+	  AS sp_qnty,
+	  sum(CASE WHEN b.production_type =2 and a.embel_name=4 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END)
+	  AS sp_qnty_total ,
+	  sum(CASE WHEN b.production_type =3  and a.embel_name=4 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS spreceived_qnty,
+	  sum(CASE WHEN b.production_type =3  and a.embel_name=4 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) 
+	  AS spreceived_totol,
+	  min(CASE WHEN b.production_type =4 THEN a.production_date end) AS min_input_date,
+	  min(CASE WHEN b.production_type =2 and a.embel_name=2 and a.production_date<=".$txt_production_date." THEN a.production_date end)
+	  as min_embl_date,
+	  sum(CASE WHEN b.production_type =4 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS sewingin_qnty,
+	  sum(CASE WHEN b.production_type =4 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS sewingin_total,
+	  sum(CASE WHEN b.production_type =5 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS sewingout_qnty,
+	  sum(CASE WHEN b.production_type =5 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS sewingout_total,
+	  sum(CASE WHEN b.production_type =8 and a.production_date=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS finish_qnty,
+	  sum(CASE WHEN b.production_type =8 and a.production_date<=".$txt_production_date." THEN b.production_qnty ELSE 0 END) AS finish_total
+	  from  pro_garments_production_dtls b,pro_garments_production_mst a,wo_po_color_size_breakdown c where a.id=b.mst_id 
+	  and a.status_active=1 and a.is_deleted=0 and c.status_active=1 and c.is_deleted=0
+	  and b.color_size_break_down_id=c.id  and a.po_break_down_id=c.po_break_down_id and a.po_break_down_id in (".str_replace("'","",$po_number_id).")  group by a.po_break_down_id,c.country_ship_date");
+		   //and a.po_break_down_id in (".str_replace("'","",$po_number_id).")
+       foreach($production_mst_sql as $val)
+	   {
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['cutting_qnty']=$val[csf('cutting_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['cutting_total']=$val[csf('cutting_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['printing_qnty']=$val[csf('printing_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['printreceived_qnty']=$val[csf('printreceived_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['printing_qnty_total']=$val[csf('printing_qnty_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['printreceived_total']=$val[csf('printreceived_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['emblreceived_total']=$val[csf('emblreceived_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['emblreceived_qnty']=$val[csf('emblreceived_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['embl_total']=$val[csf('embl_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['embl_qnty']=$val[csf('embl_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['wash_qnty']=$val[csf('wash_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['wash_total']=$val[csf('wash_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['washreceived_qnty']=$val[csf('washreceived_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['washreceived_total']=$val[csf('washreceived_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sp_qnty']=$val[csf('sp_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sp_qnty_total']=$val[csf('sp_qnty_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['spreceived_qnty']=$val[csf('spreceived_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['spreceived_totol']=$val[csf('spreceived_totol')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['min_input_date']=$val[csf('min_input_date')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['min_embl_date']=$val[csf('min_embl_date')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sewingin_qnty']=$val[csf('sewingin_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sewingin_total']=$val[csf('sewingin_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sewingout_qnty']=$val[csf('sewingout_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['sewingout_total']=$val[csf('sewingout_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['finish_qnty']=$val[csf('finish_qnty')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['finish_total']=$val[csf('finish_total')];
+		$production_data_arr[$val[csf('po_break_down_id')]][$val[csf('country_ship_date')]]['line_id']=$val[csf('line_id')];
+		$po_number_gmt[]=$val[csf('po_break_down_id')];		
+	    }
+	  
+	
+		
+        $sql_fabric_qty=sql_select("SELECT a.po_breakdown_id,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =16 and b.item_category=13 THEN a.quantity
+	    ELSE 0 END ) AS grey_fabric_issue,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =4  AND a.entry_form =16 and b.item_category=13 THEN a.quantity
+	    ELSE 0 END ) AS grey_fabric_issue_return,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =1  AND a.entry_form =37 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS finish_fabric_rece,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =37 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS finish_fabric_rece_return,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =18 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS fabric_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =2 and b.item_category=2  AND a.entry_form =18 THEN a.quantity 
+		ELSE 0 END ) AS fabric_qty_pre,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =5  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_in_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =5  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_in_pre,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =6  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_out_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =6  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_out_pre
+		FROM order_wise_pro_details a,inv_transaction b
+	    WHERE a.trans_id = b.id 
+		and b.status_active=1 and a.entry_form in(18,15,16,37) and a.quantity!=0 and  b.is_deleted=0  AND a.po_breakdown_id in (".str_replace("'","",$po_number_id).") group by a.po_breakdown_id");
+		//AND a.po_breakdown_id in (".str_replace("'","",$po_number_id).")
+		$fabric_pre_qty=array();
+		$fabric_today_qty=array();  
+		$total_fabric=array();
+		$fabric_balance=array();
+		$fabric_wip=array();
+		foreach($sql_fabric_qty as $value)
+		{
+		$fabric_wip[$value[csf("po_breakdown_id")]]['issue']=$value[csf("grey_fabric_issue")]-$value[csf("grey_fabric_issue_return")];
+		$fabric_wip[$value[csf("po_breakdown_id")]]['receive']=$value[csf("finish_fabric_rece")]-$value[csf("finish_fabric_rece_return")];
+		
+	    $fabric_pre_qty[$value[csf("po_breakdown_id")]]=$value[csf("fabric_qty_pre")]+$value[csf("trans_in_pre")]-$value[csf("trans_out_pre")];
+		$fabric_today_qty[$value[csf("po_breakdown_id")]]=$value[csf("fabric_qty")]+$value[csf("trans_in_qty")]-$value[csf("trans_out_qty")];
+			
+		$po_id_fab[]=$value[csf("po_breakdown_id")];
+		}
+		// print_r($fabric_today_qty);die;	
+  	   $sql_sewing=sql_select("SELECT b.po_break_down_id,b.color_number_id,sum( b.cons )/count( b.color_number_id ) AS conjunction,b.pcs
+	   FROM wo_pre_cos_fab_co_avg_con_dtls b, wo_pre_cost_fabric_cost_dtls a
+	   WHERE a.id = b.pre_cost_fabric_cost_dtls_id  AND b.po_break_down_id in (".str_replace("'","",$po_number_id).")
+	   GROUP BY b.po_break_down_id,b.color_number_id,a.body_part_id,pcs");
+						   // AND b.po_break_down_id in (".str_replace("'","",$po_number_id).")
+	  $con_per_pcs=array();
+      foreach($sql_sewing as $row_sew)
+      {
+	  $con_avg[$row_sew[csf('po_break_down_id')]][$row_sew[csf('color_number_id')]]+= str_replace("'","",$row_sew[csf("conjunction")]);
+	  $con_per_pcs[$row_sew[csf('po_break_down_id')]]=$con_avg[$row_sew[csf('po_break_down_id')]][$row_sew[csf('color_number_id')]]/str_replace("'","",$row_sew[csf("pcs")]);
+      }
+      }
+      $sql_tna_date=sql_select("select a.po_number_id, a.task_start_date,a.task_finish_date	from  tna_process_mst a, lib_tna_task b 
+	  where b.task_name=a.task_number  and task_name=84");
+	  $tna_date_arr=array();
+	  foreach($sql_tna_date as $tna_val)
+	  {
+	  $tna_date_arr[$tna_val[csf('po_number_id')]]['tna_start']= $tna_val[csf('task_start_date')];
+	  $tna_date_arr[$tna_val[csf('po_number_id')]]['tna_end']= $tna_val[csf('task_finish_date')];
+	  }
+      //and po_number_id in (".str_replace("'","",$po_number_id).")
+ ?>
+  <fieldset style="width:2430px;">
+        	   <table width="1880"  cellspacing="0"   >
+                    <tr class="form_caption" style="border:none;">
+                           <td colspan="29" align="center" style="border:none;font-size:14px; font-weight:bold" > Daily Cutting And Input Inhand Report</td>
+                    </tr>
+                    <tr style="border:none;">
+                           <td colspan="29" align="center" style="border:none; font-size:16px; font-weight:bold">
+                            Company Name:<? echo $company_library[str_replace("'","",$cbo_company_name)]; ?>                                
+                           </td>
+                     </tr>
+                     <tr style="border:none;">
+                           <td colspan="29" align="center" style="border:none;font-size:12px; font-weight:bold">
+                            <? echo "Date: ". str_replace("'","",$txt_production_date) ;?>
+                           </td>
+                     </tr>
+              </table>
+             <br />	
+             <table cellspacing="0" cellpadding="0" border="1" rules="all"  width="3970" class="rpt_table">
+                <thead>
+                	<tr >
+                       <th width="40" rowspan="2">SL</th>
+                       <th width="80" rowspan="2">Buyer</th>
+                       <th width="100" rowspan="2">Style</th>
+                       <th width="100" rowspan="2">Order No</th>
+                       <th width="100" rowspan="2">Item</th>
+                       <th width="70" rowspan="2">Order Qty.</th>
+                       <th width="70" rowspan="2">Req.Qty Plan </th>
+                       <th width="70" rowspan="2">Actual Ship Date</th>
+                       <th width="70" rowspan="2">Input Date</th>                        
+                       <th width="180" colspan="3">Fini. Fabric Status</th>
+                       <th width="180" colspan="3">Cutting Status</th>
+                       <th width="300" colspan="5">Printing</th>
+                       <th width="300" colspan="5">Embroidery</th>
+                       <th width="300" colspan="5">Wash</th>
+                       <th width="300" colspan="5">Special</th>
+                       <th width="100" rowspan="2">Line No</th>
+                       <th width="300" colspan="6">Sewing Status</th>
+                       <th width="180" colspan="3">Finishing Status</th>
+                       <th width="50" rowspan="2">Runing Line</th>
+                       <th width="70" rowspan="2">Days req.as per Actual prod.</th>
+                       <th width="60" rowspan="2">Days remaning</th>
+                       <th width="60" rowspan="2">Prod.tgt should be per day.</th>
+                       <th width="60" rowspan="2">S/D as per req.day</th>
+                       <th width="80" rowspan="2">Delay/ Early </th>
+                       <th width="60" rowspan="2">Result</th>
+                       <th width="70" rowspan="2">Additional Line Req.</th>
+                       <th width="80" rowspan="2">  Cutting Com.%(Basis On Req.Qty)</th>
+                       <th width="80" rowspan="2">  Printing Com.%(Basis On Req.Qty)</th>
+                       <th width="80" rowspan="2">  Input Com.%(Basis On Req.Qty)</th>
+                       <th width="80" rowspan="2">Output Com.%(Basis On Req.Qty)</th>
+                       <th width="80" rowspan="2">Fini.Com.%(Basis On Order Qty.)</th>
+                       <th  rowspan="2">Remarks</th>
+                    </tr>
+                    <tr>
+                        <th width="60" rowspan="2">Req.Fab</th>
+                        <th width="60" rowspan="2">Rcv.Fab</th>
+                        <th width="60" rowspan="2">Balance</th>
+                        <th width="60" rowspan="2">Daily Cutting</th>
+                        <th width="60" rowspan="2">Cutt.Com</th>
+                        <th width="60" rowspan="2">Balance</th>
+                        <th width="60" rowspan="2">Today Send </th>
+                        <th width="60" rowspan="2">Total Send </th>
+                        <th width="60" rowspan="2">Today Rcvd</th>
+                        <th width="60" rowspan="2">Total Rcvd</th>
+                        <th width="60" rowspan="2">Print Bal</th>
+                        <th width="60" rowspan="2">Today Send</th>
+                        <th width="60" rowspan="2">Total Send</th>
+                        <th width="60" rowspan="2">Today Rcvd </th>
+                        <th width="60" rowspan="2">Total Rcvd </th>
+                        <th width="60" rowspan="2">Embl Bal.</th>
+                        <th width="60" rowspan="2">Today Send</th>
+                        <th width="60" rowspan="2">Total Send</th>
+                        <th width="60" rowspan="2">Today Rcvd </th>
+                        <th width="60" rowspan="2">Total Rcvd </th>
+                        <th width="60" rowspan="2">Wash Bal.</th>
+                        <th width="60" rowspan="2">Today Send</th>
+                        <th width="60" rowspan="2">Total Send </th>
+                        <th width="60" rowspan="2">Today Rcvd </th>
+                        <th width="60" rowspan="2">Total Rcvd </th>
+                        <th width="60" rowspan="2">Sp. Bal.</th>
+                        <th width="60" rowspan="2">Input Today</th>
+                        <th width="60" rowspan="2">Input Total</th>
+                        <th width="60" rowspan="2">Input Stock</th>
+                        <th width="60" rowspan="2">Daily Q.c</th>
+                        <th width="60" rowspan="2">Total QC</th>
+                        <th width="60" rowspan="2">Q.c Bal</th>
+                        <th width="60" rowspan="2">Daily Finishing</th>
+                        <th width="60" rowspan="2">Total Finish </th>
+                        <th width="60" rowspan="2">Balance</th>
+                    </tr>
+                </thead>
+            </table>
+             <div style="max-height:425px; overflow-y:scroll; width:3990px; margin-left:18px" id="scroll_body">
+                    <table cellspacing="0" border="1" class="rpt_table"  width="3970" rules="all" id="table_body" >
+                    <?
+                      $total_cut=0;
+                      $total_print_iss=0;
+					  $total_embl_iss=0;
+					  $total_wash_iss=0;
+					  $total_sp_iss=0;
+                      $total_print_receive=0;
+					  $total_sp_rec=0;
+					  $total_embl_rec=0;
+					  $total_wash_receive=0;
+					  $total_sp_rec=0;
+                      $total_sew_input=0;
+                      $total_sew_out=0;
+					  $total_delivery_cut=0;
+                      $cutting_balance=0;
+					  $print_issue_balance=0;
+					  $print_rec_balance=0;
+				  	  $deliv_cut_bal=0;
+					  $total_sew_input_balance=0;
+					  $input_percentage=0;
+					  $inhand=0;
+				
+                      $i=1;
+					  
+                      
+  foreach($po_number_data as $po_id=>$po_arr)	
+	{
+		
+		 foreach($po_arr as $color_id=>$color_arr)	
+	     {
+ 				
+					//***********************for line************************************************************************************************   
+				$line_id_all=$production_data_arr[$po_id][$color_id]['line_id'];
+				$line_name="";
+				$total_line=0;
+				foreach(array_unique(explode(",",$line_id_all)) as $l_id)
+				{
+					if($line_name!="") $line_name.=",";
+					if($prod_reso_allo==1)	
+					{
+					$line_name.= $lineArr[$prod_reso_arr[$l_id]];
+					}
+					else 
+					{
+					$line_name.= $lineArr[$l_id];
+					}
+					$total_line++;
+				}
+				$item_name="";
+				foreach(array_unique($po_number_data[$po_id][$color_id]['item_number_id']) as $i_id)
+				{
+				if($item_name!="") $item_name.=",";
+				$item_name.= $garments_item[$i_id];
+				}
+			    $fabric_pre=$fabric_pre_qty[$po_id];	
+				$fabric_today=$fabric_today_qty[$po_id];
+				$total_fabric=$fabric_pre+$fabric_today;
+				$possible_cut_qty=$total_fabric/$con_per_pcs[$po_id][$color_id];		
+				if ($i%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";	
+				
+			    $fabric_balance=$fabric_qty-$total_fabric;	
+				$total_cut=$production_data_arr[$po_id][$color_id]['cutting_total'];
+				$cutting_balance=$po_number_data[$po_id][$color_id]['plan_qty']-$total_cut;
+				$total_print_iss=$production_data_arr[$po_id][$color_id]['printing_qnty_total'];
+				$total_embl_iss=$production_data_arr[$po_id][$color_id]['embl_total'];
+				$total_embl_rec=$production_data_arr[$po_id][$color_id]['emblreceived_total'];
+				$total_print_receive=$production_data_arr[$po_id][$color_id]['printreceived_total'];
+				$total_sp_iss=$production_data_arr[$po_id][$color_id]['sp_qnty_total'];
+				$total_wash_receive=$production_data_arr[$po_id][$color_id]['washreceived_total'];
+				$total_wash_iss=$production_data_arr[$po_id][$color_id]['wash_total'];
+				$total_sp_rec=$production_data_arr[$po_id][$color_id]['spreceived_totol'];
+				$total_finish=$production_data_arr[$po_id][$color_id]['finish_total'];
+				$print_balance=$total_print_iss-$total_print_receive;
+				$embl_balance=$total_embl_iss-$total_embl_rec;
+				$wash_balance=$total_wash_iss-$total_wash_receive;
+				$sp_balance=$total_sp_iss-$total_sp_rec;
+				$total_sew_input=$production_data_arr[$po_id][$color_id]['sewingin_total'];
+				$total_sew_out=$production_data_arr[$po_id][$color_id]['sewingout_total'];
+				$total_sew_balance=$po_number_data[$po_id][$color_id]['plan_qty']-$total_sew_out;
+				$input_percentage=($total_sew_input/$po_number_data[$po_id][$color_id]['plan_qty'])*100;
+				$inhand=0;
+				if($total_print_iss!=0 && $total_embl_iss!=0)
+				{
+				if(date("Y-m-d",strtotime($production_data_arr[$po_id][$color_id]['min_printin_date']))<=date("Y-m-d",strtotime($production_data_arr[$po_id][$color_id]['min_embl_date'])))
+				{
+				 $inhand=($total_cut+$total_embl_rec)-($total_sew_input+$total_print_iss);
+			    }
+				else { $inhand=$total_cut-($total_embl_iss-$total_print_receive)-$total_sew_input;	}
+				}
+				else if ($total_print_iss!=0) { $inhand=(($total_cut+$total_print_receive)-($total_print_iss+$total_sew_input));}
+				else if ($total_embl_iss!=0) { $inhand=($total_cut+$total_embl_rec)-($total_embl_iss+$total_sew_input);}
+				// for grand total ********************************************************************************************************************
+				$grand_possible_cut_qty+=$possible_cut_qty;
+				$grand_total_order+=$po_number_data[$po_id][$color_id]['po_quantity'];
+				$grand_total_plan+=$po_number_data[$po_id][$color_id]['plan_qty'];
+				$grand_today_cut+=$production_data_arr[$po_id][$color_id]['cutting_qnty'];
+				$grand_total_cut+=$total_cut;
+				$grand_cutting_balance+=$cutting_balance;
+				$grand_today_print_iss+=$production_data_arr[$po_id][$color_id]['printing_qnty'];
+				$grand_total_print_iss+=$total_print_iss;
+				$grand_today_embl_iss+=$production_data_arr[$po_id][$color_id]['embl_qnty'];
+				$grand_total_embl_iss+=$total_embl_iss;
+				$grand_today_wash_iss+=$production_data_arr[$po_id][$color_id]['wash_qnty'];
+				$grand_total_wash_iss+=$total_wash_iss;
+				$grand_today_sp_iss+=$production_data_arr[$po_id][$color_id]['sp_qnty'];
+				$grand_total_sp_iss+=$total_sp_iss;
+				$grand_today_print_rec+=$production_data_arr[$po_id][$color_id]['printreceived_qnty'];
+				$grand_total_print_rec+=$total_print_receive;
+				$grand_print_issue_balance=$print_issue_balance;
+				$grand_today_wash_rec+=$production_data_arr[$po_id][$color_id]['washreceived_qnty'];
+				$grand_total_wash_rec+=$total_wash_receive;
+				$grand_today_sp_rec+=$production_data_arr[$po_id][$color_id]['spreceived_qnty'];
+				$grand_total_embl_rec+=$total_embl_rec;
+				$grand_today_embl_rec+=$production_data_arr[$po_id][$color_id]['emblreceived_qnty'];
+				$grand_total_sp_rec+=$total_sp_rec;
+				$grand_today_sew+=$production_data_arr[$po_id][$color_id]['sewingin_qnty'];
+				$grand_total_sew+=$total_sew_input;
+				$grand_today_out+=$production_data_arr[$po_id][$color_id]['sewingout_qnty'];
+				$grand_total_out+=$total_sew_out;
+				$grand_total_sew_bal+=$total_sew_balance;
+				$grand_today_finish+=$production_data_arr[$po_id][$color_id]['finish_qnty'];
+				$grand_total_finish+=$total_finish;
+                ?>
+                <tr bgcolor="<? echo $bgcolor; ?>" onclick="change_color('tr_2nd<? echo $i; ?>','<? echo $bgcolor; ?>')" id="tr_2nd<? echo $i; ?>">
+                    <td width="40"><? echo $i; ?></td>
+                    <td width="80"><p><? echo $buyer_short_library[$po_number_data[$po_id][$color_id]['buyer_name']]; ?></p></td>
+                    <td width="100" align="center"><p><? echo $po_number_data[$po_id][$color_id]['style']; ?></p></td>
+                    <td width="100" align="center"><p><? echo $po_number_data[$po_id][$color_id]['po_number'];?></p></td>
+                    <td width="100" align="center"><p><?  echo $item_name; ?></p></td>
+                    <td width="70" align="right"><?  echo $po_number_data[$po_id][$color_id]['po_quantity']; ?></td>
+                    <td width="70" align="right"><?  echo $po_number_data[$po_id][$color_id]['plan_qty']; ?></td>
+                    <td width="70" align="center"><?  echo  change_date_format($color_id);  ?></td>
+                    <td width="70" align="center"><?   echo change_date_format($production_data_arr[$po_id][$color_id]['min_input_date']);  ?></td>
+                    <?
+					if(!in_array($po_id,$po_check_arr))
+   	                {
+					$fabric_qty=$po_plan_cutqty_arr[$po_id]['plan_qty']*$con_per_pcs[$po_id];
+					$grand_fabric_total+=$total_fabric;
+					$grand_total_fabric_qty+=$fabric_qty;
+					$grand_fabric_bal+=$fabric_qty-$total_fabric;
+					?>
+                    <td width="60" align="right"  rowspan="<? echo $po_id_marge[$po_id]['marge_ship_date']; ?>"><? echo number_format($fabric_qty,2); ?></td>
+                    <td width="60" align="right" rowspan="<? echo $po_id_marge[$po_id]['marge_ship_date']; ?>"><? echo number_format($total_fabric,2); ?></td>
+                    <td width="60" align="right" rowspan="<? echo $po_id_marge[$po_id]['marge_ship_date']; ?>"><? echo number_format($fabric_qty-$total_fabric,2); ?></td>
+                    <?
+					}
+					?>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['cutting_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_cut; ?></td>
+                    <td width="60" align="right" title="Plan Cut Qty-Total Cuttin Qty"><?  echo $cutting_balance; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['printing_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['printing_qnty_total']; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['printreceived_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_print_receive; ?></td>
+                    <td width="60" align="right" title="Total Print Issue- Total Print Receive"><?  echo $print_balance; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['embl_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_embl_iss; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['emblreceived_qnty']; ?></td> 
+                    <td width="60" align="right"><?  echo $total_embl_rec; ?></td>
+                    <td width="60" align="right" title="Total Embl. Issue- Total Embl. Receive"><?  echo $embl_balance; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['wash_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_wash_iss; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['washreceived_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_wash_receive; ?></td>
+                    <td width="60" align="right" title="Total Wash Issue- Total Wash Receive"><?  echo $wash_balance; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['sp_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_sp_iss; ?></td>
+                    <td width="60" align="right"><?  echo $production_data_arr[$po_id][$color_id]['spreceived_qnty']; ?></td>
+                    <td width="60" align="right"><?  echo $total_sp_rec; ?></td>
+                    <td width="60" align="right" title="Total Sp. Issue- Total Sp. Receive"><?  echo $sp_balance; ?></td>
+                    <td width="100" align="center"><p><?  echo  $line_name; ?></p></td>
+                    <td width="60" align="right"><?   echo $production_data_arr[$po_id][$color_id]['sewingin_qnty']; ?></td> 
+                    <td width="60" align="right"><?   echo $total_sew_input; ?></td>
+                    <td width="60" align="right" title="Total Cutting Qty- Total Sewing Input"><?  echo $total_cut-$total_sew_input;  ?></td>
+                    <td width="60" align="right"><?   echo $production_data_arr[$po_id][$color_id]['sewingout_qnty']; ?></td>
+                    <td width="60" align="right" ><?  echo $total_sew_out; ?></td>
+                    <td width="60" align="right" title="Total Plan Cut Qty- Total  Qc Qty"><?   echo $total_sew_balance; ?></td>
+                    <td width="60" align="right" ><?  echo $production_data_arr[$po_id][$color_id]['finish_qnty']; ?></td>
+                    <td width="60" align="right"><?   echo $total_finish; ?></td>
+                    <td width="60" align="right" title="Total Order Qty - Total Finish Qty" ><?   $qc_balance=$total_finish-$po_number_data[$po_id][$color_id]['po_quantity']; 
+					                                             echo $qc_balance;
+					                                       ?>
+                    </td>
+                    <td width="50" align="right" title="Today Running Line Number"><?  $running_line=count($sew_line_arr[$po_id][$color_id]['line']); if($running_line>0) echo $running_line; else echo 0;?></td>
+                    <td width="70" align="right" title="QC Balance / Daily QC "><?   $days_requard=($total_sew_balance/$production_data_arr[$po_id][$color_id]['sewingout_qnty']);
+				                                      echo number_format($days_requard,0);
+					                             ?>
+                    </td>
+                    <td width="60" align="right" title="Ship Date - Present Days"><?   echo	$days_run=datediff("d",str_replace("'","",$txt_production_date),$color_id); ?></td>
+                    <td width="60" align="right" title="QC Balance / Days Remaning "><?   $prd_sh_be=($total_sew_balance/$days_run);  echo floor($prd_sh_be); ?></td>
+                    <td width="60" align="right" title="Reporting Date + Days Req. As per Actual Production +2">
+				                             	<? 
+					                                  $date_plass=$days_requard+2;
+												      $sddate=add_date(str_replace("'","",$txt_production_date),$date_plass);
+					                                  echo change_date_format($sddate);
+											    ?>
+                    </td>
+                    <td width="80" align="right" title="Actual Ship Date - S/D as per Req. days	"><p>
+					                           <? 
+											  	 	$delay="";
+											   		if($days_requard!=0)
+											  		{
+											   	    $delay=datediff("d",$sddate,$color_id);
+													if($delay>0) { echo $delay." Days Early";}
+													else { echo -$delay." Days Delay";}
+											    	}
+					                           ?></p>
+                     </td>
+                    <td width="60" align="right" title="Ship Date - Present Days"><? // if(date("Y-m-d",strtotime($sddate))> date("Y-m-d",strtotime($txt_production_date)))
+                                                    if($delay>0) echo "Safe"; 
+					                                else         echo "Danger"; 
+					                             ?>
+                    </td>
+                    <td width="70" align="right" title="(Pro.Tgt. Should be per day/ ( Daily QC / Runing Line))- Runing Line"><? 
+					if($running_line>0)
+					{
+						if(((floor($prd_sh_be)/($production_data_arr[$po_id][$color_id]['sewingout_qnty']/$running_line))-$running_line)>0)
+						{
+					    echo number_format(((floor($prd_sh_be)/($production_data_arr[$po_id][$color_id]['sewingout_qnty']/$running_line))-$running_line),2);
+						}
+					}
+					?></td>
+                    <td width="80" align="right" title="Total Cut Qty/ Req.Qty*100"><?  echo number_format(($total_cut/$po_number_data[$po_id][$color_id]['plan_qty']*100),2)." %"; ?></td>
+                    <td width="80" align="right" title="Receive Qty/ Req.Qty*100"><?  echo number_format(($total_print_receive/$po_number_data[$po_id][$color_id]['plan_qty']*100),2)." %"; ?></td>
+                    <td width="80" align="right" title="Input Qty/ Req.Qty*100"><?  echo number_format(($total_sew_input/$po_number_data[$po_id][$color_id]['plan_qty']*100),2)." %"; ?></td>
+                    <td width="80" align="right" title="Total QC Qty/ Req.Qty*100"><?  echo number_format(($total_sew_out/$po_number_data[$po_id][$color_id]['plan_qty']*100),2)." %"; ?></td>
+                    <td width="80" align="right" title="Total Finish/ Qty(Pcs)*100"><?  echo number_format(($total_finish/$po_number_data[$po_id][$color_id]['po_quantity']*100),2)." %"; ?></td>
+                    <td  align="center">
+					<? 
+					   if(($total_finish/$po_number_data[$po_id][$color_id]['po_quantity']*100)>=100) echo "Sewing  Ok"; 
+					   else    if(($total_finish/$po_number_data[$po_id][$color_id]['po_quantity']*100)>=100) echo "Input Ok"; 
+					   else if(($total_finish/$po_number_data[$po_id][$color_id]['po_quantity']*100)==0) ;  echo "Yet To Input";
+					?>
+                    </td>
+        	  </tr>
+			<?	
+			      $po_check_arr[]=$po_id;
+				 $i++;					
+				 }
+			}
+			?>
+                         <tfoot>
+                                 <tr>
+                                    <th width="40"><? // echo $i;?></th>
+                                    <th width="80"><? //echo $buyer_short_library[$pro_date_sql_row[csf("buyer_name")]]; ?></th>
+                                    <th width="100"></td>
+                                    <th width="100"></td>
+                                    <th width="100"><strong>Grand Total:</strong></th>
+                                    <th width="70" id="grand_total_order"><? echo $grand_total_order; ?></th>
+                                    <th width="70" id="grand_total_plan"><?  echo $grand_total_plan; ?></th>
+                                    <th width="70"> <strong></strong></th>
+                                    <th width="70" align="right"></th>
+                                    <th width="60" align="right" id="grand_total_fabric_qty"><?  echo number_format($grand_total_fabric_qty,2); ?></th>
+                                    <th width="60" align="right" id="grand_fabric_total"><?  echo $grand_fabric_total; ?></th>
+                                    <th width="60" align="right" id="grand_fabric_bal"><?  echo number_format($grand_fabric_bal,2); ?></th>
+                                    <th width="60" align="right" id="grand_today_cut"><?  echo $grand_today_cut; ?></th>
+                                    <th width="60" align="right" id="grand_total_cut"><?  echo $grand_total_cut; ?></th>
+                                    <th width="60" align="right" id="grand_cutting_balance"><?  echo $grand_cutting_balance; ?></th>
+                                    <th width="60" align="right" id="grand_today_print_iss"><?  echo $grand_today_print_iss;?></th>
+                                    <th width="60" align="right" id="grand_total_print_iss"><?  echo $grand_total_print_iss; ?></th>
+                                    <th width="60" align="right" id="grand_today_print_rec"><?  echo $grand_today_print_rec; ?></th>
+                                    <th width="60" align="right" id="grand_total_print_rec"><?  echo $grand_total_print_rec; ?></th>
+                                    <th width="60" align="right" id="grand_print_bal"><?  echo $grand_total_print_iss-$grand_total_print_rec; ?></th>
+                                    <th width="60" align="right" id="grand_today_embl_iss"><?  echo $grand_today_embl_iss; ?></th>
+                                    <th width="60" align="right" id="grand_total_embl_iss"><?  echo $grand_total_embl_iss; ?></th>
+                                    <th width="60" align="right" id="grand_today_embl_rec"><?  echo $grand_today_embl_rec; ?></th>
+                                    <th width="60" align="right" id="grand_total_embl_rec"><?  echo $grand_total_embl_rec; ?></th>
+                                    <th width="60" align="right" id="grand_total_embl_bal"><?  echo $grand_total_embl_iss-$grand_total_embl_rec; ?></th>
+                                    <th width="60" align="right" id="grand_today_wash_iss"><?  echo $grand_today_wash_iss; ?></th>
+                                    <th width="60" align="right" id="grand_total_wash_iss"><?  echo $grand_total_wash_iss; ?></th>
+                                    <th width="60" align="right" id="grand_today_wash_rec"><?  echo $grand_today_wash_rec; ?></th>
+                                    <th width="60" align="right" id="grand_total_wash_rec"><?  echo $grand_total_wash_rec; ?></th>
+                                    <th width="60" align="right" id="grand_total_wash_bal"><?  echo $grand_total_wash_iss-$grand_total_wash_rec; ?></th>
+                                    <th width="60" align="right" id="grand_today_sp_iss"><?  echo $grand_today_sp_iss; ?></th>
+                                    <th width="60" align="right" id="grand_total_sp_iss"><?  echo $grand_total_sp_iss; ?></th>
+                                    <th width="60" align="right" id="grand_today_sp_rec"><?  echo $grand_today_sp_rec; ?></th>
+                                    <th width="60"  align="right" id="grand_total_sp_rec"><?  echo $grand_total_sp_rec; ?></th>
+                                    <th width="60"  align="right" id="grand_total_sp_bal"><?  echo $grand_total_sp_iss-$grand_total_sp_rec; ?></th>
+                                    <th width="60" align="right"><? // echo line name; ?></th>
+                                    <th width="60"  align="right" id="grand_today_sew"><?  echo $grand_today_sew; ?></th>
+                                    <th width="60"  align="right" id="grand_total_sew"><?  echo $grand_total_sew; ?></th>
+                                    <th width="60"  align="right" id="grand_total_stock"><?  echo $grand_total_cut-$grand_total_sew; ?></th>
+                                    <th width="60"  align="right" id="grand_today_out"><? echo $grand_today_out; ?></th>
+                                    <th width="60"  align="right" id="grand_total_out"><?  echo $grand_total_out; ?></th>
+                                    <th width="60"  align="right" id="grand_total_sew_bal"><?  echo $grand_total_sew_bal; ?></th>
+                                    <th width="60"  align="right" id="grand_today_finish"><?  echo $grand_today_finish; ?></th>
+                                    <th width="60"  align="right" id="grand_total_finish"><?  echo $grand_total_finish; ?></th>
+                                    <th width="60"  align="right" id="grand_total_finish_bal"><?  echo $grand_total_finish-$grand_total_order; ?></th>
+                                    <th width="50" align="right"><? // echo running line; ?></th>
+                                    <th width="70" align="right"></th>
+                                    <th width="60" align="right"></th>
+                                    <th width="60" align="right"></th>
+                                    <th width="60" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th width="60" align="right"></th>
+                                    <th width="70" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th width="80" align="right"></th>
+                                    <th  align="right"></th>
+                             </tr> 
+  						</tfoot>   
+                                           
+								    
+                </table> 
+           </div>     
+  	</div>
+ 
+  </fieldset>
+ <?	
+
+	foreach (glob("$user_id*.xls") as $filename) 
+	{
+		if( @filemtime($filename) < (time()-$seconds_old) )
+		@unlink($filename);
+	}
+	//---------end------------//
+	$name=time();
+	$filename=$user_id."_".$name.".xls";
+	$create_new_doc = fopen($filename, 'w');
+	$is_created = fwrite($create_new_doc,ob_get_contents());
+	//$filename=$user_id."_".$name.".xls";
+	echo "$total_data####$filename";
+	exit(); 
+}
+
+
+if($action=="finish_fabric")
+{
+	echo load_html_head_contents("Job Color Size","../../../", 1, 1, $unicode);
+    extract($_REQUEST);
+
+	 
+	  $insert_cond="   and  d.production_date='$insert_date'";
+    // if($type==2)  $insert_cond="   and  d.production_date<='$insert_date'";
+$sql_job=sql_select("SELECT  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,d.color_number_id,
+	  sum(d.order_quantity) as order_qty,b.buyer_name,b.style_ref_no 
+	  from wo_po_break_down a,wo_po_details_master b, wo_po_color_size_breakdown d
+	  where a.job_no_mst=b.job_no and a.id=d.po_break_down_id and a.is_deleted=0 and a.status_active=1 and b.is_deleted=0 and 
+	  b.status_active=1 and d.po_break_down_id='$order_id'  and d.status_active=1 and d.is_deleted=0 and b.company_name=$company_id and d.color_number_id=$color_id  group by  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,b.buyer_name,b.style_ref_no,d.color_number_id");  
+	?>
+    <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">
+         <table width="800px" align="center" border="1" rules="all" class="rpt_table" >
+          <thead>
+              <tr>
+              <th width="200">Buyer Name</th>
+              <th width="100">Job No </th>
+              <th width="100">Style Reff.</th>
+              <th width="100">Country</th>
+              <th width="100">Order No</th>
+              <th width="100">Ship Date</th>
+              <th width="100">Order Qty</th>
+              </tr>
+          </thead>
+          <tbody>
+          <?
+		  
+		    foreach($sql_job as $row)
+				{
+				 // if($l%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+					?>
+                    <tr bgcolor="<? echo $bgcolor;?>">
+                       <td align="center"><? echo $buyer_short_library[$row[csf('buyer_name')]]; ?></td>
+                       <td align="center"><? echo $row[csf('job_no_mst')]; ?></td>
+                       <td align="center"><? echo $row[csf('style_ref_no')]; ?></td>
+                       <td align="center"><p><? echo $country_arr[$row[csf('country_id')]]; ?></p></td>
+                       <td align="center"><p><? echo $row[csf('po_number')]; ?></p></td>
+                       <td align="center"><? echo change_date_format($row[csf('country_ship_date')]); ?></td>
+                        <td align="right"><? echo $row[csf('order_qty')]; $total_qty+=$row[csf('order_qty')];?></td>
+                    </tr>
+                    <?
+				}
+		  ?>
+          </tbody>
+          <tfoot>
+               <tr>
+               <th colspan="6">Total</th>
+               <th><? echo $total_qty; ?></th>
+               </tr>
+          </tfoot> 
+       </table>
+      </fieldset>
+       <br />
+    <? 
+	
+	$sql_fabric="SELECT a.po_breakdown_id,a.color_id,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =16 and b.item_category=13 THEN a.quantity
+	    ELSE 0 END ) AS grey_fabric_issue,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =4  AND a.entry_form =16 and b.item_category=13 THEN a.quantity
+	    ELSE 0 END ) AS grey_fabric_issue_return,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =1  AND a.entry_form =37 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS finish_fabric_rece,
+		sum(CASE WHEN b.transaction_date <= ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =37 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS finish_fabric_rece_return,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =2  AND a.entry_form =18 and b.item_category=2 THEN a.quantity
+	    ELSE 0 END ) AS fabric_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =2 and b.item_category=2  AND a.entry_form =18 THEN a.quantity 
+		ELSE 0 END ) AS fabric_qty_pre,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =5  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_in_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =5  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_in_pre,
+		sum(CASE WHEN b.transaction_date = ".$txt_production_date." AND a.trans_type =6  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_out_qty,
+		sum(CASE WHEN b.transaction_date <".$txt_production_date." AND a.trans_type =6  AND a.entry_form =15 THEN a.quantity ELSE 0 END ) AS trans_out_pre
+		FROM order_wise_pro_details a,inv_transaction b
+	    WHERE a.trans_id = b.id 
+		and b.status_active=1 and a.entry_form in(18,15,16,37) and a.quantity!=0 and  b.is_deleted=0 AND a.po_breakdown_id 
+		in (".str_replace("'","",$po_number_id).") group by a.po_breakdown_id,a.color_id";
+
+			
+	
+		//echo $sql_cutting_delevery;
+		$colorArr = return_library_array("select id,color_name from lib_color","id","color_name");
+		$itemSizeArr = return_library_array("select id,size_name from  lib_size ","id","size_name");
+		$job_size_array=array();
+		$job_size_qnty_array=array();
+		$job_color_array=array();
+		$job_color_qnty_array=array();
+		$job_color_size_qnty_array=array();
+		$sql_data = sql_select($sql_cutting_delevery);
+		$production_details_arr=array();
+		$production_size_details_arr=array();
+		foreach( $sql_data as $row)
+		{
+		$job_size_array[$order_number][$row[csf('size_number_id')]]=$row[csf('size_number_id')];
+		$job_size_qnty_array[$row[csf('size_number_id')]]+=$row[csf('production_qnty')];
+		$job_color_array[$order_number][$row[csf('color_number_id')]]=$row[csf('color_number_id')];
+		$job_color_qnty_array['color_total']+=$row[csf('production_qnty')];
+		//$job_color_size_qnty_array[$order_number][$row[csf('color_number_id')]][$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		
+		$production_details_arr[$row[csf('id')]]['country']=$row[csf('country_id')];
+		$production_details_arr[$row[csf('id')]]['color']=$row[csf('color_number_id')];
+		$production_details_arr[$row[csf('id')]]['production_date']=$row[csf('cut_delivery_date')];
+		$production_details_arr[$row[csf('id')]]['challan_no']=$row[csf('challan_no')];
+		$production_details_arr[$row[csf('id')]]['product_qty']+=$row[csf('production_qnty')];
+		//$production_details_arr[$row[csf('id')]]['size']=$row[csf('size_number_id')];
+		$production_size_details_arr[$row[csf('id')]][$row[csf('size_number_id')]]['product_qty']+=$row[csf('production_qnty')];
+		}
+		// print_r($production_size_details_arr);die;
+		 $job_color_tot=0;
+		 ?> 
+        <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">  
+			<label> <strong>Po Number: <? echo $order_number; ?><strong><label/>
+			<table width="" align="center" border="1" rules="all" class="rpt_table" >
+				<thead>
+					<tr>
+						<th width="180">ID</th>
+                        <th width="70">Date</th>
+                        <th width="70">Fabric Qty.</th>
+					</tr>
+				</thead>
+				<?
+				$i=1;
+				foreach($production_details_arr as $key_c=>$value_c)
+				{
+				if($i%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+				//if($value_c != "")
+				//{
+				?>
+				 <tr bgcolor="<? echo $bgcolor;?>">
+				 <td align="center"><? echo  $colorname_arr[$value_c['color']]; ?></td>
+                 <td align="center"><? echo  $country_arr[$value_c['country']]; ?></td>
+                 <td align="center"><? echo  change_date_format($value_c['production_date']); ?></td>
+				 <td align="right"><?  echo  $value_c['challan_no']; ?></td>
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							
+						?>
+						<td width="60" align="right"><? echo $production_size_details_arr[$key_c][$key_s]['product_qty'] ;?></td>
+						<?
+							
+						}
+				 ?>
+				 <td align="right"><? echo  $value_c['product_qty']; $job_color_tot+=$job_color_qnty_array[$value_po][$value_c]; ?></td>
+
+				 </tr>
+				<?
+				$i++;
+				//}
+				}
+				?>
+				<tfoot>
+				 <tr bgcolor="<? // echo $bgcolor;?>">
+                 <th></th>
+                 <th></th>
+                 <th></th>
+				 <th>Total</th>
+				
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							if($value_s !="")
+							{
+						?>
+						<th width="60" align="right"><? echo $job_size_qnty_array[$key_s];?></th>
+						<?
+							}
+						}
+				?>
+                 <th align="right"><? echo  $job_color_qnty_array['color_total']; ?></th>
+				 </tr>
+			  </tfoot>
+		</table>
+	    <br />
+     </fieldset>
+ </div>
+ <?
+}
+
+
+if($action=="cutting_delivery_popup")
+{
+	echo load_html_head_contents("Job Color Size","../../../", 1, 1, $unicode);
+    extract($_REQUEST);
+    $insert_cond="   and  d.production_date='$insert_date'";
+    // if($type==2)  $insert_cond="   and  d.production_date<='$insert_date'";
+	$sql_job=sql_select("SELECT  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,d.color_number_id,
+	  sum(d.order_quantity) as order_qty,b.buyer_name,b.style_ref_no 
+	  from wo_po_break_down a,wo_po_details_master b, wo_po_color_size_breakdown d
+	  where a.job_no_mst=b.job_no and a.id=d.po_break_down_id and a.is_deleted=0 and a.status_active=1 and b.is_deleted=0 and 
+	  b.status_active=1 and d.po_break_down_id='$order_id'  and d.status_active=1 and d.is_deleted=0 and b.company_name=$company_id and d.color_number_id=$color_id  group by  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,b.buyer_name,b.style_ref_no,d.color_number_id");  
+	?>
+    <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">
+         <table width="800px" align="center" border="1" rules="all" class="rpt_table" >
+          <thead>
+              <tr>
+              <th width="200">Buyer Name</th>
+              <th width="100">Job No </th>
+              <th width="100">Style Reff.</th>
+              <th width="100">Country</th>
+              <th width="100">Order No</th>
+              <th width="100">Ship Date</th>
+              <th width="100">Order Qty</th>
+              </tr>
+          </thead>
+          <tbody>
+          <?
+		  
+		    foreach($sql_job as $row)
+				{
+				 // if($l%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+					?>
+                    <tr bgcolor="<? echo $bgcolor;?>">
+                       <td align="center"><? echo $buyer_short_library[$row[csf('buyer_name')]]; ?></td>
+                       <td align="center"><? echo $row[csf('job_no_mst')]; ?></td>
+                       <td align="center"><? echo $row[csf('style_ref_no')]; ?></td>
+                       <td align="center"><p><? echo $country_arr[$row[csf('country_id')]]; ?></p></td>
+                       <td align="center"><p><? echo $row[csf('po_number')]; ?></p></td>
+                       <td align="center"><? echo change_date_format($row[csf('country_ship_date')]); ?></td>
+                        <td align="right"><? echo $row[csf('order_qty')]; $total_qty+=$row[csf('order_qty')];?></td>
+                    </tr>
+                    <?
+				}
+		  ?>
+          </tbody>
+          <tfoot>
+               <tr>
+               <th colspan="6">Total</th>
+               <th><? echo $total_qty; ?></th>
+               </tr>
+          </tfoot>
+       </table>
+      </fieldset>
+       <br />
+    <? 
+		$sql_cutting_delevery="select a.id,a.cut_delivery_date,a.challan_no ,b.production_qnty,c.size_number_id,c.color_number_id,c.country_id
+		from pro_cut_delivery_order_dtls a,pro_cut_delivery_color_dtls b ,wo_po_color_size_breakdown c 
+	    where a.id=b.mst_id 
+	    and b.color_size_break_down_id=c.id 
+		and a.po_break_down_id=c.po_break_down_id  
+		and a.po_break_down_id=$order_id
+		and c.color_number_id=$color_id 
+		and a.status_active=1 and a.is_deleted=0
+		and  b.status_active=1  and b.is_deleted=0
+		and c.status_active=1 ";
+		//echo $sql_cutting_delevery;
+		$colorArr = return_library_array("select id,color_name from lib_color","id","color_name");
+		$itemSizeArr = return_library_array("select id,size_name from  lib_size ","id","size_name");
+		$job_size_array=array();
+		$job_size_qnty_array=array();
+		$job_color_array=array();
+		$job_color_qnty_array=array();
+		$job_color_size_qnty_array=array();
+		$sql_data = sql_select($sql_cutting_delevery);
+		$production_details_arr=array();
+		$production_size_details_arr=array();
+		foreach( $sql_data as $row)
+		{
+		$job_size_array[$order_number][$row[csf('size_number_id')]]=$row[csf('size_number_id')];
+		$job_size_qnty_array[$row[csf('size_number_id')]]+=$row[csf('production_qnty')];
+		$job_color_array[$order_number][$row[csf('color_number_id')]]=$row[csf('color_number_id')];
+		$job_color_qnty_array['color_total']+=$row[csf('production_qnty')];
+		//$job_color_size_qnty_array[$order_number][$row[csf('color_number_id')]][$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		
+		$production_details_arr[$row[csf('id')]]['country']=$row[csf('country_id')];
+		$production_details_arr[$row[csf('id')]]['color']=$row[csf('color_number_id')];
+		$production_details_arr[$row[csf('id')]]['production_date']=$row[csf('cut_delivery_date')];
+		$production_details_arr[$row[csf('id')]]['challan_no']=$row[csf('challan_no')];
+		$production_details_arr[$row[csf('id')]]['product_qty']+=$row[csf('production_qnty')];
+		//$production_details_arr[$row[csf('id')]]['size']=$row[csf('size_number_id')];
+		$production_size_details_arr[$row[csf('id')]][$row[csf('size_number_id')]]['product_qty']+=$row[csf('production_qnty')];
+		}
+		// print_r($production_size_details_arr);die;
+		 $job_color_tot=0;
+		 ?> 
+        <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">  
+			<label> <strong>Po Number: <? echo $order_number; ?><strong><label/>
+			<table width="" align="center" border="1" rules="all" class="rpt_table" >
+				<thead>
+					<tr>
+						<th width="180">Color</th>
+                        <th width="70">Country</th>
+                        <th width="70">Date</th>
+                        <th width="70">Challan</th>
+						<?
+						foreach($job_size_array[$order_number] as $key=>$value)
+						{
+							if($value !="")
+							{
+							?>
+							<th width="60"><? echo $itemSizeArr[$value];?></th>
+							<?
+							}
+						}
+						?>
+                        <th width="70">Color Total</th>
+					</tr>
+				</thead>
+				<?
+				$i=1;
+				foreach($production_details_arr as $key_c=>$value_c)
+				{
+				if($i%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+				//if($value_c != "")
+				//{
+				?>
+				 <tr bgcolor="<? echo $bgcolor;?>">
+				 <td align="center"><? echo  $colorname_arr[$value_c['color']]; ?></td>
+                 <td align="center"><? echo  $country_arr[$value_c['country']]; ?></td>
+                 <td align="center"><? echo  change_date_format($value_c['production_date']); ?></td>
+				 <td align="right"><?  echo  $value_c['challan_no']; ?></td>
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							
+						?>
+						<td width="60" align="right"><? echo $production_size_details_arr[$key_c][$key_s]['product_qty'] ;?></td>
+						<?
+							
+						}
+				 ?>
+				 <td align="right"><? echo  $value_c['product_qty']; $job_color_tot+=$job_color_qnty_array[$value_po][$value_c]; ?></td>
+
+				 </tr>
+				<?
+				$i++;
+				//}
+				}
+				?>
+				<tfoot>
+				 <tr bgcolor="<? // echo $bgcolor;?>">
+                 <th></th>
+                 <th></th>
+                 <th></th>
+				 <th>Total</th>
+				
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							if($value_s !="")
+							{
+						?>
+						<th width="60" align="right"><? echo $job_size_qnty_array[$key_s];?></th>
+						<?
+							}
+						}
+				?>
+                 <th align="right"><? echo  $job_color_qnty_array['color_total']; ?></th>
+				 </tr>
+			  </tfoot>
+		</table>
+				  <br />
+     </fieldset>
+ </div>
+ <?
+}
+
+if($action=="cutting_and_sewing_remarks")
+{	
+	extract($_REQUEST); 
+ 	echo load_html_head_contents("Remarks", "../../../", 1, 1,$unicode,'',''); 
+	 $insert_cond="   and  production_date='$insert_date'";
+	?>
+    <div align="center">
+        <fieldset style="width:480px">
+        <legend>Cutting</legend>
+		<? 
+        $sql="SELECT  d.id,sum(e.production_qnty) as product_qty,f.color_number_id,d.remarks,d.production_date
+        FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+        WHERE 
+        d.po_break_down_id=$order_id  and
+        d.id=e.mst_id and
+        e.color_size_break_down_id=f.id and
+        f.po_break_down_id=$order_id and
+        e.production_type=1  and
+        f.color_number_id=$color_id and
+        e.is_deleted =0 and
+         e.status_active =1   $insert_cond group by d.id,f.color_number_id,d.remarks,d.production_date order by d.id";
+        //echo $sql;
+        echo  create_list_view ( "list_view_1", "ID,Date,Production Qnty,Remarks", "80,70,70,280","600","220",1, $sql, "", "","", 1, '0,0,0,0', $arr, "id,production_date,product_qty,remarks", "../requires/daily_production_progress_report_controller", '','0,3,1,0','0,0,0,product_qty,0');
+        ?>
+        </fieldset>
+        <br/>
+        <fieldset style="width:480px">
+        <legend>Cutting Delivery to Input</legend>
+		<? 
+	    $sql_cutting_delevery="select a.id,a.cut_delivery_date ,a.remarks,
+		sum(b.production_qnty) AS cut_delivery_qnty
+		from pro_cut_delivery_order_dtls a,pro_cut_delivery_color_dtls b ,wo_po_color_size_breakdown c 
+	    where a.id=b.mst_id 
+	    and b.color_size_break_down_id=c.id 
+		and a.po_break_down_id=c.po_break_down_id  
+		and a.po_break_down_id=$order_id
+		and c.color_number_id=$color_id 
+	    group by a.id,a.cut_delivery_date ,a.remarks";
+       // echo $sql_cutting_delevery;
+        echo  create_list_view ( "list_view_1", "ID,Date,Production Qnty,Remarks", "80,70,70,280","600","220",1, $sql_cutting_delevery, "", "","", 1, '0,0,0,0', $arr, "id,cut_delivery_date,cut_delivery_qnty,remarks", "../requires/daily_production_progress_report_controller", '','0,3,1,0','0,0,0,cut_delivery_qnty,0');
+                
+        ?>
+        </fieldset>
+        <br/>
+        <fieldset style="width:480px">
+        <legend>Print/Embr Issue</legend>
+		<? 
+        $sql="SELECT  d.id,d.embel_name,sum(e.production_qnty) as product_qty,f.color_number_id,d.remarks,d.production_date
+        FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+        WHERE 
+        d.po_break_down_id=$order_id  and
+        d.id=e.mst_id and
+        e.color_size_break_down_id=f.id and
+        f.po_break_down_id=$order_id and
+        e.production_type=2 and
+        f.color_number_id=$color_id and
+        e.is_deleted =0 and
+        e.status_active =1   $insert_cond group by d.id,d.embel_name,f.color_number_id,d.remarks,d.production_date order by d.embel_name";
+        $arr=array(1=>$emblishment_name_array);
+        echo  create_list_view ( "list_view_1", "ID,Embel. Name,Date,Production Qnty,Remarks", "80,100,70,70,180","600","220",1, $sql, "", "","", 1, '0,embel_name,0,0,0', $arr, "id,embel_name,production_date,product_qty,remarks", "../requires/daily_production_progress_report_controller", '','0,0,3,1,0','0,0,0,0,product_qty,0');
+        ?>
+        </fieldset>
+        <br/>
+        <fieldset style="width:480px">
+        <legend>Print/Embr Receive</legend>
+		<? 
+        $sql="SELECT  d.id,d.embel_name,sum(e.production_qnty) as product_qty,f.color_number_id,d.remarks,d.production_date
+        FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+        WHERE 
+        d.po_break_down_id=$order_id  and
+        d.id=e.mst_id and
+        e.color_size_break_down_id=f.id and
+        f.po_break_down_id=$order_id and
+        e.production_type=3 and
+        f.color_number_id=$color_id and
+        e.is_deleted =0 and
+        e.status_active =1   $insert_cond group by d.id,d.embel_name,f.color_number_id,d.remarks,d.production_date order by d.embel_name";
+        $arr=array(1=>$emblishment_name_array);
+        echo  create_list_view ( "list_view_1", "ID,Embel. Name,Date,Production Qnty,Remarks", "80,100,70,70,180","600","220",1, $sql, "", "","", 1, '0,embel_name,0,0,0', $arr, "id,embel_name,production_date,product_qty,remarks", "../requires/daily_production_progress_report_controller", '','0,0,3,1,0','0,0,0,0,product_qty,0');
+        ?>
+        </fieldset>
+        <br/>
+        
+        <fieldset style="width:480px">
+        <legend>Sewing Input</legend>
+        <?
+        $sql="SELECT  d.id,sum(e.production_qnty) as product_qty,f.color_number_id,d.remarks,d.production_date
+        FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+        WHERE 
+        d.po_break_down_id=$order_id  and
+        d.id=e.mst_id and
+        e.color_size_break_down_id=f.id and
+        f.po_break_down_id=$order_id and
+        e.production_type=4  and
+        f.color_number_id=$color_id and
+        e.is_deleted =0 and
+         e.status_active =1   $insert_cond group by d.id,f.color_number_id,d.remarks,d.production_date order by d.id";
+        //echo $sql;
+        echo  create_list_view ( "list_view_1", "ID,Date,Production Qnty,Remarks", "80,70,70,280","600","220",1, $sql, "", "","", 1, '0,0,0,0', $arr, "id,production_date,product_qty,remarks", "../requires/daily_production_progress_report_controller", '','0,3,1,0','0,0,0,product_qty,0');
+		?>
+        </fieldset>
+	</div>  
+<?
+exit();
+}
+if($action=="emblishment_popup")
+{
+	echo load_html_head_contents("Job Color Size","../../../", 1, 1, $unicode);
+    extract($_REQUEST);
+
+	 
+	  $insert_cond="   and  d.production_date='$insert_date'";
+    // if($type==2)  $insert_cond="   and  d.production_date<='$insert_date'";
+	$sql_job=sql_select("SELECT  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,d.color_number_id,
+	  sum(d.order_quantity) as order_qty,b.buyer_name,b.style_ref_no 
+	  from wo_po_break_down a,wo_po_details_master b, wo_po_color_size_breakdown d
+	  where a.job_no_mst=b.job_no and a.id=d.po_break_down_id and a.is_deleted=0 and a.status_active=1 and b.is_deleted=0 and 
+	  b.status_active=1 and d.po_break_down_id='$order_id'  and d.status_active=1 and d.is_deleted=0 and b.company_name=$company_id and d.color_number_id=$color_id  group by  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,b.buyer_name,b.style_ref_no,d.color_number_id");  
+	?>
+    <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">
+         <table width="800px" align="center" border="1" rules="all" class="rpt_table" >
+          <thead>
+              <tr>
+              <th width="200">Buyer Name</th>
+              <th width="100">Job No </th>
+              <th width="100">Style Reff.</th>
+              <th width="100">Country</th>
+              <th width="100">Order No</th>
+              <th width="100">Ship Date</th>
+              <th width="100">Order Qty</th>
+              </tr>
+          </thead>
+          <tbody>
+          <?
+		  
+		    foreach($sql_job as $row)
+				{
+				 // if($l%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+					?>
+                    <tr bgcolor="<? echo $bgcolor;?>">
+                       <td align="center"><? echo $buyer_short_library[$row[csf('buyer_name')]]; ?></td>
+                       <td align="center"><? echo $row[csf('job_no_mst')]; ?></td>
+                       <td align="center"><? echo $row[csf('style_ref_no')]; ?></td>
+                       <td align="center"><p><? echo $country_arr[$row[csf('country_id')]]; ?></p></td>
+                       <td align="center"><p><? echo $row[csf('po_number')]; ?></p></td>
+                       <td align="center"><? echo change_date_format($row[csf('country_ship_date')]); ?></td>
+                        <td align="right"><? echo $row[csf('order_qty')]; $total_qty+=$row[csf('order_qty')];?></td>
+                    </tr>
+                    <?
+				}
+		  ?>
+          </tbody>
+          <tfoot>
+               <tr>
+               <th colspan="6">Total</th>
+               <th><? echo $total_qty; ?></th>
+               </tr>
+          </tfoot>
+       </table>
+      </fieldset>
+       <br />
+    <? 
+		$sql="SELECT  d.id,e.production_qnty as product_qty,f.size_number_id,f.color_number_id,d.challan_no,d.production_date,f.country_id
+			FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+			WHERE 
+			d.po_break_down_id=$order_id  and
+			d.id=e.mst_id and
+			e.color_size_break_down_id=f.id and
+			f.po_break_down_id=$order_id and
+			e.production_type=$type  and
+		    f.color_number_id=$color_id and
+			d.embel_name=$embl_type  and
+		    e.is_deleted =0 and
+			e.status_active =1   $insert_cond";
+		//echo $sql;
+		$colorArr = return_library_array("select id,color_name from lib_color","id","color_name");
+		$itemSizeArr = return_library_array("select id,size_name from  lib_size ","id","size_name");
+		$job_size_array=array();
+		$job_size_qnty_array=array();
+		$job_color_array=array();
+		$job_color_qnty_array=array();
+		$job_color_size_qnty_array=array();
+		$sql_data = sql_select($sql);
+		$production_details_arr=array();
+		$production_size_details_arr=array();
+		foreach( $sql_data as $row)
+		{
+		$job_size_array[$order_number][$row[csf('size_number_id')]]=$row[csf('size_number_id')];
+		$job_size_qnty_array[$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		$job_color_array[$order_number][$row[csf('color_number_id')]]=$row[csf('color_number_id')];
+		$job_color_qnty_array['color_total']+=$row[csf('product_qty')];
+		//$job_color_size_qnty_array[$order_number][$row[csf('color_number_id')]][$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		
+		$production_details_arr[$row[csf('id')]]['country']=$row[csf('country_id')];
+		$production_details_arr[$row[csf('id')]]['color']=$row[csf('color_number_id')];
+		$production_details_arr[$row[csf('id')]]['production_date']=$row[csf('production_date')];
+		$production_details_arr[$row[csf('id')]]['challan_no']=$row[csf('challan_no')];
+		$production_details_arr[$row[csf('id')]]['product_qty']+=$row[csf('product_qty')];
+		//$production_details_arr[$row[csf('id')]]['size']=$row[csf('size_number_id')];
+		$production_size_details_arr[$row[csf('id')]][$row[csf('size_number_id')]]['product_qty']+=$row[csf('product_qty')];
+		}
+		// print_r($production_size_details_arr);die;
+		 $job_color_tot=0;
+		 ?> 
+        <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">  
+			<label> <strong>Po Number: <? echo $order_number; ?><strong><label/>
+			<table width="" align="center" border="1" rules="all" class="rpt_table" >
+				<thead>
+					<tr>
+						<th width="180">Color</th>
+                        <th width="70">Country</th>
+                        <th width="70">Date</th>
+                        <th width="70">Challan</th>
+						<?
+						foreach($job_size_array[$order_number] as $key=>$value)
+						{
+							if($value !="")
+							{
+							?>
+							<th width="60"><? echo $itemSizeArr[$value];?></th>
+							<?
+							}
+						}
+						?>
+                        <th width="70">Color Total</th>
+					</tr>
+				</thead>
+				<?
+				$i=1;
+				foreach($production_details_arr as $key_c=>$value_c)
+				{
+				if($i%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+				//if($value_c != "")
+				//{
+				?>
+				 <tr bgcolor="<? echo $bgcolor;?>">
+				 <td align="center"><? echo  $colorname_arr[$value_c['color']]; ?></td>
+                 <td align="center"><? echo  $country_arr[$value_c['country']]; ?></td>
+                 <td align="center"><? echo  change_date_format($value_c['production_date']); ?></td>
+				 <td align="right"><?  echo  $value_c['challan_no']; ?></td>
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							
+						?>
+						<td width="60" align="right"><? echo $production_size_details_arr[$key_c][$key_s]['product_qty'] ;?></td>
+						<?
+							
+						}
+				 ?>
+				 <td align="right"><? echo  $value_c['product_qty']; $job_color_tot+=$job_color_qnty_array[$value_po][$value_c]; ?></td>
+
+				 </tr>
+				<?
+				$i++;
+				//}
+				}
+				?>
+				<tfoot>
+				 <tr bgcolor="<? // echo $bgcolor;?>">
+                 <th></th>
+                 <th></th>
+                 <th></th>
+				 <th>Total</th>
+				
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							if($value_s !="")
+							{
+						?>
+						<th width="60" align="right"><? echo $job_size_qnty_array[$key_s];?></th>
+						<?
+							}
+						}
+				?>
+                 <th align="right"><? echo  $job_color_qnty_array['color_total']; ?></th>
+				 </tr>
+			  </tfoot>
+		</table>
+				  <br />
+     </fieldset>
+ </div>
+ <?
+}
+if($action=="cutting_and_sewing_popup")
+{
+	echo load_html_head_contents("Job Color Size","../../../", 1, 1, $unicode);
+    extract($_REQUEST);
+	if($type==1)  $insert_cond="   and  d.production_date='$insert_date'";
+    if($type==2)  $insert_cond="   and  d.production_date<='$insert_date'";
+	$sql_job=sql_select("SELECT  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,d.color_number_id,
+	  sum(d.order_quantity) as order_qty,b.buyer_name,b.style_ref_no 
+	  from wo_po_break_down a,wo_po_details_master b, wo_po_color_size_breakdown d
+	  where a.job_no_mst=b.job_no and a.id=d.po_break_down_id and a.is_deleted=0 and a.status_active=1 and b.is_deleted=0 and 
+	  b.status_active=1 and d.po_break_down_id='$order_id'  and d.status_active=1 and d.is_deleted=0 and b.company_name=$company_id and d.color_number_id=$color_id  group by  a.id,a.job_no_mst,a.po_number,d.country_id,d.country_ship_date,b.buyer_name,b.style_ref_no,d.color_number_id");  
+	?>
+    <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">
+         <table width="800px" align="center" border="1" rules="all" class="rpt_table" >
+          <thead>
+              <tr>
+              <th width="200">Buyer Name</th>
+              <th width="100">Job No </th>
+              <th width="100">Style Reff.</th>
+              <th width="100">Country</th>
+              <th width="100">Order No</th>
+              <th width="100">Ship Date</th>
+              <th width="100">Order Qty</th>
+              </tr>
+          </thead>
+          <tbody>
+          <?
+		  
+		    foreach($sql_job as $row)
+				{
+				 // if($l%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+					?>
+                    <tr bgcolor="<? echo $bgcolor;?>">
+                       <td align="center"><? echo $buyer_short_library[$row[csf('buyer_name')]]; ?></td>
+                       <td align="center"><? echo $row[csf('job_no_mst')]; ?></td>
+                       <td align="center"><? echo $row[csf('style_ref_no')]; ?></td>
+                       <td align="center"><p><? echo $country_arr[$row[csf('country_id')]]; ?></p></td>
+                       <td align="center"><p><? echo $row[csf('po_number')]; ?></p></td>
+                       <td align="center"><? echo change_date_format($row[csf('country_ship_date')]); ?></td>
+                        <td align="right"><? echo $row[csf('order_qty')]; $total_qty+=$row[csf('order_qty')]; ?></td>
+                    </tr>
+                    <?
+				}
+		  ?>
+          </tbody>
+             <tfoot>
+               <tr>
+               <th colspan="6">Total</th>
+               <th><? echo $total_qty; ?></th>
+               </tr>
+            </tfoot>
+       </table>
+      </fieldset>
+       <br />
+    <? 
+	 
+	
+
+		$sql="SELECT  d.id,e.production_qnty as product_qty,f.size_number_id,f.color_number_id,d.challan_no,d.production_date,f.country_id
+			FROM pro_garments_production_mst d,pro_garments_production_dtls e,wo_po_color_size_breakdown f
+			WHERE 
+			d.po_break_down_id=$order_id  and
+			d.id=e.mst_id and
+			e.color_size_break_down_id=f.id and
+			f.po_break_down_id=$order_id and
+			e.production_type=$type  and
+			f.color_number_id=$color_id and
+		    e.is_deleted =0 and
+			e.status_active =1   $insert_cond";
+		//echo $sql;
+		$colorArr = return_library_array("select id,color_name from lib_color","id","color_name");
+		$itemSizeArr = return_library_array("select id,size_name from  lib_size ","id","size_name");
+		$job_size_array=array();
+		$job_size_qnty_array=array();
+		$job_color_array=array();
+		$job_color_qnty_array=array();
+		$job_color_size_qnty_array=array();
+		$sql_data = sql_select($sql);
+		$production_details_arr=array();
+		$production_size_details_arr=array();
+		foreach( $sql_data as $row)
+		{
+		$job_size_array[$order_number][$row[csf('size_number_id')]]=$row[csf('size_number_id')];
+		$job_size_qnty_array[$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		$job_color_array[$order_number][$row[csf('color_number_id')]]=$row[csf('color_number_id')];
+		$job_color_qnty_array['color_total']+=$row[csf('product_qty')];
+		//$job_color_size_qnty_array[$order_number][$row[csf('color_number_id')]][$row[csf('size_number_id')]]+=$row[csf('product_qty')];
+		
+		$production_details_arr[$row[csf('id')]]['country']=$row[csf('country_id')];
+		$production_details_arr[$row[csf('id')]]['color']=$row[csf('color_number_id')];
+		$production_details_arr[$row[csf('id')]]['production_date']=$row[csf('production_date')];
+		$production_details_arr[$row[csf('id')]]['challan_no']=$row[csf('challan_no')];
+		$production_details_arr[$row[csf('id')]]['product_qty']+=$row[csf('product_qty')];
+		//$production_details_arr[$row[csf('id')]]['size']=$row[csf('size_number_id')];
+		$production_size_details_arr[$row[csf('id')]][$row[csf('size_number_id')]]['product_qty']+=$row[csf('product_qty')];
+		}
+		// print_r($production_size_details_arr);die;
+		 $job_color_tot=0;
+		 ?> 
+        <div id="data_panel" align="center" style="width:100%">
+       <fieldset  style="width:820px">  
+			<label> <strong>Po Number: <? echo $order_number; ?><strong><label/>
+			<table width="" align="center" border="1" rules="all" class="rpt_table" >
+				<thead>
+					<tr>
+						<th width="180">Color</th>
+                        <th width="70">Country</th>
+                        <th width="70">Date</th>
+                        <th width="70">Challan</th>
+						<?
+						foreach($job_size_array[$order_number] as $key=>$value)
+						{
+							if($value !="")
+							{
+							?>
+							<th width="60"><? echo $itemSizeArr[$value];?></th>
+							<?
+							}
+						}
+						?>
+                        <th width="70">Color Total</th>
+					</tr>
+				</thead>
+				<?
+				$i=1;
+				foreach($production_details_arr as $key_c=>$value_c)
+				{
+				if($i%2==0) $bgcolor="#E9F3FF"; else $bgcolor="#FFFFFF";
+				//if($value_c != "")
+				//{
+				?>
+				 <tr bgcolor="<? echo $bgcolor;?>">
+				 <td align="center"><? echo  $colorname_arr[$value_c['color']]; ?></td>
+                 <td align="center"><? echo  $country_arr[$value_c['country']]; ?></td>
+                 <td align="center"><? echo  change_date_format($value_c['production_date']); ?></td>
+				 <td align="right"><?  echo  $value_c['challan_no']; ?></td>
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							
+						?>
+						<td width="60" align="right"><? echo $production_size_details_arr[$key_c][$key_s]['product_qty'] ;?></td>
+						<?
+							
+						}
+				 ?>
+				 <td align="right"><? echo  $value_c['product_qty']; $job_color_tot+=$job_color_qnty_array[$value_po][$value_c]; ?></td>
+
+				 </tr>
+				<?
+				$i++;
+				//}
+				}
+				?>
+				<tfoot>
+				 <tr bgcolor="<? // echo $bgcolor;?>">
+                 <th></th>
+                 <th></th>
+                 <th></th>
+				 <th>Total</th>
+				
+				 <?
+						foreach($job_size_array[$order_number] as $key_s=>$value_s)
+						{
+							if($value_s !="")
+							{
+						?>
+						<th width="60" align="right"><? echo $job_size_qnty_array[$key_s];?></th>
+						<?
+							}
+						}
+				?>
+                 <th align="right"><? echo  $job_color_qnty_array['color_total']; ?></th>
+				 </tr>
+			  </tfoot>
+		</table>
+				  <br />
+     </fieldset>
+ </div>
+ <?
+}

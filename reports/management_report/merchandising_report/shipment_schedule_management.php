@@ -1,0 +1,313 @@
+﻿<?
+/*-------------------------------------------- Comments
+Version                  :   V2
+Purpose			         : 	This form will create  Shipment Schedule for Management Report
+Functionality	         :	
+JS Functions	         :
+Created by		         :	Monzu 
+Creation date 	         : 
+Requirment Client        : 
+Requirment By            : 
+Requirment type          : 
+Requirment               : 
+Affected page            : 
+Affected Code            :                   
+DB Script                : 
+Updated by 		         : 		
+Update date		         : 		   
+QC Performed BY	         :		
+QC Date			         :	
+Comments		         : From this version oracle conversion is start
+*/
+session_start();
+if( $_SESSION['logic_erp']['user_id'] == "" ) header("location:login.php");
+
+require_once('../../../includes/common.php');
+extract($_REQUEST);
+$_SESSION['page_permission']=$permission;
+//--------------------------------------------------------------------------------------------------------------------
+echo load_html_head_contents("Order Info","../../../", 1, 1, $unicode);
+?>	
+
+<script>
+var permission='<? echo $permission; ?>';
+
+ var tableFilters = {
+				/*col_operation: {
+								   id: ["total_order_qnty_pcs","total_order_qnty","value_total_order_value","total_ex_factory_qnty","total_short_access_qnty","value_total_short_access_value","value_yarn_req_tot"],
+								   col: [14,15,18,20,21,22,23],
+								   operation: ["sum","sum","sum","sum","sum","sum","sum"],
+								   write_method: ["innerHTML","innerHTML","innerHTML","innerHTML","innerHTML","innerHTML","innerHTML"]
+								} , */
+								ex_function:{fn_name:generate_report1}
+								}	
+function generate_report_main(e)
+	{
+			if (e!=13) {var unicode=e.keyCode? e.keyCode : e.charCode } else {unicode=13;}
+			var inn=document.getElementById('fillter_check').value;
+			if(inn=='')
+			{
+				generate_report('report_container2',1)
+			}
+			if(inn==1)
+			{
+				show_inner_filter(unicode);
+			}
+	}
+		
+function generate_report(div,stype)
+	{
+			var txt_date_from=document.getElementById('txt_date_from').value;
+			var txt_date_to=document.getElementById('txt_date_to').value;
+			if (stype==1) // main call
+	        {
+				document.getElementById(div).innerHTML="";
+				var cbo_company_name=document.getElementById('cbo_company_name').value;
+				var cbo_buyer_name=document.getElementById('cbo_buyer_name').value;
+				var cbo_order_status=2;
+				var cbo_team_name=document.getElementById('cbo_team_name').value;
+				var cbo_team_member=document.getElementById('cbo_team_member').value;
+				var cbo_category_by=document.getElementById('cbo_category_by').value;
+				
+				var data=cbo_company_name+"_"+cbo_buyer_name+"_"+txt_date_from+"_"+txt_date_to+"_"+cbo_order_status+"_"+cbo_team_name+"_"+cbo_team_member+"_"+cbo_category_by+"______";
+			}
+			/*else if(stype==2)
+	        {
+				
+				var cbo_company_name=document.getElementById('cbo_company_mst').value;
+				var cbo_buyer_name=document.getElementById('cbo_buyer_name').value;
+				var cbo_order_status=2;
+				var cbo_team_name=document.getElementById('cbo_team_name').value;
+				var cbo_team_member=document.getElementById('cbo_team_member').value;
+				var cbo_category_by=document.getElementById('cbo_category_by').value;
+				var txt_job_number=document.getElementById('txt_job_number').value;
+				var txt_po_number=document.getElementById('txt_po_number').value;
+				var txt_style_number=document.getElementById('txt_style_number').value;
+				var txt_order_qnty=document.getElementById('txt_order_qnty').value;
+				var txt_agent_name=document.getElementById('txt_agent_name').value;
+				var txt_item_name=document.getElementById('txt_item_name').value;
+				var shipping_status=document.getElementById('shipping_status').value;
+				var cbo_product_category=document.getElementById('cbo_product_category').value;
+				var cbo_lc_sc=document.getElementById('cbo_lc_sc').value;
+				var txt_order_no_with_lc_sc=document.getElementById('txt_order_no_with_lc_sc').value;
+				var txt_order_no_without_lc_sc=document.getElementById('txt_order_no_without_lc_sc').value;
+				
+				var data=cbo_company_name+"_"+cbo_buyer_name+"_"+txt_date_from+"_"+txt_date_to+"_"+cbo_order_status+"_"+cbo_team_name+"_"+cbo_team_member+"_"+cbo_category_by+"_"+txt_job_number+"_"+txt_po_number+"_"+txt_style_number+"_"+txt_order_qnty+"_"+txt_agent_name+"_"+txt_item_name+"_"+shipping_status+"_"+cbo_product_category+"_"+cbo_lc_sc+"_"+txt_order_no_with_lc_sc+"_"+txt_order_no_without_lc_sc;	
+			}
+			else
+			{
+				var cbo_company_name=document.getElementById('cbo_company_mst').value;
+				var cbo_buyer_name=document.getElementById('cbo_buyer_name').value;
+				var cbo_order_status=document.getElementById('cbo_order_status').value;
+				var cbo_team_name=document.getElementById('cbo_team_name').value;
+				var cbo_team_member=document.getElementById('cbo_team_member').value;
+				var cbo_category_by=document.getElementById('cbo_category_by').value;
+				var txt_job_number=document.getElementById('txt_job_number').value;
+				var txt_po_number=document.getElementById('txt_po_number').value;
+				var txt_style_number=document.getElementById('txt_style_number').value;
+				var txt_order_qnty=document.getElementById('txt_order_qnty').value;
+				var txt_agent_name=document.getElementById('txt_agent_name').value;
+				var txt_item_name=document.getElementById('txt_item_name').value;
+				var cbo_order_status=document.getElementById('cbo_order_status').value;
+				var shipping_status=document.getElementById('shipping_status').value;
+				var cbo_product_category=document.getElementById('cbo_product_category').value;
+				var cbo_lc_sc=document.getElementById('cbo_lc_sc').value;
+				var txt_order_no_with_lc_sc=document.getElementById('txt_order_no_with_lc_sc').value;
+				var txt_order_no_without_lc_sc=document.getElementById('txt_order_no_without_lc_sc').value;
+				//alert(cbo_product_category);
+				var data=cbo_company_name+"_"+cbo_buyer_name+"_"+txt_date_from+"_"+txt_date_to+"_"+cbo_order_status+"_"+cbo_team_name+"_"+cbo_team_member+"_"+cbo_category_by+"_"+txt_job_number+"_"+txt_po_number+"_"+txt_style_number+"_"+txt_order_qnty+"_"+txt_agent_name+"_"+txt_item_name+"_"+shipping_status+"_"+cbo_product_category+"_"+cbo_lc_sc+"_"+txt_order_no_with_lc_sc+"_"+txt_order_no_without_lc_sc;	
+			}*/
+			if (window.XMLHttpRequest)
+			{// code for IE7+, Firefox, Chrome, Opera, Safari
+			xmlhttp=new XMLHttpRequest();
+			}
+			else
+			{// code for IE6, IE5
+			xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+			}
+			
+			/*if (txt_date_from==0){
+			$("#messagebox").removeClass().addClass('messagebox').text('Please Select From Date....').fadeIn(1000);
+			return false; }
+			else if (txt_date_to==0){
+			$("#messagebox").removeClass().addClass('messagebox').text('Please Select To Date....').fadeIn(1000);
+			return false; }*/
+			//freeze_window();
+			xmlhttp.onreadystatechange=function()
+			{
+			if (xmlhttp.readyState==4 && xmlhttp.status==200)
+			{
+			var response=(xmlhttp.responseText).split('####');	
+			document.getElementById(div).innerHTML=response[0];
+			document.getElementById('report_container').innerHTML=report_convert_button('../../../'); 
+
+			append_report_checkbox('table_header_1',1);
+
+			
+				 setFilterGrid("table-body",-1,tableFilters);
+				 document.getElementById('content_summary3_panel').innerHTML=document.getElementById('shipment_performance').innerHTML
+
+			// var myColValues=TF_GetColValues("table-body",0);
+			//release_freeze();
+			percent_set()
+			}
+			}
+			xmlhttp.open("GET","requires/shipment_schedule_management_controller.php?data="+data+"&type=report_generate",true);
+			xmlhttp.send();
+	}
+	
+	function generate_report1()
+	{
+			var stype=1;
+			var myColValues=TF_GetColValues("table-body",28);
+			myColValues="'"+myColValues.join()+"'";
+			var txt_date_from=document.getElementById('txt_date_from').value;
+			var txt_date_to=document.getElementById('txt_date_to').value;
+			if (stype==1) // main call
+	        {
+				document.getElementById('report_container2').innerHTML="";
+				var cbo_company_name=document.getElementById('cbo_company_name').value;
+				var cbo_buyer_name=document.getElementById('cbo_buyer_name').value;
+				var cbo_order_status=2;
+				var cbo_team_name=document.getElementById('cbo_team_name').value;
+				var cbo_team_member=document.getElementById('cbo_team_member').value;
+				var cbo_category_by=document.getElementById('cbo_category_by').value;
+				
+				var data=cbo_company_name+"_"+cbo_buyer_name+"_"+txt_date_from+"_"+txt_date_to+"_"+cbo_order_status+"_"+cbo_team_name+"_"+cbo_team_member+"_"+cbo_category_by+'_'+myColValues;
+			}
+			
+			if (window.XMLHttpRequest)
+			{// code for IE7+, Firefox, Chrome, Opera, Safari
+			xmlhttp=new XMLHttpRequest();
+			}
+			else
+			{// code for IE6, IE5
+			xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+			}
+			xmlhttp.onreadystatechange=function()
+			{
+			if (xmlhttp.readyState==4 && xmlhttp.status==200)
+			{
+			var response=(xmlhttp.responseText).split('####');	
+			document.getElementById('report_container2').innerHTML=response[0];
+			document.getElementById('report_container').innerHTML=report_convert_button('../../../'); 
+
+			append_report_checkbox('table_header_1',1);
+				/*var tableFilters = {
+					col_operation: {
+						 id: ["total_order_qnty_pcs","total_order_qnty","value_total_order_value","total_ex_factory_qnty","total_short_access_qnty","value_total_short_access_value","value_yarn_req_tot"],
+								   col: [14,15,18,20,21,22,23],
+								   operation: ["sum","sum","sum","sum","sum","sum","sum"],
+								   write_method: ["innerHTML","innerHTML","innerHTML","innerHTML","innerHTML","innerHTML","innerHTML"]
+					}, 
+					ex_function:{
+						fn_name:generate_report1
+					}
+				}*/
+				setFilterGrid("table-body",-1,tableFilters);
+				document.getElementById('content_summary3_panel').innerHTML=document.getElementById('shipment_performance').innerHTML
+							percent_set()
+
+			}
+			}
+			xmlhttp.open("GET","requires/shipment_schedule_management_controller.php?data="+data+"&type=report_generate",true);
+			xmlhttp.send();
+	}
+	
+function percent_set()
+{
+	//alert("monzu");
+	var tot_row=document.getElementById('tot_row').value;
+	var tot_value_js=document.getElementById('total_value').value;
+	
+		for(var i=1;i<tot_row;i++)
+	{
+		var value_js=document.getElementById('value_'+i).value;
+		var percent_value_js=((value_js*1)/(tot_value_js*1))*100
+		document.getElementById('value_percent_'+i).innerHTML=percent_value_js.toFixed(2);
+	}
+}
+	
+</script>
+</head>
+<body onLoad="set_hotkey()">
+    <div style="width:100%;" align="center">
+    <? echo load_freeze_divs ("../../../");  ?>
+   <h3 align="left" id="accordion_h1" class="accordion_h" onClick="accordion_menu( this.id,'content_search_panel', '')"> -Search Panel</h3>
+       <div id="content_search_panel" > 
+            <form>
+                <fieldset style="width:90%;">
+                    <div  style="width:100%" align="center">
+                            <table class="rpt_table" width="990" cellpadding="0" cellspacing="0" border="1" rules="all">
+                                <thead>
+                                    <tr>
+                                        <th colspan="8"><font size="3">Shipment Schedule Report</font></th>
+                                    </tr>
+                                    <tr>
+                                        <th>Company</th>
+                                        <th>Buyer</th>
+                                        <th>Team</th>
+                                        <th>Team Member</th>
+                                        <th colspan="2">Date</th>
+                                        <th>Date Category</th>
+                                        <th><input type="reset" name="reset" id="reset" value="Reset" style="width:80px" class="formbutton" /></th>
+                                    </tr>
+                                </thead>
+                                <tr>
+                                    <td>
+                                           <?
+                                           echo create_drop_down( "cbo_company_name", 172, "select id,company_name from lib_company comp where status_active =1 and is_deleted=0 $company_cond order by company_name","id,company_name", 1, "-- Select Company --", $selected, " load_drop_down( '../merchandising_report/requires/shipment_schedule_management_controller', this.value, 'load_drop_down_buyer', 'buyer_td' )" );
+                                            ?> 
+                                    </td>
+                                    <td id="buyer_td">
+                                     <? 
+                                        echo create_drop_down( "cbo_buyer_name", 172, $blank_array,"", 1, "-- Select Buyer --", $selected, "" );
+                                     ?>	
+                                    </td>
+                                    <td >                
+                                    
+                                    <?
+                                           echo create_drop_down( "cbo_team_name", 130, "select id,team_name from lib_marketing_team  where status_active =1 and is_deleted=0  order by team_name","id,team_name", 1, "-- Select Team --", $selected, " load_drop_down( '../merchandising_report/requires/shipment_schedule_management_controller', this.value, 'load_drop_down_team_member', 'team_td' )" );
+                                            ?>
+                                    </td>
+                                    <td id="team_td">
+                                    <div id="div_team">
+                                    <? 
+                                        echo create_drop_down( "cbo_team_member", 172, $blank_array,"", 1, "- Select Team Member- ", $selected, "" );
+                                     ?>	
+                                    </div>
+                                    </td>
+                                    <td><input name="txt_date_from" id="txt_date_from"  class="datepicker" style="width:75px">
+                                    </td>
+                                    <td><input name="txt_date_to" id="txt_date_to"  class="datepicker" style="width:75px">
+                                    </td>
+                                    <td>
+                                    <select name="cbo_category_by" id="cbo_category_by"  style="width:130px" class="combo_boxes">
+                                    <option value="1">Ship Date Wise </option>
+                                    <option value="2">PO Rec. Date Wise </option>
+                                    <option value="3">Actual Ship Date </option>
+                                    </select>
+                                    </td>
+                                    <td>
+                                    <input type="button" name="search" id="search" value="Show" onClick="generate_report_main(13)" style="width:80px" class="formbutton" />
+                                    <input name="fillter_check" id="fillter_check" type="hidden" >
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="8" align="center">
+                                        <? echo load_month_buttons(1); ?>
+                                    </td>
+                                </tr>
+                            </table>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+       <div id="report_container" align="center"></div>
+       <div id="report_container2"> 
+        </div>
+    </div>
+    
+</body>
+<script src="../../../includes/functions_bottom.js" type="text/javascript"></script>
+</html>

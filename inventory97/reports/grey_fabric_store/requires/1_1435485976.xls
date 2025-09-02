@@ -1,0 +1,1203 @@
+			<fieldset style="width:1410px">
+				<table cellpadding="0" cellspacing="0" width="1410">
+					<tr  class="form_caption" style="border:none;">
+					   <td align="center" width="100%" colspan="16" style="font-size:18px"><strong>Order Wise Grey Fabrics Stock Report</strong></td>
+					</tr>
+					<tr  class="form_caption" style="border:none;">
+					   <td align="center" width="100%" colspan="16" style="font-size:16px"><strong>Dyes and Chemical QC</strong></td>
+					</tr>
+					<tr  class="form_caption" style="border:none;">
+					   <td align="center" width="100%" colspan="16" style="font-size:14px"><strong> </strong></td>
+					</tr>
+				</table>
+				<table width="1410" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" align="left">            	
+					<thead>
+						<tr>
+							<th width="40" rowspan="2">SL</th>
+							<th colspan="5">Fabric Details</th>
+							<th colspan="4">Receive Details</th>
+							<th colspan="4">Issue Details</th>
+							<th colspan="2">Stock Details</th>
+						</tr>
+						<tr>
+							<th width="100">Program No.</th>
+							<th width="70">Product ID</th>
+							<th width="150">Const. & Comp</th>
+							<th width="70">GSM</th>
+							<th width="60">F/Dia</th>
+							<th width="90">Recv. Qty.</th>
+							<th width="90">Issue Return Qty.</th>
+							<th width="90">Transf. In Qty.</th>
+							<th width="90">Total Recv.</th>
+							<th width="90">Issue Qty.</th>
+							<th width="90">Receive Return Qty.</th>
+							<th width="90">Transf. Out Qty.</th>
+							<th width="90">Total Issue</th>
+							<th width="90">Stock Qty.</th>
+							<th>DOH</th>
+						</tr>
+					</thead>
+				</table>
+				<div style="width:1430px; overflow-y: scroll; max-height:380px;" id="scroll_body">
+					<table width="1410" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" align="left"> 
+													<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 12345; Job No: OG-15-00001; Style Ref: 321; Buyer: BB; RMG Qty: 500;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4401;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4401')">Grey Fabric Qty(Kg): 71.63</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr1','#FFFFFF')" id="tr1">
+										<td width="40">1</td>
+										<td width="100"><p>2835&nbsp;</p></td>
+										<td width="70"><p>4337</p></td>
+										<td width="150"><p>Interlock, Cotton 100%</p></td>
+										<td width="70"><p>230&nbsp;</p></td>
+										<td width="60"><p>62&nbsp;</p></td>
+										<td width="90" align="right">55.13</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">55.13</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">35.00</td>
+										<td width="90" align="right">35.00</td>
+										<td width="90" align="right">20.13</td>
+																				<td align="center">57&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr2','#E9F3FF')" id="tr2">
+										<td width="40">2</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4678</p></td>
+										<td width="150"><p>Interlock, Cotton 100%</p></td>
+										<td width="70"><p>100000&nbsp;</p></td>
+										<td width="60"><p>100000&nbsp;</p></td>
+										<td width="90" align="right">500.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">500.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">500.00</td>
+																				<td align="center">81&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr3','#FFFFFF')" id="tr3">
+										<td width="40">3</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4343</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>60&nbsp;</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">50.00</td>
+																				<td align="center">9&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr4','#E9F3FF')" id="tr4">
+										<td width="40">4</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4517</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>30&nbsp;</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">90.00</td>
+										<td width="90" align="right">90.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">90.00</td>
+																				<td align="center">19&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">555.13</td>
+									<td align="right">0.00</td>
+									<td align="right">140.00</td>
+									<td align="right">695.13</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">35.00</td>
+									<td align="right">35.00</td>
+									<td align="right">660.13</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 1100; Job No: OG-15-00002; Style Ref: 1100; Buyer: BB; RMG Qty: 2,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4403;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4403')">Grey Fabric Qty(Kg): 550.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr5','#FFFFFF')" id="tr5">
+										<td width="40">5</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4368</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>56&nbsp;</p></td>
+										<td width="90" align="right">120.00</td>
+										<td width="90" align="right">9.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">139.00</td>
+										<td width="90" align="right">70.00</p></td>
+										<td width="90" align="right">20.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">90.00</td>
+										<td width="90" align="right">49.00</td>
+																				<td align="center">1&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr6','#E9F3FF')" id="tr6">
+										<td width="40">6</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4369</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">120.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">120.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">30.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">30.00</td>
+										<td width="90" align="right">90.00</td>
+																				<td align="center">125&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr7','#FFFFFF')" id="tr7">
+										<td width="40">7</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4337</p></td>
+										<td width="150"><p>Interlock, Cotton 100%</p></td>
+										<td width="70"><p>230&nbsp;</p></td>
+										<td width="60"><p>62&nbsp;</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">15.00</td>
+										<td width="90" align="right">15.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">15.00</td>
+																				<td align="center">57&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">240.00</td>
+									<td align="right">9.00</td>
+									<td align="right">25.00</td>
+									<td align="right">274.00</td>
+									<td align="right">70.00</td>
+									<td align="right">50.00</td>
+									<td align="right">0.00</td>
+									<td align="right">120.00</td>
+									<td align="right">154.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 2233; Job No: OG-15-00003; Style Ref: 2233; Buyer: BB; RMG Qty: 3,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4404;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4404')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr8','#E9F3FF')" id="tr8">
+										<td width="40">8</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4343</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>60&nbsp;</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">-50.00</td>
+																				<td align="center">&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">50.00</td>
+									<td align="right">50.00</td>
+									<td align="right">-50.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: bzzb-1; Job No: OG-15-00004; Style Ref: bzzb; Buyer: BB; RMG Qty: 12,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4438;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4438')">Grey Fabric Qty(Kg): 3,080.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr9','#FFFFFF')" id="tr9">
+										<td width="40">9</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4382</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">200.00</td>
+										<td width="90" align="right">32.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">232.00</td>
+										<td width="90" align="right">200.00</p></td>
+										<td width="90" align="right">20.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">220.00</td>
+										<td width="90" align="right">12.00</td>
+																				<td align="center">79&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr10','#E9F3FF')" id="tr10">
+										<td width="40">10</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4692</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>57&nbsp;</p></td>
+										<td width="90" align="right">122.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">122.00</td>
+										<td width="90" align="right">20.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">102.00</td>
+																				<td align="center">48&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr11','#FFFFFF')" id="tr11">
+										<td width="40">11</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4683</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">101.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">101.00</td>
+										<td width="90" align="right">46.88</p></td>
+										<td width="90" align="right">1.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">47.88</td>
+										<td width="90" align="right">53.12</td>
+																				<td align="center">68&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">423.00</td>
+									<td align="right">32.00</td>
+									<td align="right">0.00</td>
+									<td align="right">455.00</td>
+									<td align="right">266.88</td>
+									<td align="right">21.00</td>
+									<td align="right">0.00</td>
+									<td align="right">287.88</td>
+									<td align="right">167.12</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: bzzb-2; Job No: OG-15-00004; Style Ref: bzzb; Buyer: BB; RMG Qty: 10,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4439;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4439')">Grey Fabric Qty(Kg): 2,193.33</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr12','#E9F3FF')" id="tr12">
+										<td width="40">12</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4382</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">180.00</td>
+										<td width="90" align="right">13.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">193.00</td>
+										<td width="90" align="right">80.00</p></td>
+										<td width="90" align="right">18.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">98.00</td>
+										<td width="90" align="right">95.00</td>
+																				<td align="center">79&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr13','#FFFFFF')" id="tr13">
+										<td width="40">13</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4692</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>57&nbsp;</p></td>
+										<td width="90" align="right">70.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">70.00</td>
+										<td width="90" align="right">20.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">50.00</td>
+																				<td align="center">48&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">250.00</td>
+									<td align="right">13.00</td>
+									<td align="right">0.00</td>
+									<td align="right">263.00</td>
+									<td align="right">100.00</td>
+									<td align="right">18.00</td>
+									<td align="right">0.00</td>
+									<td align="right">118.00</td>
+									<td align="right">145.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: p-6; Job No: OG-15-00006; Style Ref: erp; Buyer: BB; RMG Qty: 2,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4445;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4445')">Grey Fabric Qty(Kg): 374.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr14','#E9F3FF')" id="tr14">
+										<td width="40">14</td>
+										<td width="100"><p>2845&nbsp;</p></td>
+										<td width="70"><p>4368</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>56&nbsp;</p></td>
+										<td width="90" align="right">748.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">748.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">748.00</td>
+																				<td align="center">1&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">748.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">748.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">748.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 91011; Job No: OG-15-00014; Style Ref: 111213; Buyer: BB; RMG Qty: 3,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4511;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4511')">Grey Fabric Qty(Kg): 89.10</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr15','#FFFFFF')" id="tr15">
+										<td width="40">15</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4456</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>Any&nbsp;</p></td>
+										<td width="90" align="right">320.00</td>
+										<td width="90" align="right">150.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">470.00</td>
+										<td width="90" align="right">200.00</p></td>
+										<td width="90" align="right">50.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">250.00</td>
+										<td width="90" align="right">220.00</td>
+																				<td align="center">110&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">320.00</td>
+									<td align="right">150.00</td>
+									<td align="right">0.00</td>
+									<td align="right">470.00</td>
+									<td align="right">200.00</td>
+									<td align="right">50.00</td>
+									<td align="right">0.00</td>
+									<td align="right">250.00</td>
+									<td align="right">220.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: po-16; Job No: OG-15-00016; Style Ref: qc 4 fn fab rep; Buyer: BB; RMG Qty: 800;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4515;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4515')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr16','#E9F3FF')" id="tr16">
+										<td width="40">16</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4729</p></td>
+										<td width="150"><p>Lycra 2X2 rib, Cotton 95% Spandex 5%</p></td>
+										<td width="70"><p>190&nbsp;</p></td>
+										<td width="60"><p>65&nbsp;</p></td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+																				<td align="center">69&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr17','#FFFFFF')" id="tr17">
+										<td width="40">17</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4368</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>56&nbsp;</p></td>
+										<td width="90" align="right">180.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">190.00</td>
+										<td width="90" align="right">80.00</p></td>
+										<td width="90" align="right">10.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">90.00</td>
+										<td width="90" align="right">100.00</td>
+																				<td align="center">1&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr18','#E9F3FF')" id="tr18">
+										<td width="40">18</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4683</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">105.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">105.00</td>
+										<td width="90" align="right">3.12</p></td>
+										<td width="90" align="right">25.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">28.12</td>
+										<td width="90" align="right">76.88</td>
+																				<td align="center">68&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr19','#FFFFFF')" id="tr19">
+										<td width="40">19</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5039</p></td>
+										<td width="150"><p>2x2 Rib, Cotton 100%</p></td>
+										<td width="70"><p>210&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr20','#E9F3FF')" id="tr20">
+										<td width="40">20</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5028</p></td>
+										<td width="150"><p>waffle knit, Cotton 100%  0%</p></td>
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">10.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">335.00</td>
+									<td align="right">10.00</td>
+									<td align="right">0.00</td>
+									<td align="right">345.00</td>
+									<td align="right">83.12</td>
+									<td align="right">35.00</td>
+									<td align="right">0.00</td>
+									<td align="right">118.12</td>
+									<td align="right">226.88</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: NQ-02; Job No: OG-15-00020; Style Ref: FnsQ; Buyer: BB; RMG Qty: 15,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4524;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4524')">Grey Fabric Qty(Kg): 2,129.40</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr21','#FFFFFF')" id="tr21">
+										<td width="40">21</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4729</p></td>
+										<td width="150"><p>Lycra 2X2 rib, Cotton 95% Spandex 5%</p></td>
+										<td width="70"><p>190&nbsp;</p></td>
+										<td width="60"><p>65&nbsp;</p></td>
+										<td width="90" align="right">42.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">42.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">42.00</td>
+																				<td align="center">69&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr22','#E9F3FF')" id="tr22">
+										<td width="40">22</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5028</p></td>
+										<td width="150"><p>waffle knit, Cotton 100%  0%</p></td>
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">10.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">52.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">52.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">52.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: PO-22-1; Job No: OG-15-00022; Style Ref: qCQC; Buyer: BB; RMG Qty: 5,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4529;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4529')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr23','#FFFFFF')" id="tr23">
+										<td width="40">23</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4683</p></td>
+										<td width="150"><p>Single Jersey, Modal 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">110.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">110.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">10.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">100.00</td>
+																				<td align="center">68&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr24','#E9F3FF')" id="tr24">
+										<td width="40">24</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5039</p></td>
+										<td width="150"><p>2x2 Rib, Cotton 100%</p></td>
+										<td width="70"><p>210&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">25.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">25.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">25.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">135.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">135.00</td>
+									<td align="right">0.00</td>
+									<td align="right">10.00</td>
+									<td align="right">0.00</td>
+									<td align="right">10.00</td>
+									<td align="right">125.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: PO-22-2; Job No: OG-15-00022; Style Ref: qCQC; Buyer: BB; RMG Qty: 4,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4530;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4530')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr25','#FFFFFF')" id="tr25">
+										<td width="40">25</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5039</p></td>
+										<td width="150"><p>2x2 Rib, Cotton 100%</p></td>
+										<td width="70"><p>210&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">30.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">30.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">30.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">30.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">30.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">30.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: QVP-01; Job No: OG-15-00033; Style Ref: QtVsPre; Buyer: BB; RMG Qty: 8,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4613;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4613')">Grey Fabric Qty(Kg): 1,246.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr26','#E9F3FF')" id="tr26">
+										<td width="40">26</td>
+										<td width="100"><p>2871&nbsp;</p></td>
+										<td width="70"><p>4730</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>58&nbsp;</p></td>
+										<td width="90" align="right">110.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">110.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">110.00</td>
+																				<td align="center">69&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">110.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">110.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">110.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: PO-35; Job No: OG-15-00035; Style Ref: polo-T; Buyer: BB; RMG Qty: 2,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4615;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4615')">Grey Fabric Qty(Kg): 187.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr27','#FFFFFF')" id="tr27">
+										<td width="40">27</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4517</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>30&nbsp;</p></td>
+										<td width="90" align="right">100.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">100.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">100.00</td>
+																				<td align="center">19&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">100.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">100.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">100.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: po-38; Job No: OG-15-00038; Style Ref: bizz; Buyer: BB; RMG Qty: 1,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4628;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4628')">Grey Fabric Qty(Kg): 190.40</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr28','#E9F3FF')" id="tr28">
+										<td width="40">28</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5029</p></td>
+										<td width="150"><p>Single Jersey, Linen 100%</p></td>
+										<td width="70"><p>150&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">20.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">20.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">20.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: werwer; Job No: OG-15-00037; Style Ref: fgnh; Buyer: BB; RMG Qty: 34,333,343;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4629;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4629')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr29','#FFFFFF')" id="tr29">
+										<td width="40">29</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5029</p></td>
+										<td width="150"><p>Single Jersey, Linen 100%</p></td>
+										<td width="70"><p>150&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+																				<td align="center">4&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">20.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">20.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">20.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: T-S-02/04/2015; Job No: OG-15-00068; Style Ref: Test-123; Buyer: BB; RMG Qty: 3,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4741;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4741')">Grey Fabric Qty(Kg): 599.50</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr30','#E9F3FF')" id="tr30">
+										<td width="40">30</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4368</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>56&nbsp;</p></td>
+										<td width="90" align="right">190.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">190.00</td>
+										<td width="90" align="right">190.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">190.00</td>
+										<td width="90" align="right">0.00</td>
+																				<td align="center">&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">190.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">190.00</td>
+									<td align="right">190.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">190.00</td>
+									<td align="right">0.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 7878; Job No: OG-15-00072; Style Ref: 7878; Buyer: BB; RMG Qty: 1,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4762;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4762')">Grey Fabric Qty(Kg): 135.96</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr31','#FFFFFF')" id="tr31">
+										<td width="40">31</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4517</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>30&nbsp;</p></td>
+										<td width="90" align="right">300.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">300.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">300.00</td>
+																				<td align="center">19&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">300.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">300.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">300.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: Booking Pro; Job No: OG-15-00084; Style Ref: Bizzbee-Order; Buyer: BB; RMG Qty: 1,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4813;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4813')">Grey Fabric Qty(Kg): 131.50</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr32','#E9F3FF')" id="tr32">
+										<td width="40">32</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4697</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>70&nbsp;</p></td>
+										<td width="90" align="right">100.00</td>
+										<td width="90" align="right">10.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">110.00</td>
+										<td width="90" align="right">50.00</p></td>
+										<td width="90" align="right">30.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">80.00</td>
+										<td width="90" align="right">30.00</td>
+																				<td align="center">56&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">100.00</td>
+									<td align="right">10.00</td>
+									<td align="right">0.00</td>
+									<td align="right">110.00</td>
+									<td align="right">50.00</td>
+									<td align="right">30.00</td>
+									<td align="right">0.00</td>
+									<td align="right">80.00</td>
+									<td align="right">30.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 2204; Job No: OG-15-00098; Style Ref: 2204; Buyer: BB; RMG Qty: 2,500;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4850;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4850')">Grey Fabric Qty(Kg): 396.21</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr33','#FFFFFF')" id="tr33">
+										<td width="40">33</td>
+										<td width="100"><p>2875&nbsp;</p></td>
+										<td width="70"><p>4368</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>56&nbsp;</p></td>
+										<td width="90" align="right">396.21</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">396.21</td>
+										<td width="90" align="right">396.21</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">396.21</td>
+										<td width="90" align="right">0.00</td>
+																				<td align="center">&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">396.21</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">396.21</td>
+									<td align="right">396.21</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">396.21</td>
+									<td align="right">0.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: Rasel2; Job No: OG-15-00117; Style Ref: 159963; Buyer: BB; RMG Qty: 1,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 4916;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','4916')">Grey Fabric Qty(Kg): 196.41</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr34','#E9F3FF')" id="tr34">
+										<td width="40">34</td>
+										<td width="100"><p>2888&nbsp;</p></td>
+										<td width="70"><p>4697</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>70&nbsp;</p></td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">50.00</td>
+										<td width="90" align="right">70.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">70.00</td>
+										<td width="90" align="right">-20.00</td>
+																				<td align="center">&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">50.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">50.00</td>
+									<td align="right">70.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">70.00</td>
+									<td align="right">-20.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: Byer wise Nasim; Job No: OG-15-00181; Style Ref: Report-333; Buyer: BB; RMG Qty: 20,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 5055;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','5055')">Grey Fabric Qty(Kg): 5,529.33</a></b></td></tr>
+																<tr bgcolor="#FFFFFF" onClick="change_color('tr35','#FFFFFF')" id="tr35">
+										<td width="40">35</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4839</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>ANY&nbsp;</p></td>
+										<td width="90" align="right">200.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">200.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">200.00</td>
+																				<td align="center">47&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#E9F3FF" onClick="change_color('tr36','#E9F3FF')" id="tr36">
+										<td width="40">36</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4837</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>70&nbsp;</p></td>
+										<td width="90" align="right">280.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">280.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">280.00</td>
+																				<td align="center">46&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr37','#FFFFFF')" id="tr37">
+										<td width="40">37</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4838</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>74&nbsp;</p></td>
+										<td width="90" align="right">350.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">350.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">350.00</td>
+																				<td align="center">47&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">830.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">830.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">830.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: test; Job No: OG-15-00190; Style Ref: Dyeing report; Buyer: BB; RMG Qty: 1,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 5064;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','5064')">Grey Fabric Qty(Kg): 192.87</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr38','#E9F3FF')" id="tr38">
+										<td width="40">38</td>
+										<td width="100"><p>2899&nbsp;</p></td>
+										<td width="70"><p>4837</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>70&nbsp;</p></td>
+										<td width="90" align="right">116.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">116.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">116.00</td>
+																				<td align="center">46&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr39','#FFFFFF')" id="tr39">
+										<td width="40">39</td>
+										<td width="100"><p>2900&nbsp;</p></td>
+										<td width="70"><p>4845</p></td>
+										<td width="150"><p>2x2 Rib, Cotton 100%</p></td>
+										<td width="70"><p>210&nbsp;</p></td>
+										<td width="60"><p>60&nbsp;</p></td>
+										<td width="90" align="right">77.15</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">77.15</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">77.15</td>
+																				<td align="center">47&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">193.15</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">193.15</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">193.15</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: pppwwqqq; Job No: OG-15-00192; Style Ref: Last; Buyer: BB; RMG Qty: 2,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 5069;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','5069')">Grey Fabric Qty(Kg): 385.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr40','#E9F3FF')" id="tr40">
+										<td width="40">40</td>
+										<td width="100"><p>2901&nbsp;</p></td>
+										<td width="70"><p>4837</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>70&nbsp;</p></td>
+										<td width="90" align="right">288.75</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">288.75</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">288.75</td>
+																				<td align="center">46&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr41','#FFFFFF')" id="tr41">
+										<td width="40">41</td>
+										<td width="100"><p>2902&nbsp;</p></td>
+										<td width="70"><p>4848</p></td>
+										<td width="150"><p>1x1 Rib, Organic 100%</p></td>
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="60"><p>62&nbsp;</p></td>
+										<td width="90" align="right">96.25</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">96.25</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">96.25</td>
+																				<td align="center">46&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">385.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">385.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">385.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: N-275; Job No: OG-15-00244; Style Ref: Cut N Lay; Buyer: BB; RMG Qty: 10,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 5194;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','5194')">Grey Fabric Qty(Kg): 2,400.37</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr42','#E9F3FF')" id="tr42">
+										<td width="40">42</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4517</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>30&nbsp;</p></td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">20.00</td>
+																				<td align="center">19&nbsp;</td>
+									</tr>
+																	<tr bgcolor="#FFFFFF" onClick="change_color('tr43','#FFFFFF')" id="tr43">
+										<td width="40">43</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>4943</p></td>
+										<td width="150"><p>Single Jersey, Cotton 100%</p></td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="60"><p>25&nbsp;</p></td>
+										<td width="90" align="right">100.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">100.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">100.00</td>
+																				<td align="center">25&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">120.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">120.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">120.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+															<tr><td colspan="16" style="font-size:14px" bgcolor="#CCCCAA">&nbsp;<b>Order No: 01744; Job No: OG-15-00246; Style Ref: sajib-12; Buyer: BB; RMG Qty: 5,000;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Order Id 5204;&nbsp;&nbsp;<a href="##" onClick="openpage_fabric_booking('fabric_booking_popup','5204')">Grey Fabric Qty(Kg): 0.00</a></b></td></tr>
+																<tr bgcolor="#E9F3FF" onClick="change_color('tr44','#E9F3FF')" id="tr44">
+										<td width="40">44</td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="70"><p>5001</p></td>
+										<td width="150"><p>Single Jersey, BCI Cotton 100%</p></td>
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="60"><p>&nbsp;</p></td>
+										<td width="90" align="right">2,000.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">2,000.00</td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</p></td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">0.00</td>
+										<td width="90" align="right">2,000.00</td>
+																				<td align="center">19&nbsp;</td>
+									</tr>
+																<tr class="tbl_bottom">
+									<td colspan="6" align="right"><b>Order Total</b></td>
+									<td align="right">2000.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">2000.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">0.00</td>
+									<td align="right">2000.00</td>
+									<td align="right">&nbsp;</td>
+								</tr>
+													<tfoot>
+							<tr>
+								<th colspan="6" align="right"><b>Grand Total</b></th>
+								<th align="right">7902.49</th>
+								<th align="right">224.00</th>
+								<th align="right">165.00</th>
+								<th align="right">8291.49</th>
+								<th align="right">1426.21</th>
+								<th align="right">214.00</th>
+								<th align="right">85.00</th>
+								<th align="right">1725.21</th>
+								<th align="right">6566.28</th>
+								<th align="right">&nbsp;</th>
+							</tr>
+						</tfoot>
+					</table>
+				</div>
+			</fieldset>
+		

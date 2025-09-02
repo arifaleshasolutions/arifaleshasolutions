@@ -1,0 +1,2209 @@
+			<fieldset style="width:2550px;">
+				<table cellpadding="0" cellspacing="0" width="2510">
+					<tr>
+					   <td align="center" width="100%" colspan="25" style="font-size:16px"><strong>Knitting Plan Report: Inside</strong></td>
+					</tr>
+				</table>	
+				<table cellspacing="0" cellpadding="0" border="1" rules="all" width="2510" class="rpt_table" >
+					<thead>
+						<th width="40"></th>
+						<th width="40">SL</th>
+												<th width="60">Program No</th>
+						<th width="80">Buyer</th>
+						<th width="90">Job No</th>
+                        <th width="80">Year</th>
+						<th width="130">Order No</th>
+						<th width="110">Style</th>
+						<th width="70">Ship Date</th>
+						<th width="140">Fabric Desc.</th>
+                        <th width="100">Fabric Color</th>
+						<th width="100">Color Range</th>
+                        <th width="100">Color Type</th>
+						<th width="100">Stitch Length</th>
+						<th width="100">Fin. Fabric Dia/GSM</th>
+						<th width="70">Fabric Gsm</th>
+						<th width="70">Fabric Dia</th>
+						<th width="80">Width/Dia Type</th>
+						<th width="100">Grey Required Qty</th>
+						<th width="100">Yarn Issue Qnty</th>
+						<th width="100">Issue. Bal. Qnty</th>
+						<th width="100">Knitting Qnty</th>
+						<th width="100">Knit Balance Qnty</th>
+						<th width="100">Received Qnty</th>
+						<th width="100">Recv. Bal. Qnty</th>
+						<th width="80">Knitting Status</th>
+						<th>Remarks</th>
+					</thead>
+				</table>
+				<div style="width:2530px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+					<table cellspacing="0" cellpadding="0" border="1" rules="all" width="2510" class="rpt_table" id="tbl_list_search">
+						<tbody>
+																	<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 18X24</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_1" name="check[]" onClick="selected_row(1);" />
+											<input id="promram_id_1" name="promram_id[]" type="hidden" value="2765" />
+											<input id="job_no_1" name="job_no[]" type="hidden" value="FAL-15-00043" />
+										</td> 
+										<td width="40">1</td>
+																				<td width="60" align="center">2765&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00043</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2765)">1-789</a>											</div>
+										</td>
+										<td width="110"><p>Polo-1</p></td>
+										<td width="70" align="center">28-02-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.08&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>34&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">708.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">708.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>708.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>708.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 22X24</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_2" name="check[]" onClick="selected_row(2);" />
+											<input id="promram_id_2" name="promram_id[]" type="hidden" value="2796" />
+											<input id="job_no_2" name="job_no[]" type="hidden" value="FAL-15-00108" />
+										</td> 
+										<td width="40">2</td>
+																				<td width="60" align="center">2796&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00108</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2796)">22108</a>											</div>
+										</td>
+										<td width="110"><p>For QC</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>2X2 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>PINK,ORANGE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>220&nbsp;</p></td>
+										<td width="70"><p>42&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">210.00</td>
+										<td align="right" width="100">1.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">211.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>210.00</b></td>
+												<td align="right"><b>1.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>211.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 25X12</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_3','#FFFFFF')" id="tr_3"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_3" name="check[]" onClick="selected_row(3);" />
+											<input id="promram_id_3" name="promram_id[]" type="hidden" value="2742" />
+											<input id="job_no_3" name="job_no[]" type="hidden" value="FAL-15-00002" />
+										</td> 
+										<td width="40">3</td>
+																				<td width="60" align="center">2742&nbsp;</td>
+										
+									
+										<td width="80"><p>FS</p></td>
+										<td width="90" align="center"><p>FAL-15-00002</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2742)">01911</a>											</div>
+										</td>
+										<td width="110"><p>01911</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>2X2 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK 102&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>220&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>10.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>10.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 25X45</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_4','#E9F3FF')" id="tr_4"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_4" name="check[]" onClick="selected_row(4);" />
+											<input id="promram_id_4" name="promram_id[]" type="hidden" value="2757" />
+											<input id="job_no_4" name="job_no[]" type="hidden" value="FAL-15-00013" />
+										</td> 
+										<td width="40">4</td>
+																				<td width="60" align="center">2757&nbsp;</td>
+										
+									
+										<td width="80"><p>AX AB</p></td>
+										<td width="90" align="center"><p>FAL-15-00013</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2757)">Test-RR</a>											</div>
+										</td>
+										<td width="110"><p>TNA-Test</p></td>
+										<td width="70" align="center">28-02-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Light Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>220&nbsp;</p></td>
+										<td width="70"><p>30&nbsp;</p></td>
+										<td width="80">Tubular&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>10.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>10.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 26X24</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_5','#FFFFFF')" id="tr_5"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_5" name="check[]" onClick="selected_row(5);" />
+											<input id="promram_id_5" name="promram_id[]" type="hidden" value="2783" />
+											<input id="job_no_5" name="job_no[]" type="hidden" value="FAL-15-00084" />
+										</td> 
+										<td width="40">5</td>
+																				<td width="60" align="center">2783&nbsp;</td>
+										
+									
+										<td width="80"><p>F</p></td>
+										<td width="90" align="center"><p>FAL-15-00084</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2783)">ST-0001</a>											</div>
+										</td>
+										<td width="110"><p>ST-0001</p></td>
+										<td width="70" align="center">29-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Light Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>44&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">381.00</td>
+										<td align="right" width="100">0.34</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">381.34</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>381.00</b></td>
+												<td align="right"><b>0.34</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>381.34</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 27X24</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_6','#E9F3FF')" id="tr_6"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_6" name="check[]" onClick="selected_row(6);" />
+											<input id="promram_id_6" name="promram_id[]" type="hidden" value="2808" />
+											<input id="job_no_6" name="job_no[]" type="hidden" value="FAL-15-00126" />
+										</td> 
+										<td width="40">6</td>
+																				<td width="60" align="center">2808&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00126</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2808)">A-5566</a>											</div>
+										</td>
+										<td width="110"><p>QC M Country</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>WHITE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.2&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160,180&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">825.00</td>
+										<td align="right" width="100">4.00</td>
+										<td align="right" width="100">841.00</td>
+										<td align="right" width="100">-12.00</td>
+										<td align="right" width="100">825.00</td>
+										<td align="right" width="100">16.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>825.00</b></td>
+												<td align="right"><b>4.00</b></td>
+												<td align="right"><b>841.00</b></td>
+												<td align="right"><b>-12.00</b></td>
+												<td align="right"><b>825.00</b></td>
+												<td align="right"><b>16.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 28X18</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_7','#FFFFFF')" id="tr_7"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_7" name="check[]" onClick="selected_row(7);" />
+											<input id="promram_id_7" name="promram_id[]" type="hidden" value="2768" />
+											<input id="job_no_7" name="job_no[]" type="hidden" value="FAL-15-00048" />
+										</td> 
+										<td width="40">7</td>
+																				<td width="60" align="center">2768&nbsp;</td>
+										
+									
+										<td width="80"><p>CnA</p></td>
+										<td width="90" align="center"><p>FAL-15-00048</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2768)">585858</a>											</div>
+										</td>
+										<td width="110"><p>Haydar 13</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK,WHITE&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.77&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>200,200, 200,200&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>32&nbsp;</p></td>
+										<td width="80">Tubular&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">41.00</td>
+										<td align="right" width="100">46.00</td>
+										<td align="right" width="100">-5.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">46.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>41.00</b></td>
+												<td align="right"><b>46.00</b></td>
+												<td align="right"><b>-5.00</b></td>
+												<td align="right"><b>825.00</b></td>
+												<td align="right"><b>62.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 28X20</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_8','#E9F3FF')" id="tr_8"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_8" name="check[]" onClick="selected_row(8);" />
+											<input id="promram_id_8" name="promram_id[]" type="hidden" value="2781" />
+											<input id="job_no_8" name="job_no[]" type="hidden" value="FAL-15-00083" />
+										</td> 
+										<td width="40">8</td>
+																				<td width="60" align="center">2781&nbsp;</td>
+										
+									
+										<td width="80"><p>ARK</p></td>
+										<td width="90" align="center"><p>FAL-15-00083</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2781)">ARK-1</a>											</div>
+										</td>
+										<td width="110"><p>ARK-1</p></td>
+										<td width="70" align="center">28-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Light Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">385.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">385.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>385.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>385.00</b></td>
+												<td align="right"><b>825.00</b></td>
+												<td align="right"><b>62.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 28X24</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_9','#FFFFFF')" id="tr_9"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_9" name="check[]" onClick="selected_row(9);" />
+											<input id="promram_id_9" name="promram_id[]" type="hidden" value="2745" />
+											<input id="job_no_9" name="job_no[]" type="hidden" value="FAL-15-00006" />
+										</td> 
+										<td width="40">9</td>
+																				<td width="60" align="center">2745&nbsp;</td>
+										
+									
+										<td width="80"><p>Aldi</p></td>
+										<td width="90" align="center"><p>FAL-15-00006</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2745)">2015-1</a>											</div>
+										</td>
+										<td width="110"><p>ZZZZ</p></td>
+										<td width="70" align="center">25-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,G.Melange [Ctn 95%-Vis 5%] %</p></td>
+										
+                                        <td width="100"><p>GREY MEL.&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">500.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">500.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_10','#E9F3FF')" id="tr_10"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_10" name="check[]" onClick="selected_row(10);" />
+											<input id="promram_id_10" name="promram_id[]" type="hidden" value="2767" />
+											<input id="job_no_10" name="job_no[]" type="hidden" value="FAL-15-00044" />
+										</td> 
+										<td width="40">10</td>
+																				<td width="60" align="center">2767&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00044</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2767)">444</a>											</div>
+										</td>
+										<td width="110"><p>E-factory test</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE TEST&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>AOP&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">770.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">770.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">770.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_11','#FFFFFF')" id="tr_11"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_11" name="check[]" onClick="selected_row(11);" />
+											<input id="promram_id_11" name="promram_id[]" type="hidden" value="2775" />
+											<input id="job_no_11" name="job_no[]" type="hidden" value="FAL-15-00077" />
+										</td> 
+										<td width="40">11</td>
+																				<td width="60" align="center">2775&nbsp;</td>
+										
+									
+										<td width="80"><p>L/S</p></td>
+										<td width="90" align="center"><p>FAL-15-00077</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2775)">po-77</a>											</div>
+										</td>
+										<td width="110"><p>remarks</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160,160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">721.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">731.00</td>
+										<td align="right" width="100">-10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">731.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_12','#E9F3FF')" id="tr_12"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_12" name="check[]" onClick="selected_row(12);" />
+											<input id="promram_id_12" name="promram_id[]" type="hidden" value="2776" />
+											<input id="job_no_12" name="job_no[]" type="hidden" value="FAL-15-00080" />
+										</td> 
+										<td width="40">12</td>
+																				<td width="60" align="center">2776&nbsp;</td>
+										
+									
+										<td width="80"><p>L/S</p></td>
+										<td width="90" align="center"><p>FAL-15-00080</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2776)">po-80</a>											</div>
+										</td>
+										<td width="110"><p>Size  and color</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib Lycra,Cotton 95% Spandex 5%</p></td>
+										
+                                        <td width="100"><p>BLUE S,WHITE S&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>250&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">101.00</td>
+										<td align="right" width="100">4.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">105.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_13','#FFFFFF')" id="tr_13"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_13" name="check[]" onClick="selected_row(13);" />
+											<input id="promram_id_13" name="promram_id[]" type="hidden" value="2777" />
+											<input id="job_no_13" name="job_no[]" type="hidden" value="FAL-15-00080" />
+										</td> 
+										<td width="40">13</td>
+																				<td width="60" align="center">2777&nbsp;</td>
+										
+									
+										<td width="80"><p>L/S</p></td>
+										<td width="90" align="center"><p>FAL-15-00080</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2777)">po-80</a>											</div>
+										</td>
+										<td width="110"><p>Size  and color</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE S,WHITE S&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">529.00</td>
+										<td align="right" width="100">0.38</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">529.38</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_14','#E9F3FF')" id="tr_14"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_14" name="check[]" onClick="selected_row(14);" />
+											<input id="promram_id_14" name="promram_id[]" type="hidden" value="2792" />
+											<input id="job_no_14" name="job_no[]" type="hidden" value="FAL-15-00105" />
+										</td> 
+										<td width="40">14</td>
+																				<td width="60" align="center">2792&nbsp;</td>
+										
+									
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>FAL-15-00105</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2792)">778899</a>											</div>
+										</td>
+										<td width="110"><p>Roll Level QC</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>DK GREY-9285,10-100 WHITE&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>62&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">3,500.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">161.00</td>
+										<td align="right" width="100">3,339.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">161.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_15','#FFFFFF')" id="tr_15"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_15" name="check[]" onClick="selected_row(15);" />
+											<input id="promram_id_15" name="promram_id[]" type="hidden" value="2793" />
+											<input id="job_no_15" name="job_no[]" type="hidden" value="FAL-15-00105" />
+										</td> 
+										<td width="40">15</td>
+																				<td width="60" align="center">2793&nbsp;</td>
+										
+									
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>FAL-15-00105</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2793)">778899</a>											</div>
+										</td>
+										<td width="110"><p>Roll Level QC</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE DARK 76-229&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.65&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>200&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>28&nbsp;</p></td>
+										<td width="80">Tubular&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">207.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">282.00</td>
+										<td align="right" width="100">-75.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">282.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_16','#E9F3FF')" id="tr_16"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_16" name="check[]" onClick="selected_row(16);" />
+											<input id="promram_id_16" name="promram_id[]" type="hidden" value="2798" />
+											<input id="job_no_16" name="job_no[]" type="hidden" value="FAL-15-00107" />
+										</td> 
+										<td width="40">16</td>
+																				<td width="60" align="center">2798&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00107</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2798)">po-107</a>											</div>
+										</td>
+										<td width="110"><p>stripe measurement</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE,WHITE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Stripe (Y/D)&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">420.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">420.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_17','#FFFFFF')" id="tr_17"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_17" name="check[]" onClick="selected_row(17);" />
+											<input id="promram_id_17" name="promram_id[]" type="hidden" value="2799" />
+											<input id="job_no_17" name="job_no[]" type="hidden" value="FAL-15-00107" />
+										</td> 
+										<td width="40">17</td>
+																				<td width="60" align="center">2799&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00107</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2799)">po-107</a>											</div>
+										</td>
+										<td width="110"><p>stripe measurement</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey Lycra,Cotton 95% Spandex 5%</p></td>
+										
+                                        <td width="100"><p>BLUE,WHITE&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>285&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">140.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">140.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_18','#E9F3FF')" id="tr_18"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_18" name="check[]" onClick="selected_row(18);" />
+											<input id="promram_id_18" name="promram_id[]" type="hidden" value="2800" />
+											<input id="job_no_18" name="job_no[]" type="hidden" value="FAL-15-00110" />
+										</td> 
+										<td width="40">18</td>
+																				<td width="60" align="center">2800&nbsp;</td>
+										
+									
+										<td width="80"><p>Levies</p></td>
+										<td width="90" align="center"><p>FAL-15-00110</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2800)">po-110</a>											</div>
+										</td>
+										<td width="110"><p>Levies</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">700.00</td>
+										<td align="right" width="100">700.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">700.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_19','#FFFFFF')" id="tr_19"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_19" name="check[]" onClick="selected_row(19);" />
+											<input id="promram_id_19" name="promram_id[]" type="hidden" value="2803" />
+											<input id="job_no_19" name="job_no[]" type="hidden" value="FAL-15-00117" />
+										</td> 
+										<td width="40">19</td>
+																				<td width="60" align="center">2803&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00117</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2803)">p0-0117</a>											</div>
+										</td>
+										<td width="110"><p>117</p></td>
+										<td width="70" align="center">25-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>WHITE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">700.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">700.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">700.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_20','#E9F3FF')" id="tr_20"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_20" name="check[]" onClick="selected_row(20);" />
+											<input id="promram_id_20" name="promram_id[]" type="hidden" value="2804" />
+											<input id="job_no_20" name="job_no[]" type="hidden" value="FAL-15-00121" />
+										</td> 
+										<td width="40">20</td>
+																				<td width="60" align="center">2804&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00121</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2804)">po-121</a>											</div>
+										</td>
+										<td width="110"><p>QC for budget report</p></td>
+										<td width="70" align="center">30-03-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">907.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">907.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_21','#FFFFFF')" id="tr_21"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_21" name="check[]" onClick="selected_row(21);" />
+											<input id="promram_id_21" name="promram_id[]" type="hidden" value="2815" />
+											<input id="job_no_21" name="job_no[]" type="hidden" value="FAL-15-00133" />
+										</td> 
+										<td width="40">21</td>
+																				<td width="60" align="center">2815&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00133</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2815)">po-133</a>											</div>
+										</td>
+										<td width="110"><p>A to Z</p></td>
+										<td width="70" align="center">27-02-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK,WHITE&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.15&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">1,470.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,470.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,470.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>9325.50</b></td>
+												<td align="right"><b>1344.38</b></td>
+												<td align="right"><b>4814.00</b></td>
+												<td align="right"><b>5855.88</b></td>
+												<td align="right"><b>2995.00</b></td>
+												<td align="right"><b>2706.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 30X18</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_22','#E9F3FF')" id="tr_22"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_22" name="check[]" onClick="selected_row(22);" />
+											<input id="promram_id_22" name="promram_id[]" type="hidden" value="2764" />
+											<input id="job_no_22" name="job_no[]" type="hidden" value="FAL-15-00041" />
+										</td> 
+										<td width="40">22</td>
+																				<td width="60" align="center">2764&nbsp;</td>
+										
+									
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>FAL-15-00041</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2764)">Fab-Roll</a>											</div>
+										</td>
+										<td width="110"><p>Roll Level</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>2.60&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>200,200&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>ANY&nbsp;</p></td>
+										<td width="80">Tubular&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">161.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">110.00</td>
+										<td align="right" width="100">51.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">110.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_23','#FFFFFF')" id="tr_23"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_23" name="check[]" onClick="selected_row(23);" />
+											<input id="promram_id_23" name="promram_id[]" type="hidden" value="2774" />
+											<input id="job_no_23" name="job_no[]" type="hidden" value="FAL-15-00064" />
+										</td> 
+										<td width="40">23</td>
+																				<td width="60" align="center">2774&nbsp;</td>
+										
+									
+										<td width="80"><p>ARK</p></td>
+										<td width="90" align="center"><p>FAL-15-00064</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2774)">PO-9</a>											</div>
+										</td>
+										<td width="110"><p>12341234</p></td>
+										<td width="70" align="center">31-03-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>GREEN&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">80.00</td>
+										<td align="right" width="100">121.44</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">201.44</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>241.00</b></td>
+												<td align="right"><b>121.44</b></td>
+												<td align="right"><b>110.00</b></td>
+												<td align="right"><b>252.44</b></td>
+												<td align="right"><b>2995.00</b></td>
+												<td align="right"><b>2816.00</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 30X24</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_24','#E9F3FF')" id="tr_24"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_24" name="check[]" onClick="selected_row(24);" />
+											<input id="promram_id_24" name="promram_id[]" type="hidden" value="2749" />
+											<input id="job_no_24" name="job_no[]" type="hidden" value="FAL-15-00014" />
+										</td> 
+										<td width="40">24</td>
+																				<td width="60" align="center">2749&nbsp;</td>
+										
+									
+										<td width="80"><p>C</p></td>
+										<td width="90" align="center"><p>FAL-15-00014</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2749)">6</a>											</div>
+										</td>
+										<td width="110"><p>J-6</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK,BLUE,RED&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">2,319.50</td>
+										<td align="right" width="100">5.20</td>
+										<td align="right" width="100">1,000.00</td>
+										<td align="right" width="100">1,324.70</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,000.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_25','#FFFFFF')" id="tr_25"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_25" name="check[]" onClick="selected_row(25);" />
+											<input id="promram_id_25" name="promram_id[]" type="hidden" value="2750" />
+											<input id="job_no_25" name="job_no[]" type="hidden" value="FAL-15-00014" />
+										</td> 
+										<td width="40">25</td>
+																				<td width="60" align="center">2750&nbsp;</td>
+										
+									
+										<td width="80"><p>C</p></td>
+										<td width="90" align="center"><p>FAL-15-00014</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2750)">6</a>											</div>
+										</td>
+										<td width="110"><p>J-6</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>57&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">415.00</td>
+										<td align="right" width="100">0.80</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">415.80</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_26','#E9F3FF')" id="tr_26"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_26" name="check[]" onClick="selected_row(26);" />
+											<input id="promram_id_26" name="promram_id[]" type="hidden" value="2751" />
+											<input id="job_no_26" name="job_no[]" type="hidden" value="FAL-15-00014" />
+										</td> 
+										<td width="40">26</td>
+																				<td width="60" align="center">2751&nbsp;</td>
+										
+									
+										<td width="80"><p>C</p></td>
+										<td width="90" align="center"><p>FAL-15-00014</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2751)">6</a>											</div>
+										</td>
+										<td width="110"><p>J-6</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160,160,160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>57&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">1,039.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">2,373.20</td>
+										<td align="right" width="100">-1,333.70</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">2,373.20</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_27','#FFFFFF')" id="tr_27"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_27" name="check[]" onClick="selected_row(27);" />
+											<input id="promram_id_27" name="promram_id[]" type="hidden" value="2752" />
+											<input id="job_no_27" name="job_no[]" type="hidden" value="FAL-15-00014" />
+										</td> 
+										<td width="40">27</td>
+																				<td width="60" align="center">2752&nbsp;</td>
+										
+									
+										<td width="80"><p>C</p></td>
+										<td width="90" align="center"><p>FAL-15-00014</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2752)">6</a>											</div>
+										</td>
+										<td width="110"><p>J-6</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>57&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">945.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">945.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_28','#E9F3FF')" id="tr_28"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_28" name="check[]" onClick="selected_row(28);" />
+											<input id="promram_id_28" name="promram_id[]" type="hidden" value="2755" />
+											<input id="job_no_28" name="job_no[]" type="hidden" value="FAL-15-00017" />
+										</td> 
+										<td width="40">28</td>
+																				<td width="60" align="center">2755&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00017</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2755)">17</a>											</div>
+										</td>
+										<td width="110"><p>2015 practice</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK,WHITE&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">2,978.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">2,978.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_29','#FFFFFF')" id="tr_29"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_29" name="check[]" onClick="selected_row(29);" />
+											<input id="promram_id_29" name="promram_id[]" type="hidden" value="2756" />
+											<input id="job_no_29" name="job_no[]" type="hidden" value="FAL-15-00017" />
+										</td> 
+										<td width="40">29</td>
+																				<td width="60" align="center">2756&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00017</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2756)">17</a>											</div>
+										</td>
+										<td width="110"><p>2015 practice</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK,WHITE&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160,160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>57&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,270.50</td>
+										<td align="right" width="100">4,248.50</td>
+										<td align="right" width="100">-2,978.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">4,248.50</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_30','#E9F3FF')" id="tr_30"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_30" name="check[]" onClick="selected_row(30);" />
+											<input id="promram_id_30" name="promram_id[]" type="hidden" value="2759" />
+											<input id="job_no_30" name="job_no[]" type="hidden" value="FAL-15-00033" />
+										</td> 
+										<td width="40">30</td>
+																				<td width="60" align="center">2759&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00033</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2759)">1-123</a>											</div>
+										</td>
+										<td width="110"><p>1-123</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>2X2 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>VIOLET&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.2&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>220&nbsp;</p></td>
+									
+										<td width="70"><p>220&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">253.00</td>
+										<td align="right" width="100">150.00</td>
+										<td align="right" width="100">103.00</td>
+										<td align="right" width="100">150.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_31','#FFFFFF')" id="tr_31"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_31" name="check[]" onClick="selected_row(31);" />
+											<input id="promram_id_31" name="promram_id[]" type="hidden" value="2760" />
+											<input id="job_no_31" name="job_no[]" type="hidden" value="FAL-15-00033" />
+										</td> 
+										<td width="40">31</td>
+																				<td width="60" align="center">2760&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00033</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2760)">1-123</a>											</div>
+										</td>
+										<td width="110"><p>1-123</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>2X2 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>PARPLE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.2&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>220&nbsp;</p></td>
+										<td width="70"><p>57&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">379.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">379.50</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_32','#E9F3FF')" id="tr_32"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_32" name="check[]" onClick="selected_row(32);" />
+											<input id="promram_id_32" name="promram_id[]" type="hidden" value="2761" />
+											<input id="job_no_32" name="job_no[]" type="hidden" value="FAL-15-00033" />
+										</td> 
+										<td width="40">32</td>
+																				<td width="60" align="center">2761&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00033</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2761)">1-123</a>											</div>
+										</td>
+										<td width="110"><p>1-123</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>VIOLET&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.2&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">1,800.00</td>
+										<td align="right" width="100">-1,075.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">725.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_33','#FFFFFF')" id="tr_33"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_33" name="check[]" onClick="selected_row(33);" />
+											<input id="promram_id_33" name="promram_id[]" type="hidden" value="2762" />
+											<input id="job_no_33" name="job_no[]" type="hidden" value="FAL-15-00033" />
+										</td> 
+										<td width="40">33</td>
+																				<td width="60" align="center">2762&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00033</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2762)">1-123</a>											</div>
+										</td>
+										<td width="110"><p>1-123</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>PARPLE&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.2&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>60&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,087.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">1,087.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_34','#E9F3FF')" id="tr_34"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_34" name="check[]" onClick="selected_row(34);" />
+											<input id="promram_id_34" name="promram_id[]" type="hidden" value="2763" />
+											<input id="job_no_34" name="job_no[]" type="hidden" value="FAL-15-00041" />
+										</td> 
+										<td width="40">34</td>
+																				<td width="60" align="center">2763&nbsp;</td>
+										
+									
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>FAL-15-00041</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2763)">Fab-Roll</a>											</div>
+										</td>
+										<td width="110"><p>Roll Level</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>2.70&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>70&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">443.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">150.00</td>
+										<td align="right" width="100">293.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">150.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_35','#FFFFFF')" id="tr_35"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_35" name="check[]" onClick="selected_row(35);" />
+											<input id="promram_id_35" name="promram_id[]" type="hidden" value="2789" />
+											<input id="job_no_35" name="job_no[]" type="hidden" value="FAL-15-00098" />
+										</td> 
+										<td width="40">35</td>
+																				<td width="60" align="center">2789&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00098</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2789)">454545</a>											</div>
+										</td>
+										<td width="110"><p>454545</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>YELLOW,2335 [ORANGE]&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">158.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">158.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_36','#E9F3FF')" id="tr_36"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_36" name="check[]" onClick="selected_row(36);" />
+											<input id="promram_id_36" name="promram_id[]" type="hidden" value="2790" />
+											<input id="job_no_36" name="job_no[]" type="hidden" value="FAL-15-00098" />
+										</td> 
+										<td width="40">36</td>
+																				<td width="60" align="center">2790&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00098</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2790)">454545</a>											</div>
+										</td>
+										<td width="110"><p>454545</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>YELLOW,2335 [ORANGE]&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">600.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">600.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_37','#FFFFFF')" id="tr_37"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_37" name="check[]" onClick="selected_row(37);" />
+											<input id="promram_id_37" name="promram_id[]" type="hidden" value="2794" />
+											<input id="job_no_37" name="job_no[]" type="hidden" value="FAL-15-00105" />
+										</td> 
+										<td width="40">37</td>
+																				<td width="60" align="center">2794&nbsp;</td>
+										
+									
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>FAL-15-00105</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2794)">778899</a>											</div>
+										</td>
+										<td width="110"><p>Roll Level QC</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLUE DARK 76-229&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>62&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">847.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">847.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Running</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_38','#E9F3FF')" id="tr_38"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_38" name="check[]" onClick="selected_row(38);" />
+											<input id="promram_id_38" name="promram_id[]" type="hidden" value="2797" />
+											<input id="job_no_38" name="job_no[]" type="hidden" value="FAL-15-00108" />
+										</td> 
+										<td width="40">38</td>
+																				<td width="60" align="center">2797&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00108</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2797)">22108</a>											</div>
+										</td>
+										<td width="110"><p>For QC</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>PINK,ORANGE&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>62&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">520.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">520.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_39','#FFFFFF')" id="tr_39"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_39" name="check[]" onClick="selected_row(39);" />
+											<input id="promram_id_39" name="promram_id[]" type="hidden" value="2807" />
+											<input id="job_no_39" name="job_no[]" type="hidden" value="FAL-15-00126" />
+										</td> 
+										<td width="40">39</td>
+																				<td width="60" align="center">2807&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00126</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2807)">A-8899</a>											</div>
+										</td>
+										<td width="110"><p>QC M Country</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">550.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">550.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">550.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_40','#E9F3FF')" id="tr_40"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_40" name="check[]" onClick="selected_row(40);" />
+											<input id="promram_id_40" name="promram_id[]" type="hidden" value="2810" />
+											<input id="job_no_40" name="job_no[]" type="hidden" value="FAL-15-00132" />
+										</td> 
+										<td width="40">40</td>
+																				<td width="60" align="center">2810&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00132</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2810)">22366</a>											</div>
+										</td>
+										<td width="110"><p>lkjh</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>ORANGE-5&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.12&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">760.00</td>
+										<td align="right" width="100">10.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">770.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_41','#FFFFFF')" id="tr_41"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_41" name="check[]" onClick="selected_row(41);" />
+											<input id="promram_id_41" name="promram_id[]" type="hidden" value="2811" />
+											<input id="job_no_41" name="job_no[]" type="hidden" value="FAL-15-00132" />
+										</td> 
+										<td width="40">41</td>
+																				<td width="60" align="center">2811&nbsp;</td>
+										
+									
+										<td width="80"><p>GS</p></td>
+										<td width="90" align="center"><p>FAL-15-00132</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2811)">22366</a>											</div>
+										</td>
+										<td width="110"><p>lkjh</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>4424 [PINK]&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>1.13&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>120,120&nbsp;</p></td>
+									
+										<td width="70"><p>120&nbsp;</p></td>
+										<td width="70"><p>60&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">1,430.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">2,160.00</td>
+										<td align="right" width="100">-730.00</td>
+										<td align="right" width="100">2,160.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>11069.00</b></td>
+												<td align="right"><b>5667.50</b></td>
+												<td align="right"><b>10631.70</b></td>
+												<td align="right"><b>6104.80</b></td>
+												<td align="right"><b>5855.00</b></td>
+												<td align="right"><b>10587.70</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 36X24</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_42','#E9F3FF')" id="tr_42"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_42" name="check[]" onClick="selected_row(42);" />
+											<input id="promram_id_42" name="promram_id[]" type="hidden" value="2766" />
+											<input id="job_no_42" name="job_no[]" type="hidden" value="FAL-15-00043" />
+										</td> 
+										<td width="40">42</td>
+																				<td width="60" align="center">2766&nbsp;</td>
+										
+									
+										<td width="80"><p>H S</p></td>
+										<td width="90" align="center"><p>FAL-15-00043</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2766)">1-789</a>											</div>
+										</td>
+										<td width="110"><p>Polo-1</p></td>
+										<td width="70" align="center">28-02-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>AOP&nbsp;</p></td>
+										<td width="100"><p>1&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>160&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>58&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">1,977.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">65.00</td>
+										<td align="right" width="100">1,912.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">65.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>1977.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>65.00</b></td>
+												<td align="right"><b>1912.00</b></td>
+												<td align="right"><b>5855.00</b></td>
+												<td align="right"><b>10652.70</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 38X18</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_43','#FFFFFF')" id="tr_43"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_43" name="check[]" onClick="selected_row(43);" />
+											<input id="promram_id_43" name="promram_id[]" type="hidden" value="2782" />
+											<input id="job_no_43" name="job_no[]" type="hidden" value="FAL-15-00084" />
+										</td> 
+										<td width="40">43</td>
+																				<td width="60" align="center">2782&nbsp;</td>
+										
+									
+										<td width="80"><p>F</p></td>
+										<td width="90" align="center"><p>FAL-15-00084</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2782)">ST-0001</a>											</div>
+										</td>
+										<td width="110"><p>ST-0001</p></td>
+										<td width="70" align="center">29-01-2015&nbsp;</td>
+										
+										<td width="140"><p>1X1 Rib,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>Light Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>200,200&nbsp;</p></td>
+									
+										<td width="70"><p>200&nbsp;</p></td>
+										<td width="70"><p>44&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">95.00</td>
+										<td align="right" width="100">0.34</td>
+										<td align="right" width="100">190.00</td>
+										<td align="right" width="100">-94.66</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">190.00</td>
+										<td align="center" width="80">Waiting</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>95.00</b></td>
+												<td align="right"><b>0.34</b></td>
+												<td align="right"><b>190.00</b></td>
+												<td align="right"><b>-94.66</b></td>
+												<td align="right"><b>5855.00</b></td>
+												<td align="right"><b>10842.70</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 56X24</b></td>
+										</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_44','#E9F3FF')" id="tr_44"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_44" name="check[]" onClick="selected_row(44);" />
+											<input id="promram_id_44" name="promram_id[]" type="hidden" value="2812" />
+											<input id="job_no_44" name="job_no[]" type="hidden" value="FAL-15-00051" />
+										</td> 
+										<td width="40">44</td>
+																				<td width="60" align="center">2812&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00051</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2812)">151</a>											</div>
+										</td>
+										<td width="110"><p>QC for yarn</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Stripe (Y/D)&nbsp;</p></td>
+										<td width="100"><p>2.75&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">200.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">200.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_45','#FFFFFF')" id="tr_45"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_45" name="check[]" onClick="selected_row(45);" />
+											<input id="promram_id_45" name="promram_id[]" type="hidden" value="2813" />
+											<input id="job_no_45" name="job_no[]" type="hidden" value="FAL-15-00051" />
+										</td> 
+										<td width="40">45</td>
+																				<td width="60" align="center">2813&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00051</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2813)">151</a>											</div>
+										</td>
+										<td width="110"><p>QC for yarn</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Stripe (Y/D)&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_46','#E9F3FF')" id="tr_46"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_46" name="check[]" onClick="selected_row(46);" />
+											<input id="promram_id_46" name="promram_id[]" type="hidden" value="2814" />
+											<input id="job_no_46" name="job_no[]" type="hidden" value="FAL-15-00051" />
+										</td> 
+										<td width="40">46</td>
+																				<td width="60" align="center">2814&nbsp;</td>
+										
+									
+										<td width="80"><p>WG</p></td>
+										<td width="90" align="center"><p>FAL-15-00051</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2814)">151</a>											</div>
+										</td>
+										<td width="110"><p>QC for yarn</p></td>
+										<td width="70" align="center">30-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Stripe (Y/D)&nbsp;</p></td>
+										<td width="100"><p>2.75&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>56&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">214.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">214.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																				<tr bgcolor="#CCCCCC">
+												<td colspan="18" align="right"><b>Sub Total</b></td>
+												<td align="right"><b></b></td>
+												<td align="right"><b>714.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>0.00</b></td>
+												<td align="right"><b>714.00</b></td>
+												<td align="right"><b>5855.00</b></td>
+												<td align="right"><b>10842.70</b></td>
+												<td>&nbsp;</td>
+												<td>&nbsp;</td>
+											</tr>
+																				<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 62X28</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_47','#FFFFFF')" id="tr_47"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_47" name="check[]" onClick="selected_row(47);" />
+											<input id="promram_id_47" name="promram_id[]" type="hidden" value="2786" />
+											<input id="job_no_47" name="job_no[]" type="hidden" value="FAL-15-00095" />
+										</td> 
+										<td width="40">47</td>
+																				<td width="60" align="center">2786&nbsp;</td>
+										
+									
+										<td width="80"><p>AX AB</p></td>
+										<td width="90" align="center"><p>FAL-15-00095</p></td>
+                                        	<td width="80" align="center">&nbsp;2015</td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(1,2786)">qq</a>											</div>
+										</td>
+										<td width="110"><p>www</p></td>
+										<td width="70" align="center">31-01-2015&nbsp;</td>
+										
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										
+                                        <td width="100"><p>BLACK&nbsp;</p></td>
+										<td width="100"><p>Dark Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>2.8&nbsp;</p></td>
+										<td width="100" title="From Knittng Prod"><p>&nbsp;</p></td>
+									
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>62&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" title="Grey Required Qty" width="100"></td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">91.67</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">91.67</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80"></td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#CCCCCC">
+										<td colspan="18" align="right"><b>Sub Total</b></td>
+										<td align="right"><b></b></td>
+										<td align="right"><b>0.00</b></td>
+										<td align="right"><b>91.67</b></td>
+										<td align="right"><b>0.00</b></td>
+										<td align="right"><b>91.67</b></td>
+										<td align="right"><b>5855.00</b></td>
+										<td align="right"><b>10842.70</b></td>
+										<td>&nbsp;</td>
+										<td>&nbsp;</td>
+									</tr>
+														</tbody>
+						<tfoot>
+							<th colspan="18" align="right">Grand Total</th>
+							<th align="right"></th>
+							<th align="right">25930.50</th>
+							<th align="right">7291.67</th>
+							<th align="right">16697.70</th>
+							<th align="right">16524.47</th>
+							<th align="right">5855.00</th>
+							<th align="right">10842.70</th>
+							<th></th>
+							<th></th>
+						</tfoot>
+					</table>
+				</div>
+			</fieldset>      
+		

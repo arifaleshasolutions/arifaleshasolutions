@@ -1,0 +1,174 @@
+			<fieldset style="width:3510px;">
+				<table cellpadding="0" cellspacing="0" width="3470">
+					<tr>
+					   <td align="center" width="100%" colspan="35" style="font-size:16px"><strong>Knitting Plan Report: Inside</strong></td>
+					</tr>
+				</table>	
+				<table cellspacing="0" cellpadding="0" border="1" rules="all" width="3470" class="rpt_table" >
+					<thead>
+						<th width="40"></th>
+						<th width="40">SL</th>
+												<th width="60">Program No</th>
+						<th width="80">Program Date</th>
+						<th width="80">Start Date</th>
+						<th width="80">T.O.D</th>
+						<th width="80">Buyer</th>
+						<th width="90">Job No</th>
+						<th width="130">Order No</th>
+						<th width="110">Style</th>
+						<th width="70">Req. No</th>
+						<th width="80">Dia / GG</th>
+						<th width="100">Distribution Qnty</th>
+						<th width="80">M/C no</th>
+						<th width="70">Status</th>
+						<th width="140">Fabric Desc.</th>
+						<th width="170">Desc.Of Yarn</th>
+                        <th width="130">Supplier</th>
+						<th width="70">Lot</th>
+                        <th width="100">Fabric Color</th>
+						<th width="100">Color Range</th>
+                        <th width="100">Color Type</th>
+						<th width="100">Stitch Length</th>
+						<th width="100">Sp. Stitch Length</th>
+						<th width="100">Draft Ratio</th>
+						<th width="70">Fabric Gsm</th>
+						<th width="70">Fabric Dia</th>
+						<th width="80">Width/Dia Type</th>
+						<th width="100">Program Qnty</th>
+						<th width="100">Yarn Issue Qnty</th>
+						<th width="100">Issue. Bal. Qnty</th>
+						<th width="100">Knitting Qnty</th>
+						<th width="100">Knit Balance Qnty</th>
+						<th width="100">Received Qnty</th>
+						<th width="100">Recv. Bal. Qnty</th>
+						<th width="80">Knitting Status</th>
+						<th>Remarks</th>
+					</thead>
+				</table>
+				<div style="width:3490px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+					<table cellspacing="0" cellpadding="0" border="1" rules="all" width="3470" class="rpt_table" id="tbl_list_search">
+						<tbody>
+																	<tr bgcolor="#EFEFEF">
+											<td colspan="37"><b>Machine Dia:- 30X24</b></td>
+										</tr>
+																		<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_1" name="check[]" onClick="selected_row(1);" />
+											<input id="promram_id_1" name="promram_id[]" type="hidden" value="2911" />
+											<input id="job_no_1" name="job_no[]" type="hidden" value="OG-15-00255" />
+										</td> 
+										<td width="40">1</td>
+																				<td width="60" align="center">2911&nbsp;</td>
+										<td width="80" align="center">&nbsp;31-05-2015</td>
+										<td width="80" align="center">&nbsp;08-06-2015</td>
+										<td width="80" align="center">&nbsp;08-06-2015</td>
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>OG-15-00255</p></td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(3,2911)">ty21</a>											</div>
+										</td>
+										<td width="110"><p>ty21</p></td>
+										<td width="70" align="center">2678&nbsp;</td>
+										<td width="80"><p>30X24</p></td>
+										<td align="right" width="100">300.00</td>
+										<td width="80"><p>1&nbsp;</p></td>
+										<td width="70"><p>&nbsp;</p></td>
+										<td width="140"><p>1x1 Rib Lycra,Cotton 58% Polyester 40% Elastane 2%</p></td>
+										<td width="170"><p>24s Cotton 54 Polyester 46 Carded GREY&nbsp;</p></td>
+                                        <td width="130"><div style="word-wrap:break-word; width:130px">&nbsp;</div></td>
+										<td width="70"><p>21&nbsp;</p></td>
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td align="right" width="100">0.00&nbsp;</td>
+										<td width="70"><p>180&nbsp;</p></td>
+										<td width="70"><p>0&nbsp;</p></td>
+										<td width="80">Tubular&nbsp;</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="center" width="80">&nbsp;</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+										<td width="40" align="center" valign="middle">
+											<input type="checkbox" id="tbl_2" name="check[]" onClick="selected_row(2);" />
+											<input id="promram_id_2" name="promram_id[]" type="hidden" value="2912" />
+											<input id="job_no_2" name="job_no[]" type="hidden" value="OG-15-00255" />
+										</td> 
+										<td width="40">2</td>
+																				<td width="60" align="center">2912&nbsp;</td>
+										<td width="80" align="center">&nbsp;31-05-2015</td>
+										<td width="80" align="center">&nbsp;08-06-2015</td>
+										<td width="80" align="center">&nbsp;</td>
+										<td width="80"><p>BB</p></td>
+										<td width="90" align="center"><p>OG-15-00255</p></td>
+										<td width="130">
+											<div style="word-wrap:break-word; width:129px">
+												<a href='##' onclick="generate_report(3,2912)">ty21</a>											</div>
+										</td>
+										<td width="110"><p>ty21</p></td>
+										<td width="70" align="center">2677&nbsp;</td>
+										<td width="80"><p>30X24</p></td>
+										<td align="right" width="100">300.00</td>
+										<td width="80"><p>1&nbsp;</p></td>
+										<td width="70"><p>&nbsp;</p></td>
+										<td width="140"><p>Single Jersey,Cotton 100%</p></td>
+										<td width="170"><p>24s Cotton 100 Carded GREY,24s Spandex 40 Cotton 60 Carded GREY,24s Cotton 54 Polyester 46 Carded GREY&nbsp;</p></td>
+                                        <td width="130"><div style="word-wrap:break-word; width:130px">&nbsp;</div></td>
+										<td width="70"><p>21&nbsp;</p></td>
+                                        <td width="100"><p>RED&nbsp;</p></td>
+										<td width="100"><p>Average Color&nbsp;</p></td>
+                                        <td width="100"><p>Solid&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td width="100"><p>&nbsp;</p></td>
+										<td align="right" width="100">0.00&nbsp;</td>
+										<td width="70"><p>160&nbsp;</p></td>
+										<td width="70"><p>0&nbsp;</p></td>
+										<td width="80">Open Width&nbsp;</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">300.00</td>
+										<td align="right" width="100">600.00</td>
+										<td align="right" width="100">-300.00</td>
+										<td align="right" width="100">0.00</td>
+										<td align="right" width="100">600.00</td>
+										<td align="center" width="80">Complete</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+																		<tr bgcolor="#CCCCCC">
+										<td colspan="28" align="right"><b>Sub Total</b></td>
+										<td align="right"><b>600.00</b></td>
+										<td align="right"><b>0.00</b></td>
+										<td align="right"><b>600.00</b></td>
+										<td align="right"><b>600.00</b></td>
+										<td align="right"><b>0.00</b></td>
+										<td align="right"><b>0.00</b></td>
+										<td align="right"><b>600.00</b></td>
+										<td>&nbsp;</td>
+										<td>&nbsp;</td>
+									</tr>
+														</tbody>
+						<tfoot>
+							<th colspan="28" align="right">Grand Total</th>
+							<th align="right">600.00</th>
+							<th align="right">0.00</th>
+							<th align="right">600.00</th>
+							<th align="right">600.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">600.00</th>
+							<th></th>
+							<th></th>
+						</tfoot>
+					</table>
+				</div>
+			</fieldset>      
+		

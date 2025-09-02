@@ -1,0 +1,344 @@
+    <div>
+        <table style="width:1100px" border="1" cellpadding="2" cellspacing="0"  id="caption" rules="all"> 
+            <thead>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="11" align="center" style="border:none;font-size:16px; font-weight:bold" >Grey Fabric Reject Report</td> 
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="11" align="center" style="border:none; font-size:14px;">
+                       <b>Company Name : Fakir Apparels Ltd.</b>                               
+                    </td>
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                    <td colspan="11" align="center" style="border:none;font-size:12px; font-weight:bold">
+                        From : 31-05-2015 To : 31-05-2015                    </td>
+                </tr>
+            </thead>
+        </table>
+        <table width="1120" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all">
+        	<thead>
+                <tr>
+                    <th rowspan="2" width="40">SL</th>
+                    <th rowspan="2" width="60">Prod.ID</th>
+                    <th colspan="4">Description</th>
+                    <th rowspan="2" width="110">Opening Stock</th>
+                    <th rowspan="2" width="100">Reject Qty.</th>
+                    <th rowspan="2" width="100">Scrap Out Qty</th>
+                    <th rowspan="2" width="100">Closing Stock</th>
+                    <th rowspan="2">Remarks</th>
+                </tr>
+                <tr>                         
+                    <th width="120">Construction</th>
+                    <th width="180">Composition</th>
+                    <th width="70">GSM</th>
+                    <th width="100">Dia/Width</th>
+                </tr> 
+            </thead>
+        </table>
+        <div style="width:1120px; max-height:350px; overflow-y:scroll" id="scroll_body" > 
+            <table width="1102" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_body">
+                                    <tr bgcolor="#FFFFFF"  onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+                            <td width="40">1</td>	
+                            <td width="60" align="center"><p>1140</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>120</p></td> 
+                            <td width="100"><p>66</p></td> 
+                            <td width="110" align="right"><p>2.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>2.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+                            <td width="40">2</td>	
+                            <td width="60" align="center"><p>1242</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>62</p></td> 
+                            <td width="110" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+                            <td width="40">3</td>	
+                            <td width="60" align="center"><p>1247</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>145</p></td> 
+                            <td width="100"><p>74</p></td> 
+                            <td width="110" align="right"><p>835.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>835.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+                            <td width="40">4</td>	
+                            <td width="60" align="center"><p>1578</p></td>
+                            <td width="120">1 X 1 Rib</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>180</p></td> 
+                            <td width="100"><p>82</p></td> 
+                            <td width="110" align="right"><p>3.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>3.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+                            <td width="40">5</td>	
+                            <td width="60" align="center"><p>1690</p></td>
+                            <td width="120">Single Jersey Peached outside</td>                                 
+                            <td width="180"><p>Cotton 95% Spandex 5%</p></td>
+                            <td width="70"><p>180</p></td> 
+                            <td width="100"><p>72</p></td> 
+                            <td width="110" align="right"><p>11.20</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>11.20</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+                            <td width="40">6</td>	
+                            <td width="60" align="center"><p>1905</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>64</p></td> 
+                            <td width="110" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+                            <td width="40">7</td>	
+                            <td width="60" align="center"><p>1995</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>140</p></td> 
+                            <td width="100"><p>72</p></td> 
+                            <td width="110" align="right"><p>10,030.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>50.00</p></td>
+                            <td width="100" align="right"><p>9,980.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+                            <td width="40">8</td>	
+                            <td width="60" align="center"><p>2026</p></td>
+                            <td width="120">Fleece Inside Brushed</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>300</p></td> 
+                            <td width="100"><p>any</p></td> 
+                            <td width="110" align="right"><p>40.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>40.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+                            <td width="40">9</td>	
+                            <td width="60" align="center"><p>2068</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>36</p></td> 
+                            <td width="110" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+                            <td width="40">10</td>	
+                            <td width="60" align="center"><p>2129</p></td>
+                            <td width="120">2X2 Rib Lycra</td>                                 
+                            <td width="180"><p>Cotton 95% Spandex 5%</p></td>
+                            <td width="70"><p>180</p></td> 
+                            <td width="100"><p>68</p></td> 
+                            <td width="110" align="right"><p>1.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>1.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+                            <td width="40">11</td>	
+                            <td width="60" align="center"><p>2536</p></td>
+                            <td width="120">1X1 Rib Lycra</td>                                 
+                            <td width="180"><p>Cotton 57% Polyester 41% Spandex 2%</p></td>
+                            <td width="70"><p>200</p></td> 
+                            <td width="100"><p>68</p></td> 
+                            <td width="110" align="right"><p>8.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>8.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+                            <td width="40">12</td>	
+                            <td width="60" align="center"><p>3360</p></td>
+                            <td width="120">Fleece</td>                                 
+                            <td width="180"><p>CVC [Ctn 60% - Polyester 40%] 100%</p></td>
+                            <td width="70"><p>200</p></td> 
+                            <td width="100"><p>56</p></td> 
+                            <td width="110" align="right"><p>2.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>2.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+                            <td width="40">13</td>	
+                            <td width="60" align="center"><p>3361</p></td>
+                            <td width="120">Fleece</td>                                 
+                            <td width="180"><p>CVC [Ctn 60% - Polyester 40%] 100%</p></td>
+                            <td width="70"><p>200</p></td> 
+                            <td width="100"><p>60</p></td> 
+                            <td width="110" align="right"><p>5.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>5.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+                            <td width="40">14</td>	
+                            <td width="60" align="center"><p>3504</p></td>
+                            <td width="120">1x1 Rib Lycra</td>                                 
+                            <td width="180"><p>Organic 95% Viscose 5%</p></td>
+                            <td width="70"><p>200</p></td> 
+                            <td width="100"><p>Tube</p></td> 
+                            <td width="110" align="right"><p>1.46</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>1.46</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+                            <td width="40">15</td>	
+                            <td width="60" align="center"><p>3571</p></td>
+                            <td width="120">1X1 Rib</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>200</p></td> 
+                            <td width="100"><p>56</p></td> 
+                            <td width="110" align="right"><p>1.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>1.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+                            <td width="40">16</td>	
+                            <td width="60" align="center"><p>3629</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>56</p></td> 
+                            <td width="110" align="right"><p>101.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>50.00</p></td>
+                            <td width="100" align="right"><p>51.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+                            <td width="40">17</td>	
+                            <td width="60" align="center"><p>3888</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>58</p></td> 
+                            <td width="110" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+                            <td width="40">18</td>	
+                            <td width="60" align="center"><p>4090</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>44</p></td> 
+                            <td width="110" align="right"><p>2.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>2.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_19','#FFFFFF')" id="tr_19">
+                            <td width="40">19</td>	
+                            <td width="60" align="center"><p>4151</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>120</p></td> 
+                            <td width="100"><p>58</p></td> 
+                            <td width="110" align="right"><p>10.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>10.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_20','#E9F3FF')" id="tr_20">
+                            <td width="40">20</td>	
+                            <td width="60" align="center"><p>4196</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>58</p></td> 
+                            <td width="110" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF"  onclick="change_color('tr_21','#FFFFFF')" id="tr_21">
+                            <td width="40">21</td>	
+                            <td width="60" align="center"><p>4223</p></td>
+                            <td width="120">Single Jersey</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>120</p></td> 
+                            <td width="100"><p>60</p></td> 
+                            <td width="110" align="right"><p>10.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>10.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF"  onclick="change_color('tr_22','#E9F3FF')" id="tr_22">
+                            <td width="40">22</td>	
+                            <td width="60" align="center"><p>4879</p></td>
+                            <td width="120">1x1 Rib</td>                                 
+                            <td width="180"><p>Cotton 100%</p></td>
+                            <td width="70"><p>160</p></td> 
+                            <td width="100"><p>60</p></td> 
+                            <td width="110" align="right"><p>2.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>0.00</p></td>
+                            <td width="100" align="right"><p>2.00</p></td>
+                            <td>&nbsp;</td>
+                        </tr>
+                                </table>
+		</div> 
+        <table width="1120" border="1" cellpadding="0" cellspacing="0" class="tbl_bottom" rules="all" > 
+           <tr>
+                <td width="40" align="right">&nbsp;</th>
+                <td width="60" align="right">&nbsp;</th>  
+                <td width="120" align="right">&nbsp;</th>
+                <td width="180" align="right">&nbsp;</th>
+                <td width="70" align="right">&nbsp;</th>
+                <td width="100" align="right">Total</th>
+                <td width="110" align="right" id="value_tot_opening">11,064.66</td>
+                <td width="100" align="right" id="value_tot_reject_qty">0.00</td>
+                <td width="100" align="right" id="value_tot_scrap_out_qty">100.00</td>
+                <td width="100" align="right" id="value_tot_closingStock">10,964.66</td>
+                <td align="right">&nbsp;</td>
+            </tr>
+        </table>
+	</div>
+    

@@ -1,0 +1,672 @@
+	<div>
+        <table width="1475" cellpadding="0" cellspacing="0" id="caption" align="center">
+            <tr>
+               <td align="center" width="100%" colspan="6" class="form_caption" ><strong style="font-size:16px">Fakir Apparels Ltd.</strong></td>
+            </tr> 
+            <tr>  
+               <td align="center" width="100%" colspan="6" class="form_caption" ><strong style="font-size:13px">Machine Wise Dyeing Production Report;<br> From : 07-02-2015 To : 21-02-2015</strong></td>
+            </tr>
+        </table>
+        	<div>
+	<table width="1475 " border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all"> 
+		<thead>
+			<tr>
+				<th width="35">SL</th>
+				<th width="80">Machine No</th>
+				<th width="70">Floor</th>
+				<th width="70">Capacity</th>
+									<th width="70"><p>07-Feb</p></th>
+									<th width="70"><p>08-Feb</p></th>
+									<th width="70"><p>09-Feb</p></th>
+									<th width="70"><p>10-Feb</p></th>
+									<th width="70"><p>11-Feb</p></th>
+									<th width="70"><p>12-Feb</p></th>
+									<th width="70"><p>13-Feb</p></th>
+									<th width="70"><p>14-Feb</p></th>
+									<th width="70"><p>15-Feb</p></th>
+									<th width="70"><p>16-Feb</p></th>
+									<th width="70"><p>17-Feb</p></th>
+									<th width="70"><p>18-Feb</p></th>
+									<th width="70"><p>19-Feb</p></th>
+									<th width="70"><p>20-Feb</p></th>
+									<th width="70"><p>21-Feb</p></th>
+								 <th width="80">Total</th>
+				 <th width="80">Avg/Day</th>
+		   </tr>
+		</thead>
+	</table>
+    <div style="width:1492px; overflow-y:scroll; max-height:300px;" id="scroll_body">
+	<table align="center" cellspacing="0" width="1475 "  border="1" rules="all" class="rpt_table" >
+				<tr bgcolor="#EFEFEF">
+				<td colspan="21" align="left" ><b>Result : Shade Matched</b></td>
+			</tr>
+						<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+				<td width="35">1</td>
+				<td width="80"><p>1</p></td>
+				<td width="70"><p>FAL-2</p></td>
+				<td width="70" align="right">0&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('3','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+				<td width="35">2</td>
+				<td width="80"><p>1</p></td>
+				<td width="70"><p>1st Floor (FAL-1)</p></td>
+				<td width="70" align="right">1000&nbsp;</td>
+										<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','07-Feb-2015','idle_for');" >
+						5.50&nbsp;<br><i>0.55%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#009933" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','08-Feb-2015','idle_for');" >
+						3,000.00&nbsp;<br><i>300.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','10-Feb-2015','idle_for');" >
+						66.00&nbsp;<br><i>6.60%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('75','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">3,071.50&nbsp;</td>
+				<td width="80" align="right" bgcolor="#009933" >1,023.83&nbsp;<br><i>102.38%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+				<td width="35">3</td>
+				<td width="80"><p>2</p></td>
+				<td width="70"><p>FAL-1-DYEING</p></td>
+				<td width="70" align="right">600&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','11-Feb-2015','idle_for');" >
+						28.00&nbsp;<br><i>4.67%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#009933" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','12-Feb-2015','idle_for');" >
+						14,040.00&nbsp;<br><i>2,340.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#009933" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','19-Feb-2015','idle_for');" >
+						669.76&nbsp;<br><i>111.63%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('77','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">14,737.76&nbsp;</td>
+				<td width="80" align="right" bgcolor="#009933" >4,912.59&nbsp;<br><i>818.76%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+				<td width="35">4</td>
+				<td width="80"><p>321</p></td>
+				<td width="70"><p>FAKIR TEX-SAMPLE</p></td>
+				<td width="70" align="right">&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('78','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+				<td width="35">5</td>
+				<td width="80"><p>2233</p></td>
+				<td width="70"><p>FAL-1-SAMPLE</p></td>
+				<td width="70" align="right">&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#009933" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','12-Feb-2015','idle_for');" >
+						3,740.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('83','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">3,740.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#009933" >3,740.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+				<td width="35">6</td>
+				<td width="80"><p>Test 2</p></td>
+				<td width="70"><p>FAKIR TEX-DYEING</p></td>
+				<td width="70" align="right">&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('84','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+				<td width="35">7</td>
+				<td width="80"><p>Test100</p></td>
+				<td width="70"><p>FAKIR TEX-DYEING</p></td>
+				<td width="70" align="right">200&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('85','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+				<td width="35">8</td>
+				<td width="80"><p>R40</p></td>
+				<td width="70"><p>FAKIR TEX-DYEING</p></td>
+				<td width="70" align="right">&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('86','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+				<td width="35">9</td>
+				<td width="80"><p>1</p></td>
+				<td width="70"><p>FAKIR TEX-DYEING</p></td>
+				<td width="70" align="right">300&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','13-Feb-2015','idle_for');" >
+						200.00&nbsp;<br><i>66.67%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','17-Feb-2015','idle_for');" >
+						200.00&nbsp;<br><i>66.67%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('87','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">400.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FFF000" >200.00&nbsp;<br><i>66.67%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+				<td width="35">10</td>
+				<td width="80"><p>DYEING-N-7</p></td>
+				<td width="70"><p>FAKIR TEX-DYEING</p></td>
+				<td width="70" align="right">1000&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FFF000" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','17-Feb-2015','idle_for');" >
+						186.67&nbsp;<br><i>18.67%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('88','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">186.67&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FFF000" >186.67&nbsp;<br><i>18.67%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+				<td width="35">11</td>
+				<td width="80"><p>new-2016</p></td>
+				<td width="70"><p>FAL-1-SAMPLE</p></td>
+				<td width="70" align="right">6000&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('90','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#E9F3FF" style="height:35px;" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+				<td width="35">12</td>
+				<td width="80"><p>Dyeing-1</p></td>
+				<td width="70"><p>1st Floor (FAL-1)</p></td>
+				<td width="70" align="right">700&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('91','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			 			<tr bgcolor="#FFFFFF" style="height:35px;" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+				<td width="35">13</td>
+				<td width="80"><p>Dyeing-2</p></td>
+				<td width="70"><p>1st Floor (FAL-1)</p></td>
+				<td width="70" align="right">800&nbsp;</td>
+										<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','07-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','08-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','09-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','10-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','11-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','12-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','13-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','14-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','15-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','16-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','17-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','18-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','19-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','20-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+											<td width="70" bgcolor="#FF000B" align="right" id="date_data_arr" ><a href="##" onclick="openmypage_idle('92','21-Feb-2015','idle_for');" >
+						0.00&nbsp;<br><i>0.00%</i>&nbsp;</a></td>
+									<td width="80" align="right">0.00&nbsp;</td>
+				<td width="80" align="right" bgcolor="#FF0000" >0.00&nbsp;<br><i>0.00%</i>&nbsp;</td>
+			</tr>
+			     <tfoot>
+        <tr class="tbl_bottom">
+        	<td colspan="3" align="right"><strong>Sub. Production Total</strong></td>
+            <td align="right">&nbsp;</td>
+							<td align="right">5.50&nbsp;</td>
+                				<td align="right">3,000.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">66.00&nbsp;</td>
+                				<td align="right">28.00&nbsp;</td>
+                				<td align="right">17,780.00&nbsp;</td>
+                				<td align="right">200.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">386.67&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">669.76&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                            <td align="right"><strong>22,135.93</strong>&nbsp;</td>
+            <td align="right"><strong></strong>&nbsp;</td>
+        </tr>     
+    	<tr>
+        	<td colspan="3" align="right"><strong>Production Total</strong></td>
+            <td align="right">&nbsp;</td>
+							<td align="right">5.50&nbsp;</td>
+                				<td align="right">3,000.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">66.00&nbsp;</td>
+                				<td align="right">28.00&nbsp;</td>
+                				<td align="right">17,780.00&nbsp;</td>
+                				<td align="right">200.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">386.67&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">669.76&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                				<td align="right">0.00&nbsp;</td>
+                            <td align="right"><strong>22,135.93</strong>&nbsp;</td>
+            <td align="right"><strong></strong>&nbsp;</td>
+        </tr>
+                <tr>
+        	<td colspan="3" align="right"><strong>Capacity Total</strong></td>
+            <td align="right">10,600&nbsp;</td>
+							<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                				<td align="right">10,600.00&nbsp;</td>
+                            <td align="right"><strong>159,000.00</strong>&nbsp;</td>
+            <td align="right"><strong></strong>&nbsp;</td>
+        </tr>
+        <tr>
+        	<td colspan="3" align="right"><strong>Achievement % On Day Capacity</strong></td>
+            <td align="right"><strong></strong></td>
+							<td align="right" bgcolor="#FF0000">0.05 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">28.30 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.62 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.26 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">167.74 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">1.89 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">3.65 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">6.32 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">0.00 %&nbsp;</td>
+                            <td align="right" bgcolor="#FF0000"><strong>13.92%</strong>&nbsp;</td>
+            <td align="right"><strong></strong>&nbsp;</td>
+        </tr>
+	   	<tr>
+        	<td colspan="3" align="right"><strong>Opportunity (Loss)/Gain</strong></td>
+            <td align="right"><strong></strong></td>
+							<td align="right" bgcolor="#FF0000">
+				-99.95 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-71.70 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-99.38 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-99.74 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				67.74 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-98.11 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-96.35 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-93.68 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                				<td align="right" bgcolor="#FF0000">
+				-100.00 %&nbsp;</td>
+                            <td align="right" bgcolor="#FF0000"><strong>-86.08%</strong>&nbsp;</td>
+            <td align="right"><strong>&nbsp;</strong>&nbsp;</td>
+        </tr>
+             </tfoot>
+    </table>
+        <div style="font-style:italic; color:#FF0000; font-size:18px; margin-left:20px" ><p><i><b>Note:</b>Machine Capacity has been exploded from total capacity due to production hampered for fowlling reasons: </i></p>
+        	<ul>
+                <li>Disorder</li>
+                <li>Routine Maintenance</li>
+                <li>Job Not Available</li>
+                <li>Worker Unrest</li>
+                <li>Off-Day</li>
+                <li>Material Not Available</li>
+            </ul>
+        </div>
+    </div>
+    </div>
+    

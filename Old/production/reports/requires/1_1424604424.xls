@@ -1,0 +1,261 @@
+	<fieldset style="width:2615px;">
+		<table cellpadding="0" cellspacing="0" width="2595">
+			<tr>
+			   <td align="center" width="100%" colspan="34" class="form_caption" style="font-size:18px">Daily Knitting Production Report</td>
+			</tr>
+			<tr>
+			   <td align="center" width="100%" colspan="34" class="form_caption" style="font-size:16px">Fakir Apparels Ltd.</td>
+			</tr>
+			<tr> 
+			   <td align="center" width="100%" colspan="34" class="form_caption" style="font-size:12px" ><strong>From 01-Feb-2015 To 28-Feb-2015</strong></td>
+			</tr>
+		</table>
+					<fieldset style="width:2091px;">
+				<div align="left" style="background-color:#E1E1E1; color:#000; width:400px; font-size:14px; font-family:Georgia, 'Times New Roman', Times, serif;"><strong><u><i>Subcontract Order (In-bound) Knitting Production</i></u></strong></div>
+				<table cellspacing="0" cellpadding="0" border="1" rules="all" width="2071" class="rpt_table" >
+					<thead>
+						<tr>
+							<th width="30" rowspan="2">SL</th>
+							<th width="60" rowspan="2">M/C No</th>
+							<th width="60" rowspan="2">Job No</th>
+							<th width="60" rowspan="2">Year</th>
+							<th width="70" rowspan="2">Party</th>
+							<th width="100" rowspan="2">Style</th>
+							<th width="110" rowspan="2">Order No</th>
+							<th width="60" rowspan="2">Prod. No</th>
+							<th width="80" rowspan="2">Yarn Count</th>
+							<th width="90" rowspan="2">Yarn Brand</th>
+							<th width="60" rowspan="2">Lot No</th>
+							<th width="100" rowspan="2">Fabric Color</th>
+							<th width="150" rowspan="2">Fabric Type</th>
+							<th width="50" rowspan="2">M/C Dia</th>
+							<th width="50" rowspan="2">Fab. Dia</th>
+							<th width="50" rowspan="2">Stich</th>
+                            <th width="60" rowspan="2">GSM</th>
+															<th width="150" colspan="2">A</th>
+															<th width="150" colspan="2">B</th>
+															<th width="150" colspan="2">C</th>
+														<th width="150" colspan="2">No Shift</th>
+							<th width="150" colspan="2">Total</th>
+							<th rowspan="2">Remarks</th>
+						</tr>
+						<tr>
+															<th width="50" rowspan="2">Roll</th>
+								<th width="100" rowspan="2">Qnty</th>
+															<th width="50" rowspan="2">Roll</th>
+								<th width="100" rowspan="2">Qnty</th>
+															<th width="50" rowspan="2">Roll</th>
+								<th width="100" rowspan="2">Qnty</th>
+														<th width="50" rowspan="2">Roll</th>
+							<th width="100" rowspan="2">Qnty</th>
+							<th width="50" rowspan="2">Roll</th>
+							<th width="100" rowspan="2">Qnty</th>
+						</tr>
+					</thead>
+				</table>
+				<div style="width:2091px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+					<table cellspacing="0" cellpadding="0" border="1" rules="all" width="2071" class="rpt_table" id="table_body">
+															<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+										<td width="30">1</td>
+										<td width="60"><p>&nbsp;11</p></td>
+										<td align="center" width="60"><p>25</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_1"><p>&nbsp;I C</p></td>
+										<td width="100"><p></p></td>
+										<td width="110"><p>ssmmnn</p></td>
+										<td width="60" id="prod_id_1"><P>15</P></td>
+										<td width="80" id="yarn_count_1"><p>34s&nbsp;</p></td>
+										<td width="90" id="brand_id_1"><p>&nbsp;AMAN</p></td>
+										<td width="60" id="yarn_lot_1"><p>&nbsp;200</p></td>
+										<td width="100" id="color_1"><p>&nbsp;Black</p></td>
+										<td width="150" id="feb_type_1"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_1"><p>&nbsp;34</p></td>
+										<td width="50" id="fab_dia_1"><p>&nbsp;60</p></td>
+										<td width="50" id="stich_1"><p>&nbsp;</p></td>
+										<td width="60" id="fin_gsm_1"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >80.00</td>
+																				<td width="50" align="right" id="noqty_1"></td>
+										<td width="100" align="right" id="noqty_1">0.00</td>
+										<td width="50" align="right" id="roll_1">0</td>
+										<td width="100" align="right" id="qty_1">80.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                									<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+										<td width="30">2</td>
+										<td width="60"><p>&nbsp;10</p></td>
+										<td align="center" width="60"><p>23</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_2"><p>&nbsp;A-4-T Ltd.</p></td>
+										<td width="100"><p>NASIM</p></td>
+										<td width="110"><p>A-4</p></td>
+										<td width="60" id="prod_id_2"><P>13</P></td>
+										<td width="80" id="yarn_count_2"><p>36s&nbsp;</p></td>
+										<td width="90" id="brand_id_2"><p>&nbsp;</p></td>
+										<td width="60" id="yarn_lot_2"><p>&nbsp;56</p></td>
+										<td width="100" id="color_2"><p>&nbsp;Black</p></td>
+										<td width="150" id="feb_type_2"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_2"><p>&nbsp;34</p></td>
+										<td width="50" id="fab_dia_2"><p>&nbsp;56</p></td>
+										<td width="50" id="stich_2"><p>&nbsp;</p></td>
+										<td width="60" id="fin_gsm_2"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" >23</td>
+											<td width="100" align="right" >1,500.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																				<td width="50" align="right" id="noqty_2"></td>
+										<td width="100" align="right" id="noqty_2">0.00</td>
+										<td width="50" align="right" id="roll_2">23</td>
+										<td width="100" align="right" id="qty_2">1500.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                									<tr bgcolor="#FFFFFF" onClick="change_color('tr_3','#FFFFFF')" id="tr_3"> 
+										<td width="30">3</td>
+										<td width="60"><p>&nbsp;1</p></td>
+										<td align="center" width="60"><p>24</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_3"><p>&nbsp;Mohammad</p></td>
+										<td width="100"><p></p></td>
+										<td width="110"><p>5656</p></td>
+										<td width="60" id="prod_id_3"><P>14</P></td>
+										<td width="80" id="yarn_count_3"><p>34s&nbsp;</p></td>
+										<td width="90" id="brand_id_3"><p>&nbsp;</p></td>
+										<td width="60" id="yarn_lot_3"><p>&nbsp;12</p></td>
+										<td width="100" id="color_3"><p>&nbsp;Black</p></td>
+										<td width="150" id="feb_type_3"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_3"><p>&nbsp;26</p></td>
+										<td width="50" id="fab_dia_3"><p>&nbsp;56</p></td>
+										<td width="50" id="stich_3"><p>&nbsp;2.80</p></td>
+										<td width="60" id="fin_gsm_3"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >100.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																				<td width="50" align="right" id="noqty_3"></td>
+										<td width="100" align="right" id="noqty_3">0.00</td>
+										<td width="50" align="right" id="roll_3">0</td>
+										<td width="100" align="right" id="qty_3">100.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                									<tr bgcolor="#E9F3FF" onClick="change_color('tr_4','#E9F3FF')" id="tr_4"> 
+										<td width="30">4</td>
+										<td width="60"><p>&nbsp;10</p></td>
+										<td align="center" width="60"><p>25</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_4"><p>&nbsp;I C</p></td>
+										<td width="100"><p></p></td>
+										<td width="110"><p>ssmmnn</p></td>
+										<td width="60" id="prod_id_4"><P>15</P></td>
+										<td width="80" id="yarn_count_4"><p>34s&nbsp;</p></td>
+										<td width="90" id="brand_id_4"><p>&nbsp;AMAN</p></td>
+										<td width="60" id="yarn_lot_4"><p>&nbsp;95</p></td>
+										<td width="100" id="color_4"><p>&nbsp;Black</p></td>
+										<td width="150" id="feb_type_4"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_4"><p>&nbsp;34</p></td>
+										<td width="50" id="fab_dia_4"><p>&nbsp;60</p></td>
+										<td width="50" id="stich_4"><p>&nbsp;</p></td>
+										<td width="60" id="fin_gsm_4"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >50.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																				<td width="50" align="right" id="noqty_4"></td>
+										<td width="100" align="right" id="noqty_4">0.00</td>
+										<td width="50" align="right" id="roll_4">0</td>
+										<td width="100" align="right" id="qty_4">50.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                									<tr bgcolor="#FFFFFF" onClick="change_color('tr_5','#FFFFFF')" id="tr_5"> 
+										<td width="30">5</td>
+										<td width="60"><p>&nbsp;23</p></td>
+										<td align="center" width="60"><p>14</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_5"><p>&nbsp;BB</p></td>
+										<td width="100"><p>gggg</p></td>
+										<td width="110"><p>K-342</p></td>
+										<td width="60" id="prod_id_5"><P>16</P></td>
+										<td width="80" id="yarn_count_5"><p>12s&nbsp;</p></td>
+										<td width="90" id="brand_id_5"><p>&nbsp;</p></td>
+										<td width="60" id="yarn_lot_5"><p>&nbsp;1</p></td>
+										<td width="100" id="color_5"><p>&nbsp;</p></td>
+										<td width="150" id="feb_type_5"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_5"><p>&nbsp;30</p></td>
+										<td width="50" id="fab_dia_5"><p>&nbsp;60</p></td>
+										<td width="50" id="stich_5"><p>&nbsp;</p></td>
+										<td width="60" id="fin_gsm_5"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >10.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																				<td width="50" align="right" id="noqty_5"></td>
+										<td width="100" align="right" id="noqty_5">0.00</td>
+										<td width="50" align="right" id="roll_5">0</td>
+										<td width="100" align="right" id="qty_5">10.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                									<tr bgcolor="#E9F3FF" onClick="change_color('tr_6','#E9F3FF')" id="tr_6"> 
+										<td width="30">6</td>
+										<td width="60"><p>&nbsp;1</p></td>
+										<td align="center" width="60"><p>25</p></td>
+										<td align="center" width="60"><p>2015</p></td>
+										<td width="70" id="buyer_id_6"><p>&nbsp;I C</p></td>
+										<td width="100"><p></p></td>
+										<td width="110"><p>ssmmnn</p></td>
+										<td width="60" id="prod_id_6"><P>15</P></td>
+										<td width="80" id="yarn_count_6"><p>34s&nbsp;</p></td>
+										<td width="90" id="brand_id_6"><p>&nbsp;AMAN</p></td>
+										<td width="60" id="yarn_lot_6"><p>&nbsp;150</p></td>
+										<td width="100" id="color_6"><p>&nbsp;Black</p></td>
+										<td width="150" id="feb_type_6"><p>S/J 100% Cotton&nbsp;</p></td>
+										<td width="50" id="mc_dia_6"><p>&nbsp;38</p></td>
+										<td width="50" id="fab_dia_6"><p>&nbsp;60</p></td>
+										<td width="50" id="stich_6"><p>&nbsp;</p></td>
+										<td width="60" id="fin_gsm_6"><p>&nbsp;160</p></td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >100.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																					<td width="50" align="right" ></td>
+											<td width="100" align="right" >0.00</td>
+																				<td width="50" align="right" id="noqty_6"></td>
+										<td width="100" align="right" id="noqty_6">0.00</td>
+										<td width="50" align="right" id="roll_6">0</td>
+										<td width="100" align="right" id="qty_6">100.00</td>
+										<td><p>&nbsp;</p></td>
+									</tr>
+                                </tbody>
+                                						<tfoot>
+							<th colspan="17" align="right">Grand Total</th>
+															<th align="right">23.00</th>
+								<th align="right">1760.00</th>
+															<th align="right">0.00</th>
+								<th align="right">0.00</th>
+															<th align="right">0.00</th>
+								<th align="right">80.00</th>
+														<th align="right">&nbsp;</th>
+							<th align="right">0.00</th>
+							<th align="right">23.00</th>
+							<th align="right">1840.00</th>
+							<th>&nbsp;</th>
+						</tfoot>
+					</table> 
+				</div>
+			</fieldset>      
+		

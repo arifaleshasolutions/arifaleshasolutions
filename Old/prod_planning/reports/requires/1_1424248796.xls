@@ -1,0 +1,67 @@
+			<fieldset style="width:3510px;">
+				<table cellpadding="0" cellspacing="0" width="3470">
+					<tr>
+					   <td align="center" width="100%" colspan="35" style="font-size:16px"><strong>Knitting Plan Report: Inside</strong></td>
+					</tr>
+				</table>	
+				<table cellspacing="0" cellpadding="0" border="1" rules="all" width="3470" class="rpt_table" >
+					<thead>
+						<th width="40"></th>
+						<th width="40">SL</th>
+												<th width="60">Program No</th>
+						<th width="80">Program Date</th>
+						<th width="80">Start Date</th>
+						<th width="80">T.O.D</th>
+						<th width="80">Buyer</th>
+						<th width="90">Job No</th>
+						<th width="130">Order No</th>
+						<th width="110">Style</th>
+						<th width="70">Req. No</th>
+						<th width="80">Dia / GG</th>
+						<th width="100">Distribution Qnty</th>
+						<th width="80">M/C no</th>
+						<th width="70">Status</th>
+						<th width="140">Fabric Desc.</th>
+						<th width="170">Desc.Of Yarn</th>
+                        <th width="130">Supplier</th>
+						<th width="70">Lot</th>
+                        <th width="100">Fabric Color</th>
+						<th width="100">Color Range</th>
+                        <th width="100">Color Type</th>
+						<th width="100">Stitch Length</th>
+						<th width="100">Sp. Stitch Length</th>
+						<th width="100">Draft Ratio</th>
+						<th width="70">Fabric Gsm</th>
+						<th width="70">Fabric Dia</th>
+						<th width="80">Width/Dia Type</th>
+						<th width="100">Program Qnty</th>
+						<th width="100">Yarn Issue Qnty</th>
+						<th width="100">Issue. Bal. Qnty</th>
+						<th width="100">Knitting Qnty</th>
+						<th width="100">Knit Balance Qnty</th>
+						<th width="100">Received Qnty</th>
+						<th width="100">Recv. Bal. Qnty</th>
+						<th width="80">Knitting Status</th>
+						<th>Remarks</th>
+					</thead>
+				</table>
+				<div style="width:3490px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+					<table cellspacing="0" cellpadding="0" border="1" rules="all" width="3470" class="rpt_table" id="tbl_list_search">
+						<tbody>
+													</tbody>
+						<tfoot>
+							<th colspan="28" align="right">Grand Total</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th align="right">0.00</th>
+							<th></th>
+							<th></th>
+						</tfoot>
+					</table>
+				</div>
+			</fieldset>      
+		

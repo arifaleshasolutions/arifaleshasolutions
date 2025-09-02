@@ -1,0 +1,2 @@
+monzu====05/03/2013=============
+update main_menu set fabric_nature=2  WHERE f_location !="" and m_module_id !=2

@@ -1,0 +1,1233 @@
+		
+		<div style="width:1930px" id=""> 
+			<table width="1910" id="" align="left"> 
+					<tr class="form_caption" style="border:none;">
+						<td colspan="19" align="center" style="border:none;font-size:16px; font-weight:bold" >Date Wise Item Receive Issue Report </td> 
+					</tr>
+					<tr style="border:none;">
+							<td colspan="19" align="center" style="border:none; font-size:14px;">
+								Company Name : Fakir Apparels Ltd.                                
+							</td>
+					</tr>
+			   </table>
+			   <br />
+							<table width="1910" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" align="left"> 
+					<thead>
+						<tr>
+							<th width="30" >SL</th>
+							<th width="50" >Prod. Id</th>
+							<th width="60" >Year</th>
+							<th width="50" >Job No</th>
+							<th width="70">Buyer</th>
+							<th width="120">Order No</th>
+							<th width="80">Ship Date</th>
+							<th width="80" >Trans. Date</th>
+							<th width="130" >Trans. Ref.</th>
+							<th width="100">Challan No</th>
+							<th width="100">Party Name</th>
+							<th width="80" >Yarn Lot</th>
+							<th width="80" >Yarn Count</th>
+							<th width="100">Construction</th>
+							<th width="110">Composition</th>
+							<th width="80">Color</th>
+							<th width="50">GSM</th>
+							<th width="50">Dia</th>
+							<th width="60">Stitch Lenth</th>
+							<th width="80">Receive Qty</th>
+							<th width="80">Issue Qty</th>
+							<th width="110">User</th>
+							<th width="160">Insert Date</th>
+						</tr>
+					</thead>
+			   </table> 
+			  <div style="width:1930px; overflow-y: scroll; max-height:250px;" id="scroll_body">
+				<table width="1910" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body" align="left">
+					<tbody>
+												<tr bgcolor="#FFFFFF" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+								<td width="30"><p>1&nbsp;</p></td>
+								<td width="50"><p>4767&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>85&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>profit calculation&nbsp;</p></td>
+								<td width="80"  align="center"><p>21-01-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00103&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								12&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								140&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D, 100D/144F&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Linen 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>150&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								45&nbsp;</p></td>
+								<td width="80" align="right"><p>45.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 11:54:08&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+								<td width="30"><p>2&nbsp;</p></td>
+								<td width="50"><p>4767&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>96&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>p-96&nbsp;</p></td>
+								<td width="80"  align="center"><p>30-01-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00103&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								12&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								140&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D, 100D/144F&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Linen 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>150&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								45&nbsp;</p></td>
+								<td width="80" align="right"><p>54.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 11:54:08&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+								<td width="30"><p>3&nbsp;</p></td>
+								<td width="50"><p>4767&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>183&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>AS-4&nbsp;</p></td>
+								<td width="80"  align="center"><p>28-02-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00103&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								12&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								140&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D, 100D/144F&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Linen 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>150&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								45&nbsp;</p></td>
+								<td width="80" align="right"><p>54.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 11:54:08&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+								<td width="30"><p>4&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00033&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>20.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 12:27:55&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+								<td width="30"><p>5&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00033&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>20.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 12:27:55&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+								<td width="30"><p>6&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00033&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>20.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 12:27:55&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+								<td width="30"><p>7&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00033&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>20.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 12:27:55&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+								<td width="30"><p>8&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>04-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00033&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>20.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 12:27:55&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+								<td width="30"><p>9&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>07-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00104&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								1221&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								152&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D/144F, 100s&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								2.23&nbsp;</p></td>
+								<td width="80" align="right"><p>120.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>07-05-2015 15:40:46&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+								<td width="30"><p>10&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>07-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00104&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								1221&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								152&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D/144F, 100s&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								2.56&nbsp;</p></td>
+								<td width="80" align="right"><p>70.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>07-05-2015 15:43:35&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+								<td width="30"><p>11&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>08-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00087&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 10:12:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+								<td width="30"><p>12&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>08-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00087&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 10:12:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+								<td width="30"><p>13&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>08-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00087&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 10:12:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+								<td width="30"><p>14&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>08-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00087&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 10:12:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+								<td width="30"><p>15&nbsp;</p></td>
+								<td width="50"><p>1905&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>492&nbsp;</p></td>
+								<td width="70"><p>AX AB&nbsp;</p></td>
+								<td width="120" align="center"><p>rollreport1&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>08-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00087&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>64&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>04-05-2015 10:12:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+								<td width="30"><p>16&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>10-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGI-15-00031&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								152&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D/144F, 100s&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								2.23&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>30.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>10-05-2015 10:42:03&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+								<td width="30"><p>17&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GRR-15-00008&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>5.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 10:50:14&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+								<td width="30"><p>18&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGI-15-00032&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								152&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								100D/144F, 100s&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								2.23&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>7.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 11:04:36&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_19','#FFFFFF')" id="tr_19">
+								<td width="30"><p>19&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00006&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								1245&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>1.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 11:11:28&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_20','#E9F3FF')" id="tr_20">
+								<td width="30"><p>20&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>4.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 11:59:19&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_21','#FFFFFF')" id="tr_21">
+								<td width="30"><p>21&nbsp;</p></td>
+								<td width="50"><p>4809&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>229&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>25-02-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>2x2 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>210&nbsp;</p></td>
+								<td width="50"><p>65&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>4.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 11:59:19&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_22','#E9F3FF')" id="tr_22">
+								<td width="30"><p>22&nbsp;</p></td>
+								<td width="50"><p>4830&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>509&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>4456&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00088&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>75&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>980.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 12:45:42&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_23','#FFFFFF')" id="tr_23">
+								<td width="30"><p>23&nbsp;</p></td>
+								<td width="50"><p>4831&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>509&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>4456&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00088&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>1X1 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>200&nbsp;</p></td>
+								<td width="50"><p>75&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>196.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 12:45:42&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_24','#E9F3FF')" id="tr_24">
+								<td width="30"><p>24&nbsp;</p></td>
+								<td width="50"><p>4830&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>509&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>4456&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00034&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>75&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>980.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 12:55:57&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_25','#FFFFFF')" id="tr_25">
+								<td width="30"><p>25&nbsp;</p></td>
+								<td width="50"><p>4831&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>509&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>4456&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KGIR-15-00034&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>1X1 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>200&nbsp;</p></td>
+								<td width="50"><p>75&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>0.00</p></td>
+								<td align="right" width="80"><p>196.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 12:55:57&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_26','#E9F3FF')" id="tr_26">
+								<td width="30"><p>26&nbsp;</p></td>
+								<td width="50"><p>4833&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>510&nbsp;</p></td>
+								<td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+								<td width="120" align="center"><p>4989&nbsp;</p></td>
+								<td width="80"  align="center"><p>30-06-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>12-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GPE-15-00217&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								2&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								2&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>120&nbsp;</p></td>
+								<td width="50"><p>30&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>280.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>12-05-2015 15:12:02&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_27','#FFFFFF')" id="tr_27">
+								<td width="30"><p>27&nbsp;</p></td>
+								<td width="50"><p>4853&nbsp;</p></td>
+								<td width="60"  align="center"><p>2014&nbsp;</p></td>
+								<td width="50"  align="center"><p>1189&nbsp;</p></td>
+								<td width="70"><p>SOL&nbsp;</p></td>
+								<td width="120" align="center"><p>1986001&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-08-2014&nbsp;</p></td>
+								<td width="80" align="center"><p>17-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GPE-15-00218&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>150&nbsp;</p></td>
+								<td width="50"><p>Any&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>17-05-2015 12:06:38&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_28','#E9F3FF')" id="tr_28">
+								<td width="30"><p>28&nbsp;</p></td>
+								<td width="50"><p>4860&nbsp;</p></td>
+								<td width="60"  align="center"><p>2014&nbsp;</p></td>
+								<td width="50"  align="center"><p>1440&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>1234&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-12-2014&nbsp;</p></td>
+								<td width="80" align="center"><p>18-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00105&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								02154&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Modal 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>10.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>18-05-2015 18:30:25&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_29','#FFFFFF')" id="tr_29">
+								<td width="30"><p>29&nbsp;</p></td>
+								<td width="50"><p>4860&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>115&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>SUN-25&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-01-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>18-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00105&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								02154&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Modal 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>20.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>18-05-2015 18:30:25&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_30','#E9F3FF')" id="tr_30">
+								<td width="30"><p>30&nbsp;</p></td>
+								<td width="50"><p>4860&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>64&nbsp;</p></td>
+								<td width="70"><p>ARK&nbsp;</p></td>
+								<td width="120" align="center"><p>PO-9&nbsp;</p></td>
+								<td width="80"  align="center"><p>31-03-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>18-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-KNGFR-15-00105&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								02154&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Modal 100%&nbsp;</p></td>
+								<td width="80"><p>
+								&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>&nbsp;</p></td>
+								<td width="60" ><p>
+								&nbsp;</p></td>
+								<td width="80" align="right"><p>30.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>18-05-2015 18:30:25&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_31','#FFFFFF')" id="tr_31">
+								<td width="30"><p>31&nbsp;</p></td>
+								<td width="50"><p>4879&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>494&nbsp;</p></td>
+								<td width="70"><p>BB&nbsp;</p></td>
+								<td width="120" align="center"><p>447&nbsp;</p></td>
+								<td width="80"  align="center"><p>30-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>21-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GPE-15-00219&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								39,94,406&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								30s&nbsp;</p></td>
+								<td width="100"><p>1x1 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								BLACK&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>60&nbsp;</p></td>
+								<td width="60" ><p>
+								2.80&nbsp;</p></td>
+								<td width="80" align="right"><p>50.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>21-05-2015 15:15:26&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#E9F3FF" onclick="change_color('tr_32','#E9F3FF')" id="tr_32">
+								<td width="30"><p>32&nbsp;</p></td>
+								<td width="50"><p>4880&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>494&nbsp;</p></td>
+								<td width="70"><p>BB&nbsp;</p></td>
+								<td width="120" align="center"><p>447&nbsp;</p></td>
+								<td width="80"  align="center"><p>30-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>21-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GPE-15-00220&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								406&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								30s&nbsp;</p></td>
+								<td width="100"><p>Single Jersey&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								BLACK&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>70&nbsp;</p></td>
+								<td width="60" ><p>
+								2.80&nbsp;</p></td>
+								<td width="80" align="right"><p>60.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>21-05-2015 15:27:48&nbsp;</p></td>
+							</tr>
+														<tr bgcolor="#FFFFFF" onclick="change_color('tr_33','#FFFFFF')" id="tr_33">
+								<td width="30"><p>33&nbsp;</p></td>
+								<td width="50"><p>4879&nbsp;</p></td>
+								<td width="60"  align="center"><p>2015&nbsp;</p></td>
+								<td width="50"  align="center"><p>494&nbsp;</p></td>
+								<td width="70"><p>BB&nbsp;</p></td>
+								<td width="120" align="center"><p>447&nbsp;</p></td>
+								<td width="80"  align="center"><p>30-05-2015&nbsp;</p></td>
+								<td width="80" align="center"><p>21-05-2015&nbsp;</p></td>
+								<td width="130"  align="center"><p>
+								FAL-GPE-15-00221&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								&nbsp;
+								</p></td>
+								<td width="100"  align="center"><p>
+								Fakir Apparels Ltd.&nbsp;
+								</p></td>
+								<td width="80" align="center"><p>
+								39,94,406&nbsp;</p></td>
+								<td width="80" align="center"><p>
+								30s&nbsp;</p></td>
+								<td width="100"><p>1x1 Rib&nbsp;</p></td>
+								<td width="110"><p>Cotton 100%&nbsp;</p></td>
+								<td width="80"><p>
+								BLACK&nbsp;</p></td>
+								<td width="50"><p>160&nbsp;</p></td>
+								<td width="50"><p>60&nbsp;</p></td>
+								<td width="60" ><p>
+								2.80&nbsp;</p></td>
+								<td width="80" align="right"><p>40.00</p></td>
+								<td align="right" width="80"><p>0.00</p></td>
+								<td width="110"><p>Logic&nbsp;</p></td>
+								<td width="160"><p>21-05-2015 17:02:22&nbsp;</p></td>
+							</tr>
+							   
+					</tbody>
+				</table>
+				<table width="1910" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="report_table_footer" align="left">
+					<tfoot>
+						<th width="30">&nbsp;</th>
+						<th width="50">&nbsp;</th>
+						<th width="60">&nbsp;</th>
+						<th width="50">&nbsp;</th>
+						<th width="70">&nbsp;</th>
+						<th width="120">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="130">&nbsp;</th>
+						<th width="100">&nbsp;</th>
+						<th width="100">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="100">&nbsp;</th>
+						<th width="110">&nbsp;</th>
+						<th width="80">&nbsp;</th>
+						<th width="50">&nbsp;</th>
+						<th width="50">&nbsp;</th>
+						<th width="60">Total:</th>
+						<th width="80" id="value_total_receive">2,134.00</th>
+						<th width="80" id="value_total_issue">1,322.00</th>
+						<th width="110">&nbsp;</th>
+						<th width="160">&nbsp;</th>
+					</tfoot> 
+				</table>
+			 </div>
+			 	</div>    
+		

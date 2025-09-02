@@ -1,0 +1,370 @@
+
+    <table class="rpt_table" border="1" rules="all" cellpadding="0" cellspacing="0" id="table_header" width="810" align="center">
+        <thead>
+            <tr>
+            	<th colspan="9">Revised Booking</th>
+            </tr>
+            <tr>
+                <th width="30">Sl</th>
+                <th width="70">Company</th>
+                <th width="80">Job No</th>
+                <th width="70">Buyer</th>
+                <th width="80">Booking No</th>
+                <th width="100">Booking Type</th>
+                <th width="60">Revised No</th>
+                <th width="120">Revised Date</th>
+                <th >Cause</th>
+            </tr>
+        </thead>
+    </table>
+    <div style="width:810px; overflow-y:scroll; max-height:200px;font-size:12px; overflow-x:hidden;" id="scroll_body" align="center">
+    <table width="792" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body" align="center">
+        <tbody>
+							<tr align="center" bgcolor="#FFFFFF" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+                    <td width="30"><p>1</p></td>
+                    <td width="70"><p>FAL&nbsp;</p></td>
+                    <td width="80"><p>FAL-15-00169&nbsp;</p></td>
+                    <td width="70"><p>H S&nbsp;</p></td>
+                    <td width="80"><p>FAL-Fb-15-00104&nbsp;</p></td>
+                    <td width="100"><p>
+						Main Fabric Booking&nbsp;</p>
+                    </td>
+                    <td width="60"><p>2</td>
+                    <td width="120"><p>02-FEB-15 12.00.00 AM</td>
+                    <td ><p>
+					&nbsp;</p>
+                    </td>
+				</tr>
+								<tr align="center" bgcolor="#E9F3FF" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+                    <td width="30"><p>2</p></td>
+                    <td width="70"><p>FAL&nbsp;</p></td>
+                    <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                    <td width="70"><p>AX AB&nbsp;</p></td>
+                    <td width="80"><p>FAL-Fb-15-00127&nbsp;</p></td>
+                    <td width="100"><p>
+						Main Fabric Booking&nbsp;</p>
+                    </td>
+                    <td width="60"><p>2</td>
+                    <td width="120"><p>12-FEB-15 11.11.04 AM</td>
+                    <td ><p>
+					&nbsp;</p>
+                    </td>
+				</tr>
+								<tr align="center" bgcolor="#FFFFFF" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+                    <td width="30"><p>3</p></td>
+                    <td width="70"><p>FAL&nbsp;</p></td>
+                    <td width="80"><p>FAL-15-00231&nbsp;</p></td>
+                    <td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+                    <td width="80"><p>FAL-Fb-15-00140&nbsp;</p></td>
+                    <td width="100"><p>
+						Main Fabric Booking&nbsp;</p>
+                    </td>
+                    <td width="60"><p>2</td>
+                    <td width="120"><p>15-FEB-15 11.26.25 AM</td>
+                    <td ><p>
+					&nbsp;</p>
+                    </td>
+				</tr>
+				        </tbody>
+    </table>
+    </div>
+	<br/> 
+    <table class="rpt_table" border="1" rules="all"  cellpadding="0" cellspacing="0" id="table_header2" width="780" align="center">
+        <thead>
+            <tr>
+            	<th colspan="8">Un-Approved Booking</th>
+            </tr>
+            <tr>
+                <th width="30">Sl</th>
+                <th width="70">Company</th>
+                <th width="80">Job No</th>
+                <th width="70">Buyer</th>
+                <th width="80">Booking No</th>
+                <th width="130">Booking Type</th>
+                <th width="130">Un-Approved Date</th>
+                <th >Cause</th>
+            </tr>
+        </thead>
+    </table>
+    <div style="width:780px; overflow-y:scroll; max-height:200px;font-size:12px; overflow-x:hidden;" id="scroll_body2" align="center">
+    <table width="762" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body2" align="center">
+        <tbody>
+        			<tr align="center" bgcolor="#FFFFFF" onclick="change_color('tr_4','#FFFFFF')" id="tr_4">
+                <td width="30"><p>1&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00169&nbsp;</p></td>
+                <td width="70"><p>H S&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00104&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>02-FEB-15 12.00.00 AM&nbsp;</p></td>
+                <td ><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center" bgcolor="#E9F3FF" onclick="change_color('tr_5','#E9F3FF')" id="tr_5">
+                <td width="30"><p>2&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00170&nbsp;</p></td>
+                <td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00105&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>02-FEB-15 12.00.00 AM&nbsp;</p></td>
+                <td ><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center" bgcolor="#FFFFFF" onclick="change_color('tr_6','#FFFFFF')" id="tr_6">
+                <td width="30"><p>3&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00196&nbsp;</p></td>
+                <td width="70"><p>WG&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00120&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>08-FEB-15 02.52.09 PM&nbsp;</p></td>
+                <td ><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center" bgcolor="#E9F3FF" onclick="change_color('tr_7','#E9F3FF')" id="tr_7">
+                <td width="30"><p>4&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00127&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>09-FEB-15 06.09.22 PM&nbsp;</p></td>
+                <td ><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center" bgcolor="#FFFFFF" onclick="change_color('tr_8','#FFFFFF')" id="tr_8">
+                <td width="30"><p>5&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00231&nbsp;</p></td>
+                <td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00140&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>15-FEB-15 11.22.28 AM&nbsp;</p></td>
+                <td ><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+			        </tbody>
+    </table>
+    </div>
+	<br/>
+    <table class="rpt_table" border="1" rules="all"  cellpadding="0" cellspacing="0" id="table_header3" width="780" align="center">
+        <thead>
+            <tr>
+            	<th colspan="8">Approved Booking</th>
+            </tr>
+            <tr>
+                <th width="30">Sl</th>
+                <th width="70">Company</th>
+                <th width="80">Job No</th>
+                <th width="70">Buyer</th>
+                <th width="80">Booking No</th>
+                <th width="130">Booking Type</th>
+                <th width="130">Un-Approved Date</th>
+                <th >Cause</th>
+            </tr>
+        </thead>
+    </table>
+    <div style="width:780px; overflow-y:scroll; max-height:200px;font-size:12px; overflow-x:hidden;" id="scroll_body3" align="center">
+    <table width="762" class="rpt_table" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body3" align="center">
+        <tbody>
+        			<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+                <td width="30"><p>1&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00178&nbsp;</p></td>
+                <td width="70"><p>WG&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00108&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+                <td width="30"><p>2&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00174&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00106&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+                <td width="30"><p>3&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00169&nbsp;</p></td>
+                <td width="70"><p>H S&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00104&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+                <td width="30"><p>4&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00140&nbsp;</p></td>
+                <td width="70"><p>ARK&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00094&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+                <td width="30"><p>5&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00180&nbsp;</p></td>
+                <td width="70"><p>TT&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00110&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+                <td width="30"><p>6&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00130&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+                <td width="30"><p>7&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00128&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+                <td width="30"><p>8&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00131&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+                <td width="30"><p>9&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00129&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+                <td width="30"><p>10&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00211&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00127&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_19','#FFFFFF')" id="tr_19">
+                <td width="30"><p>11&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00231&nbsp;</p></td>
+                <td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00140&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#E9F3FF" onclick="change_color('tr_20','#E9F3FF')" id="tr_20">
+                <td width="30"><p>12&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00231&nbsp;</p></td>
+                <td width="70"><p>A-4-T Ltd.&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00143&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+						<tr align="center"  bgcolor="#FFFFFF" onclick="change_color('tr_21','#FFFFFF')" id="tr_21">
+                <td width="30"><p>13&nbsp;</p></td>
+                <td width="70"><p>FAL&nbsp;</p></td>
+                <td width="80"><p>FAL-15-00233&nbsp;</p></td>
+                <td width="70"><p>AX AB&nbsp;</p></td>
+                <td width="80"><p>FAL-Fb-15-00138&nbsp;</p></td>
+                <td width="130"><p>
+					Main Fabric Booking&nbsp;</p>
+                </td>
+                <td width="130"><p>&nbsp;</p></td>
+                <td><p>
+				&nbsp;</p>
+                </td>
+			</tr>
+			        </tbody>
+    </table>
+    </div>

@@ -1,0 +1,298 @@
+<table>
+							 <tr>
+								<th colspan='44' align='center'>Dyes and Chemical QC</th>
+							 </tr><tr>
+								<th colspan='44' align='center'>From 01-09-2015 To 30-09-2015</th>
+						 	</tr></table>
+					<table border='1' rules='all'>
+						<thead>
+							<tr>
+								<th colspan='15'>Order Details</th>
+								<th colspan='7'>Yarn Status</th>
+								<th colspan='11'>Grey Fabric Status</th>
+								<th colspan='11'>Finish Fabric Status</th>
+							</tr>
+							<tr>
+								<th>SL</th>
+								<th>Main Fabric Booking No</th>
+								<th>Sample Fabric Booking No</th>
+								<th>Job Number</th>
+								<th>Order Number</th>
+								<th>Buyer Name</th>
+								<th>Style Ref.</th><th>File No</th>
+								<th>Internal Ref.</th><th>Item Name</th>
+							<th>Order Qnty</th>
+							<th>Shipment Date</th><th>PO Received Date</th>
+							<th>Po Entry Date</th>
+							<th>Shipping Status</th><th>Count</th>
+						<th>Composition</th>
+						<th>Type</th>
+						<th>Required<br/><font style='font-size:9px; font-weight:100'>(As Per Pre-Cost)</font></th>
+						<th>Issued</th>
+						<th>Net Transfer</th>
+						<th>Balance<br/><font style='font-size:9px; font-weight:100'>(Grey Req-(Yarn Issue+ Net Trans))</font></th>
+						<th>Required<br/><font style='font-size:9px; font-weight:100'>(As Per Booking)</font></th>
+						<th>Grey Production</th>
+						<th>Knitting Balance<br/><font style='font-size:9px; font-weight:100'>( Req. As Booking - Grey Prod.)</font></th>
+						<th>Grey Recv./ Purchase</th>
+						<th>Net Transfer</th>
+						<th>Grey Available</th>
+						<th>Grey Balance</th>
+						<th>Grey Issue</th>
+						<th>Grey In Hand<br/><font style='font-size:9px; font-weight:100'>(Grey Available - Grey Issue)</font></th>
+                        <th>Grey Issue Bal.<br/><font style='font-size:9px; font-weight:100'>(Required-Grey Issue)</font></th>
+						<th>Batch Qnty</th>
+						<th>Fabric Color</th>
+						<th>Required</th>
+						<th>Dye Qnty</th>
+						<th>Fabric Production</th>
+						<th>Fabric Recv./ Purchase</th>
+						<th>Net Transfer</th>
+						<th>Finish Available</th>
+						<th>Balance</th>
+						<th>Issue to Cutting</th>
+						<th>Fabric Stock/ Left Over</th>
+						<th>Fabric Description</th
+					</tr>
+				</thead>
+				<tr bgcolor='#FFFFFF'>
+												<td align='left'>1</td>
+												<td align='left'><font style='font-weight:bold' color=';'>OG-Fb-15-00242(12-Sep-2015)M</font><br></td>
+												<td align='left'>No Booking</td>
+												<td align='center'>OG-15-00466</td>
+												<td align='left'>S123</td>
+												<td>GS</td>
+												<td align='left'>Style closing report</td>
+												<td align='left'>0</td>
+												<td align='left'></td>
+												<td align='left'>Tank Top</td>
+												<td align='right'>2000</td>
+												<td align='left'>28-09-2015</td>
+												<td align='center'>01-09-2015</td>
+												<td align='center'>12-09-2015</td>
+												<td>Full Pending</td><td>34s</td><td>Cotton 100 % </td><td>Carded</td><td>577.50</td><td bgcolor=''>0.00<hr/>300.01</td><td>-5.00</td><td>282.49</td><td bgcolor=''>577.50</td><td bgcolor=''>300.00</td><td>277.50</td><td>0.00</td><td>-5.00</td><td>295.00</td><td>282.50</td><td>290.00</td><td>5.00</td><td>287.50</td><td>300.00</td><td bgcolor='#FF9BFF'>BLACK</td><td>236.25</td><td>200.00</td><td>200.00</td><td>200.00</td><td>-10.00</td><td>390.00</td><td>-153.75</td><td>200.00</td><td>190.00</td><td>Single Jersey Cotton 100%,<br>Chambray Cotton 100%</td></tr><tr bgcolor='#FFFFFF'>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td>
+												<td></td><td></td><td></td><td></td><td></td><td bgcolor=''></td><td></td><td></td><td bgcolor=''></td><td bgcolor=''></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td bgcolor='#FF9BFF'>PINK</td><td>288.75</td><td>100.00</td><td>100.00</td><td>100.00</td><td>0.00</td><td>200.00</td><td>88.75</td><td>100.00</td><td>100.00</td></tr><tfoot>
+							<th></th>
+							<th></th>
+							<th></th>
+							<th></th>
+							<th></th>
+							<th></th>
+							<th></th><th></th>
+							<th></th><th align='right'>Total</th>
+						<th align='right'>2,000</th>
+						<th></th><th></th>
+							<th></th>
+							<th></th><th></th>
+							<th></th
+							<th></th>
+							<th align='right'>577.50</th>
+							<th align='right'>300.01</th>
+							<th align='right'>-5.00</th>
+							<th align='right'>282.49</th>
+							<th align='right'>577.50</th>
+							<th align='right'>300.00</th>
+							<th align='right'>277.50</th>
+							<th align='right'>0.00</th>
+							<th align='right'>-5.00</th>
+							<th align='right'>295.00</th>
+							<th align='right'>282.50</th>
+							<th align='right'>290.00</th>
+							<th align='right'>5.00</th>
+							<th align='right'>287.50</th>
+							<th align='right'>300.00</th>
+							<th></th
+							<th align='right'>525.00</th>
+							<th align='right'>300.00</th>
+							<th align='right'>300.00</th>
+							<th align='right'>300.00</th>
+							<th align='right'>-10.00</th>
+							<th align='right'>590.00</th>
+							<th align='right'>-65.00</th>
+							<th align='right'>300.00</th>
+							<th align='right'>290.00</th>
+							<th></th
+						</tfoot>
+					</table>
+					<br />
+					<table align='center'>
+                        <tr valign='top'>
+                        <td>
+                            <table border=1 rules='all' align='center'>
+                            <thead>
+                            <tr align='center'>
+                                <th colspan='17'>Buyer Level Summary</th>
+                            </tr>
+                            <tr>
+                                <th>SL</th>
+                                <th>Buyer Name</th>
+								<th>Order Qty</th>
+                                <th>Grey Req</th>
+                                <th>Yarn Issue + Net Transfer</th>
+                                <th>Yarn Balance</th>
+                                <th>Grey Fabric Available</th>
+                                <th>Knit Balance</th>
+                                <th>Gery To Dye</th>
+                                <th>Batch Qnty</th>
+                                <th>Batch Balance</th>
+                                <th>Total Dye Qnty</th>
+                                <th>Dyeing Balance</th>
+                                <th>Finish Fabric Req</th>
+                                <th>Finish Fabric Available</th>
+                                <th>Finish Fabric Balance</th>
+                                <th>Issue To Cut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        
+                <tr bgcolor='#FFFFFF'>
+                                            <td align='right'>1</td>
+                                            <td align='right'>GS</td>
+                                            <td align='right'>2000</td>
+											<td align='right'>577.50</td>
+                                            <td align='right'>295.01</td>
+                                            <td align='right'>282.49</td>
+                                            <td align='right'>295.00</td>
+                                            <td align='right'>282.50</td>
+                                            <td align='right'>290.00</td>
+                                            <td align='right'>300.00</td>
+                                            <td align='right'>277.50</td>
+                                            <td align='right'>300.00</td>
+                                            <td align='right'>277.50</td>
+                                            <td align='right'>525.00</td>
+                                            <td align='right'>590.00</td>
+                                            <td align='right'>-65.00</td>
+                                            <td align='right'>300.00</td>
+                                            </tr>
+                                        </tbody>
+                                <tfoot>
+                                <tr>
+                                <th colspan='2' align='right'>Total</th>
+                                <th align='right'>2000</th>
+								<th align='right'>577.50</th>
+                                <th align='right'>295.01</th>
+                                <th align='right'>282.49</th>
+                                <th align='right'>295.00</th>
+                                <th align='right'>282.50</th>
+                                <th align='right'>290.00</th>
+                                <th align='right'>300.00</th>
+                                <th align='right'>277.50</th>
+                                <th align='right'>300.00</th>
+                                <th align='right'>277.50</th>
+                                <th align='right'>525.00</th>
+                                <th align='right'>590.00</th>
+                                <th align='right'>-65.00</th>
+                                <th align='right'>300.00</th>
+                                </tr>
+                                </tfoot>
+                            </table>
+                            </td>
+                            <td width='90'></td>
+                            <td>
+                                <table border=1 rules='all'>
+                                    <thead>
+                                    <tr>
+                                        <th colspan='3'>Summary</th>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <th>Particulars</th>
+                                        <th>Total Qnty</th>
+                                        <th>% On Required</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Yarn Required</td>
+                                        <td align='right'>577.50</td>
+                                        <td align='right'></td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Yarn Issued To Knitting</td>
+                                        <td align='right'>300.01</td>
+                                        <td align='right'>51.95%</td>
+                                    </tr>
+                                    <tr style='background-color:#CFF; font-weight:bold'>
+                                        <td>Total Yarn Balance</td>
+                                        <td align='right'>277.49</td>
+                                        <td align='right'>48.05%</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Grey Fabric Required</td>
+                                        <td align='right'>577.50</td>
+                                        <td align='right'></td>
+                                    </tr>
+									<tr bgcolor='#FFFFFF'>
+                                       <td>Total Grey Fabric Available</td>
+                                       <td align='right'>295.00</td>
+                                       <td align='right'>51.08%</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Grey Fabric Issued To Dye</td>
+                                        <td align='right'>290.00</td>
+                                        <td align='right'>50.22%</td>
+                                    </tr>
+                                    <tr style='background-color:#CFF; font-weight:bold'>
+                                        <td>Total Grey Fabric Issue Balance</td>
+                                        <td align='right'>287.50</td>
+                                        <td align='right'>49.78%</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Batch Qnty</td>
+                                        <td align='right'>300.00</td>
+                                        <td align='right'>&nbsp;</td>
+                                    </tr>
+                                    <tr style='background-color:#CFF; font-weight:bold'>
+                                        <td>Total Batch Balance To Grey Required</td>
+                                        <td align='right'>277.50</td>
+                                        <td align='right'>&nbsp;</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Dye Qnty</td>
+                                        <td align='right'>300.00</td>
+                                        <td align='right'>51.95%</td>
+                                    </tr>
+                                    <tr style='background-color:#CFF; font-weight:bold'>
+                                        <td>Total Dye Balance To Grey Required</td>
+                                        <td align='right'>277.50</td>
+                                        <td align='right'>48.05%</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Finish Fabric Required</td>
+                                        <td align='right'>525.00</td>
+                                        <td align='right'></td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Finish Fabric Receive</td>
+                                        <td align='right'>590.00</td>
+                                        <td align='right'>598.10%</td>
+                                    </tr>
+                                    <tr style='background-color:#CFF; font-weight:bold'>
+                                        <td>Total Finish Fabric Balance</td>
+                                        <td align='right'>-65.00</td>
+                                        <td align='right'>-12.38%</td>
+                                    </tr>
+                                    <tr bgcolor='#FFFFFF'>
+                                        <td>Total Finish Fabric Issued To Cut</td>
+                                        <td align='right'>300.00</td>
+                                        <td align='right'>57.14%</td>
+                                    </tr>
+                                    </tbody>
+                                </table>
+                            <td>
+                            </tr>
+                            </table>
+                            

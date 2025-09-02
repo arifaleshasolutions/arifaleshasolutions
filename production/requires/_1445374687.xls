@@ -1,0 +1,123 @@
+
+<div style="width:1470px;" id="">
+        <form name="delivery_details" id="delivery_details" autocomplete="off" > 
+	<div id="report_print" style="width:1450px;">
+    <table width="1450" class="rpt_table" id="tbl_header" cellpadding="0" cellspacing="1" rules="all">
+    	<thead>
+        	<th width="30">Sl</th>
+            <th width="120">System Id</th>
+            <th width="90">Booking No</th>
+            <th width="75">Knitting Source</th>
+            <th width="70">Batch No</th>
+            <th width="70">Prd. date</th>
+            <th width="50">Prod. Id</th>
+            <th width="40">Year</th>
+            <th width="60">Job No</th>
+            <th width="50">Buyer</th>
+            <th width="90">Order No</th>
+            <th width="110">Construction </th>
+            <th width="110">Composition</th>
+            <th width="40">GSM</th>
+            <th width="40">Dia</th>
+            <th width="40">Roll</th>
+            <th width="70">Prod. qty</th>
+            <th width="70">Total Delivery</th>
+            <th width="70">Balance</th>
+            <th width="75" >Current Delv.</th>
+            <th >Roll</th>
+        </thead>
+    </table>
+    <div style="width:1468px; overflow-y:scroll; max-height:200px;font-size:12px; overflow-x:hidden;" id="scroll_body">
+    <table width="1450" class="rpt_table" id="table_body" cellpadding="0" cellspacing="1" rules="all">
+    	<tbody>
+        						<tr bgcolor="#FFFFFF">
+							<td width="30" align="center"><p>1							<input type="hidden" id="hidesysid_1" name="hidesysid_1" value="16114"  />&nbsp;
+							</p></td>
+							<td width="120"><p><input type="hidden" id="hidesysnum_1" name="hidesysnum_1" value="FAL-FFPE-15-00091"  />
+							FAL-FFPE-15-00091&nbsp;
+							</p></td>
+							<td width="90" align="center"><p>
+                            <input type="hidden" id="hidefindtls_1" name="hidefindtls_1" value="1197"  />
+                            <input type="hidden" id="hidebatch_1" name="hidebatch_1" value="1294"  />
+							FAL-Fb-15-00326&nbsp;
+							</p></td>
+							<td width="75" align="center"><p>
+							In-House&nbsp;
+							</p></td>
+                            <td width="70" align="center"><p>
+                            <input type="hidden" id="hideprogrum_1" name="hideprogrum_1" value="1294"  />
+							N&nbsp;</p></td>
+							<td width="70" align="center"><p>21-10-2015&nbsp;</p></td>
+							<td width="50" align="center"><p>
+							<input type="hidden" id="hideprodid_1" name="hideprodid_1" value="5571"  />
+							5571&nbsp;
+							</p></td>
+							<td width="40" align="center"><p>2015&nbsp;</p></td>
+							<td width="60" align="center"><p>
+							<input type="hidden" id="hidejob_1" name="hidejob_1" value="FAL-15-00690"  />
+							FAL-15-00690&nbsp;
+							</p></td>
+							<td width="50"><p>NKD&nbsp;</p></td>
+							<td width="90"><p>
+							<input type="hidden" id="hideorder_1" name="hideorder_1" value="5824"  />
+							FRSN-1&nbsp;
+							</p></td>
+							<td width="110"><p>
+							 <input type="hidden" id="hideconstruction_1" name="hideconstruction_1" value="1"  />
+							Single Jersey&nbsp;
+							</p></td>
+							<td width="110"><p>
+							<input type="hidden" id="hidecomposition_1" name="hidecomposition_1" value="Cotton 100%"  />
+							Cotton 100%&nbsp;
+							</p></td>
+							<td width="40" align="center"><p>
+							 <input type="hidden" id="hidegsm_1" name="hidegsm_1" value="160"  />
+							160&nbsp;
+							</p></td>
+							<td width="40" align="center"><p>
+							 <input type="hidden" id="hidedia_1" name="hidedia_1" value="34"  />
+							34&nbsp;
+							</p></td>
+							<td width="40" align="center"><p>
+							&nbsp;
+							</p></td>
+							<td width="70" align="right" ><p>1,170.00&nbsp;</p></td>
+							<td width="70" align="right" ><p>
+							0.00&nbsp;</p>
+							</td>
+							<td width="70"align="right" id="totalqtyTd_1"><p>1,170.00&nbsp;</p></td>
+							<td width="75">
+							<p><input type="hidden" id="hiddendtlsid_1" name="hiddendtlsid_1"  style="width:60px;" value="" />
+								<input type="text" id="txtcurrentdelivery_1" name="txtcurrentdelivery_1" class="text_boxes_numeric" style="width:60px;" value="" onBlur="setHideval(1)" />
+						<input type="hidden" id="hidden_current_val_1" value="">
+							&nbsp;</p></td>
+							<td ><p>
+								<input type="text" id="txtroll_1" name="txtroll_1" class="text_boxes_numeric" style="width:50px;" value="" onBlur="total_roll(1)"  />
+						<input type="hidden" id="hideroll_1" value=""  >
+							&nbsp;</p></td>
+						</tr>
+						        </tbody>
+	</table>
+    </div>
+    <table width="1450" class="rpt_table" id="tbl_footer" cellpadding="0" cellspacing="1" rules="all">
+    	<tfoot>
+        	<th colspan="16" align="right">Total:</th>
+            <th width="70">1,170.00</th>
+            <th width="70">0.00</th>
+            <th width="70">1,170.00</th>
+            <th width="75" id="total_current_val" align="right"> 0.00</th>
+            <th width="62" id="total_roll" align="right">0</th>
+        </tfoot>
+    </table>
+    
+    </div>
+    <table width="1450" class="rpt_table" id="tbl_foot" cellpadding="0" cellspacing="1" rules="all">
+    	<tr>
+        	<td colspan="22" height="30" valign="middle" align="center" class="button_container">
+				<input type="button" value="Save" name="save" onclick="fnc_prod_delivery(0)" style="width:80px" id="save1"   class="formbutton"/>&nbsp;&nbsp;<input type="button" value="Update" name="update" onclick="show_button_disable_msg(1)" style="width:80px" id="update1"   class="formbutton_disabled"/>&nbsp;&nbsp;<input type="button" value="Delete" name="delete" onclick="show_button_disable_msg(2)" style="width:80px" id="Delete1"   class="formbutton_disabled"/>&nbsp;&nbsp;<input type="button" value="Refresh" name="refresh" onclick="" style="width:80px" id="Refresh1"   class="formbutton"/>&nbsp;&nbsp;</br><hr style="height:8px;"><input type="button" value="Print" name="print" onclick="show_no_permission_msg(4)" style="width:80px" id="Print1"   class="formbutton_disabled"/>&nbsp;&nbsp;            </td>
+        </tr>
+    </table>
+    </form>
+</div>
+<!--<script src="../includes/functions_bottom.js" type="text/javascript"></script>-->
+	

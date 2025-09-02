@@ -1,0 +1,47 @@
+    <fieldset style="width:1410px;">
+        <table width="1410">
+            <tr class="form_caption">
+                <td colspan="16" align="center" style="border:none;font-size:16px; font-weight:bold"> Order Wise Trims Receive Issue and Stock</td>
+            </tr>
+            <tr class="form_caption">
+                <td colspan="16" align="center">Fakir Apparels Ltd.</td>
+            </tr>
+        </table>
+         <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1390" class="rpt_table" >
+            <thead>
+                <th width="30">SL </th>
+                <th width="100">Order No</th>
+                <th width="80">Buyer Name</th>
+                <th width="80">Style</th>
+                <th width="80">RMG Qty</th>
+                <th width="80">RMG Qty(Dzn)</th>
+                <th width="200">Item Group</th>
+                <th width="40">UOM</th>
+                <th width="80">Req. Qty</th>
+                <th width="80">WO Qty</th>
+                <th width="80">Recv. Qty</th>
+                <th width="80">Recv. Value</th>
+                <th width="80">Yet to Rev.</th>
+                <th width="80">Issue Qty</th>
+                <th width="80">Left Over</th>
+                <th width="30">Rate</th>
+                <th>Left Over Val.</th>
+            </thead>
+        </table>
+        <div style="width:1393px; overflow-y:scroll; max-height:350px;font-size:12px; " id="scroll_body">
+        <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1390px" class="rpt_table" id="tbl_issue_status" >
+           <tbody>
+		        
+           <tr>
+               <td colspan="11" align="right"><b> Sum </b> </td>
+               <td align="right"> <b>0.00 </b> &nbsp;</td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td>&nbsp; </td>
+               <td align="right"> <b> Sum </b></td>
+               <td align="right" > <b>0.00 </b> &nbsp;</td>
+           </tr>    
+        </tbody>
+    </table>
+    </div>
+    </fieldset>

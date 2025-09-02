@@ -1,0 +1,331 @@
+    <div>
+        <table width="1710" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table">
+            <thead>
+                <th width="30">SL</th>
+                <th width="70">Job No</th>
+                <th width="100">Buyer</th>
+                <th width="80">Order no</th>
+                <th width="50">Image</th>                            
+                <th width="100">Style Name</th>
+                <th width="90">Order Quantity</th>
+                <th width="100">Order Value</th>
+                <th width="60">UOM</th>
+                <th width="90">Delivery Date</th>
+                <th width="60">Days in Hand</th>
+                <th width="120">Material Receive</th>
+                <th width="80">Prod. Qty</th>
+                                <th width="80">Delivery Qty</th>
+                <th width="80">Bill Qty</th>
+                <th width="80">Amount</th>
+                <th width="80">Payment Rec.</th>
+            </thead>
+        </table>
+    <div style="max-height:400px; overflow-y:scroll; width:1730px" id="scroll_body">
+        <table width="1710" border="1" class="rpt_table" rules="all" id="table_body">
+    				<tr bgcolor="#dddddd">
+					<td colspan="21" align="left" ><b>Process : Finishing</b></td>
+				</tr>
+						<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">	
+        	<td width="30" bgcolor=""> 1 </td>
+            <td width="70" align="center"><p>5</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>1818f</p></td>
+            <td width="50"><img onclick="openImageWindow( 5 )" src='../../file_upload/sample_development_5_21.pdf' height='25' width='30' /></td>
+            <td width="100"><p>ppl213</p></td>
+            <td width="90" align="right"><p>54000&nbsp;</p></td>
+            <td width="100" align="right"><p>7,074,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>12-06-2014</p></td>
+            <td width="60" align="center">40 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','5_18,33,26,25,24,19,27,22,17,16,23,21,20','850px')">70%ctn30%pol,95/5 CTN/ELASTANE S/J,S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','5_4','850px')">1200&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','5_4','850px')">160&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','5_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','5_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">	
+        	<td width="30" bgcolor=""> 2 </td>
+            <td width="70" align="center"><p>7</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>2121f</p></td>
+            <td width="50"><img onclick="openImageWindow( 8 )" src='../../file_upload/quotation_inquery_8_727.docx' height='25' width='30' /></td>
+            <td width="100"><p>ymhtymhk</p></td>
+            <td width="90" align="right"><p>21000&nbsp;</p></td>
+            <td width="100" align="right"><p>1,890,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>25-06-2014</p></td>
+            <td width="60" align="center">27 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','8_40,39','850px')">95/5 CTN/ELASTANE S/J</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','8_4','850px')">2800&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','8_4','850px')">2750&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','8_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','8_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">	
+        	<td width="30" bgcolor=""> 3 </td>
+            <td width="70" align="center"><p>9</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>2121fff</p></td>
+            <td width="50"><img onclick="openImageWindow( 11 )" src='../../file_upload/quotation_entry_11_59.jpg' height='25' width='30' /></td>
+            <td width="100"><p>httyh</p></td>
+            <td width="90" align="right"><p>21000&nbsp;</p></td>
+            <td width="100" align="right"><p>3,234,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>25-06-2014</p></td>
+            <td width="60" align="center">27 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','11_45','850px')">S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','11_4','850px')">2500&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','11_4','850px')">2400&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','11_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','11_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_4','#E9F3FF')" id="tr_4">	
+        	<td width="30" bgcolor=""> 4 </td>
+            <td width="70" align="center"><p>10</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>22f</p></td>
+            <td width="50"><img onclick="openImageWindow( 13 )" src='../../file_upload/sample_development_13_27.pdf' height='25' width='30' /></td>
+            <td width="100"><p>bossf321</p></td>
+            <td width="90" align="right"><p>22000&nbsp;</p></td>
+            <td width="100" align="right"><p>3,960,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>23-06-2014</p></td>
+            <td width="60" align="center">29 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','13_56,53,51','850px')">95/5 CTN/ELASTANE S/J</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','13_4','850px')">3000&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','13_4','850px')">400&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','13_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','13_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_5','#FFFFFF')" id="tr_5">	
+        	<td width="30" bgcolor=""> 5 </td>
+            <td width="70" align="center"><p>13</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>1200</p></td>
+            <td width="50"><img onclick="openImageWindow( 16 )" src='../../file_upload/sub_contract_order_entry_16_741.jpg' height='25' width='30' /></td>
+            <td width="100"><p>cna</p></td>
+            <td width="90" align="right"><p>3600&nbsp;</p></td>
+            <td width="100" align="right"><p>471,600.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','16_70,71,73,72','850px')">S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','16_4','850px')">1000&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','16_4','850px')">1000&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','16_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','16_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_6','#E9F3FF')" id="tr_6">	
+        	<td width="30" bgcolor=""> 6 </td>
+            <td width="70" align="center"><p>14</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>2525</p></td>
+            <td width="50"><img onclick="openImageWindow( 17 )" src='../../file_upload/sample_development_17_30.pdf' height='25' width='30' /></td>
+            <td width="100"><p>PPLI</p></td>
+            <td width="90" align="right"><p>50000&nbsp;</p></td>
+            <td width="100" align="right"><p>7,350,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>14-06-2014</p></td>
+            <td width="60" align="center">38 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','17_75,81,79,76,80,78,77','850px')">All Rib Fabric [1x1],S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','17_4','850px')">2500&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','17_4','850px')">2200&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','17_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','17_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_7','#FFFFFF')" id="tr_7">	
+        	<td width="30" bgcolor=""> 7 </td>
+            <td width="70" align="center"><p>15</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>25251</p></td>
+            <td width="50"><img onclick="openImageWindow( 18 )" src='../../file_upload/sub_contract_order_entry_18_742.jpg' height='25' width='30' /></td>
+            <td width="100"><p>uiu</p></td>
+            <td width="90" align="right"><p>5000&nbsp;</p></td>
+            <td width="100" align="right"><p>735,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>25-06-2014</p></td>
+            <td width="60" align="center">27 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','18_86,88,87,85,84,83,82','850px')">All Rib Fabric [1x1],S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','18_4','850px')">2400&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','18_4','850px')">50&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','18_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','18_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_8','#E9F3FF')" id="tr_8">	
+        	<td width="30" bgcolor=""> 8 </td>
+            <td width="70" align="center"><p>16</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>2626f</p></td>
+            <td width="50"><img onclick="openImageWindow( 19 )" src='../../file_upload/quotation_entry_19_44.jpg' height='25' width='30' /></td>
+            <td width="100"><p>lppf</p></td>
+            <td width="90" align="right"><p>50000&nbsp;</p></td>
+            <td width="100" align="right"><p>7,575,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','19_90,101,100,95,93,92,102,99,94,91','850px')">70%ctn30%pol,S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','19_4','850px')">3500&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','19_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','19_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','19_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_9','#FFFFFF')" id="tr_9">	
+        	<td width="30" bgcolor=""> 9 </td>
+            <td width="70" align="center"><p>17</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>S45</p></td>
+            <td width="50"><img onclick="openImageWindow( 22 )" src='../../file_upload/quotation_entry_22_51.jpg' height='25' width='30' /></td>
+            <td width="100"><p>234</p></td>
+            <td width="90" align="right"><p>800&nbsp;</p></td>
+            <td width="100" align="right"><p>90,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>28-06-2014</p></td>
+            <td width="60" align="center">24 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','22_103,106,105','850px')">S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','22_4','850px')">&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','22_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','22_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','22_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_10','#E9F3FF')" id="tr_10">	
+        	<td width="30" bgcolor=""> 10 </td>
+            <td width="70" align="center"><p>18</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>0101</p></td>
+            <td width="50"><img onclick="openImageWindow( 23 )" src='../../file_upload/quotation_entry_23_49.jpg' height='25' width='30' /></td>
+            <td width="100"><p>ry ytr</p></td>
+            <td width="90" align="right"><p>24000&nbsp;</p></td>
+            <td width="100" align="right"><p>3,528,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','23_107,113,112,111,108,110,109','850px')">All Rib Fabric [1x1],S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','23_4','850px')">3200&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','23_4','850px')">120&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','23_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','23_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_11','#FFFFFF')" id="tr_11">	
+        	<td width="30" bgcolor=""> 11 </td>
+            <td width="70" align="center"><p>19</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>2929</p></td>
+            <td width="50"><img onclick="openImageWindow( 24 )" src='../../file_upload/quotation_entry_24_50.jpg' height='25' width='30' /></td>
+            <td width="100"><p>hgjg</p></td>
+            <td width="90" align="right"><p>5800&nbsp;</p></td>
+            <td width="100" align="right"><p>878,700.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','24_119,125,124,122,123,120,118,117,116,115,114,121','850px')">70%ctn30%pol,S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','24_4','850px')">250&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','24_4','850px')">10&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','24_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','24_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_12','#E9F3FF')" id="tr_12">	
+        	<td width="30" bgcolor=""> 12 </td>
+            <td width="70" align="center"><p>20</td>
+            <td width="100"><p>Premium</p></td>
+            <td width="80"><p>29</p></td>
+            <td width="50"><img onclick="openImageWindow( 25 )" src='../../file_upload/buyer_info_25_737.jpg' height='25' width='30' /></td>
+            <td width="100"><p>llkk</p></td>
+            <td width="90" align="right"><p>50000&nbsp;</p></td>
+            <td width="100" align="right"><p>7,575,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','25_128,138,137,136,135,130,134,133,132,131,129,127,126','850px')">70%ctn30%pol,S/J 100% Cotton</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','25_4','850px')">2500&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','25_4','850px')">10&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','25_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','25_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#FFFFFF" style="vertical-align:middle" height="25" onclick="change_color('tr_13','#FFFFFF')" id="tr_13">	
+        	<td width="30" bgcolor=""> 13 </td>
+            <td width="70" align="center"><p>21</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>r1</p></td>
+            <td width="50"><img onclick="openImageWindow( 26 )" src='../../' height='25' width='30' /></td>
+            <td width="100"><p>r123</p></td>
+            <td width="90" align="right"><p>150005&nbsp;</p></td>
+            <td width="100" align="right"><p>20,880,696.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','26_149,162,160,159,158,157,148,175,174,173,172,156,155,151,177,176,171,161,154,153,152,150','850px')">100 bio ctn -2x2 rib,All Rib Fabric [1x1],Fleece,S/J 100% Cotton,fleece</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','26_4','850px')">1500&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','26_4','850px')">1404&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','26_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','26_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+        		<tr bgcolor="#E9F3FF" style="vertical-align:middle" height="25" onclick="change_color('tr_14','#E9F3FF')" id="tr_14">	
+        	<td width="30" bgcolor=""> 14 </td>
+            <td width="70" align="center"><p>21</td>
+            <td width="100"><p>AZF Ltd.</p></td>
+            <td width="80"><p>r2</p></td>
+            <td width="50"><img onclick="openImageWindow( 27 )" src='../../' height='25' width='30' /></td>
+            <td width="100"><p>dr1223</p></td>
+            <td width="90" align="right"><p>33000&nbsp;</p></td>
+            <td width="100" align="right"><p>4,458,000.00&nbsp;</p></td>
+            <td width="60" align="center"><p>Kg</p></td>
+            <td width="90"><p>30-06-2014</p></td>
+            <td width="60" align="center">22 </td>
+            <td width="120"><p><a href="##" onclick="show_progress_report_details('material_desc_popup','27_143,146,170,168,167,166,147,142,141,140,139,169,165,164,163,145,144','850px')">SJ All Double Dyeing and Finishing -P,Tarri Fleece</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('product_qty_pop_up','27_4','850px')">5100&nbsp;</a></p></td>
+			            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('delivery_qty_pop_up','27_4','850px')">900&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_qty_pop_up','27_4','850px')">&nbsp;</a></p></td>
+            <td width="80" align="right"><p><a href="##" onclick="show_progress_report_details('bill_amount_pop_up','27_4','850px')">&nbsp;</p></td>
+            <td width="80" align="right"><p>&nbsp;</p></td>
+        </tr>
+            <tr class="tbl_bottom">
+        <td colspan="6" align="right"><b>Process Total:</b></td>
+        <td align="right">490205.00&nbsp;</td>
+        <td align="right">69699996.00&nbsp;</td>
+        <td align="right">&nbsp;</td>
+        <td align="right">&nbsp;</td>
+        <td align="right">&nbsp;</td>
+        <td align="right">&nbsp;</td>
+        <td align="right">31450.00&nbsp;</td>
+        <td align="right">11404.00&nbsp;</td>
+        <td align="right">0.00&nbsp;</td>
+        <td align="right">0.00&nbsp;</td>
+        <td align="right">&nbsp;</td>
+    </tr>
+        <tr class="tbl_bottom">
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>Grand Total:</td>
+            <td align="right">490205.00&nbsp;</td>                            
+            <td align="right">69699996.00&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>31450.00&nbsp;</td>
+                        <td>11404.00&nbsp;</td>
+            <td>0.00&nbsp;</td>
+            <td>0.00&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>        
+        
+    </div>
+    </div>
+    

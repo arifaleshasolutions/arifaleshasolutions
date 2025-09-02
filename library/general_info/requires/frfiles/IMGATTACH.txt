@@ -1,0 +1,9 @@
+IMG.CODE	IMG.FILENAME	IMG.NAME	IMG.FILEPATH	IMG.DEFAULT
+FAL-15-00080::LS TEE	knit_order_entry_FAL-15-00080_863.jpg	knit_order_entry_FAL-15-00080_863	knit_order_entry_FAL-15-00080_863.jpg	1
+FAL-15-00080::LONG PANT	knit_order_entry_FAL-15-00080_863.jpg	knit_order_entry_FAL-15-00080_863	knit_order_entry_FAL-15-00080_863.jpg	1
+FAL-15-00196	knit_order_entry_FAL-15-00196_870.jpg	knit_order_entry_FAL-15-00196_870	knit_order_entry_FAL-15-00196_870.jpg	1
+OG-15-00002	knit_order_entry_OG-15-00002_878.jpg	knit_order_entry_OG-15-00002_878	knit_order_entry_OG-15-00002_878.jpg	1
+FAL-15-00095	knit_order_entry_FAL-15-00095_865.jpg	knit_order_entry_FAL-15-00095_865	knit_order_entry_FAL-15-00095_865.jpg	1
+FAL-15-00153	knit_order_entry_FAL-15-00153_869.jpg	knit_order_entry_FAL-15-00153_869	knit_order_entry_FAL-15-00153_869.jpg	1
+FAL-15-00141	knit_order_entry_FAL-15-00141_880.jpg	knit_order_entry_FAL-15-00141_880	knit_order_entry_FAL-15-00141_880.jpg	1
+FAL-15-00153	knit_order_entry_FAL-15-00153_868.jpg	knit_order_entry_FAL-15-00153_868	knit_order_entry_FAL-15-00153_868.jpg	1

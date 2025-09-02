@@ -1,0 +1,75 @@
+    <fieldset style="width:1235px;">
+        <table cellpadding="0" cellspacing="0" width="1210">
+            <tr class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="14" style="font-size:18px"><strong>Order Wise Finish Fabric Stock</strong></td>
+            </tr>
+            <tr  class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="14" style="font-size:16px"><strong>Dyes and Chemical QC</strong></td>
+            </tr>
+            <tr  class="form_caption" style="border:none;">
+               <td align="center" width="100%" colspan="14" style="font-size:14px"><strong> Upto : 01-06-2015</strong></td>
+            </tr>
+        </table>
+		<table width="1210" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table">            	
+            <thead>
+                <th width="30">SL</th>
+                <th width="100">Buyer</th>
+                <th width="90">Job</th>
+                <th width="80">Order</th>
+                <th width="100">Style</th> 
+                <th width="80">Order Qty (Pcs)</th>
+                <th width="90">Color</th>
+                
+                <th width="80">Req. Qty</th>
+                <th width="80">Total Received</th>
+                <th width="80">Received Balance</th>
+                <th width="80">Total Issued</th>
+                
+                <th width="80">Stock</th>
+                <th width="80">Consumption Pcs.</th>
+                <th width="80">Possible Cut Pcs.</th>
+                <th width="">Actual Cut</th>
+            </thead>
+        </table>
+        <div style="width:1230px; max-height:350px; overflow-y:scroll;" id="scroll_body">
+			<table width="1210" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" id="table_body" > 
+                            <tr bgcolor="#FFFFFF" onClick="change_color('tr1','#FFFFFF')" id="tr1">
+                    <td width="30">1</td>
+                    <td width="100" align="center"><p>BIZZBEE</p></td>
+                    <td width="90" align="center"><p>245</p></td>
+                    <td width="80" align="center"><p>N-2805</p></td>
+                    <td width="100" align="center"><p>Cut Lay</p></td>
+                    <td width="80" align="right"><p>4208.00&nbsp;</p></td>
+                    <td width="90" align="center"><p>WHITE</p></td>
+                    <td width="80" align="right"><p>291.33&nbsp;</p></td>
+                                        <td width="80" align="right"><p><a href='#report_details' onClick="openmypage('5200','4935','2','receive_popup');">250.00</a></p></td>
+                    <td width="80" align="right"><p>41.33</p></td> 
+                    <td width="80" align="right"><p><a href='#report_details' onClick="openmypage('5200','4935','2','issue_popup');">500.00</a></p></td>
+                    <td width="80" align="right"><p>-250.00</p></td>
+                    <td width="80" align="center"><p>0.05320</p></td>
+                    <td width="80" align="right"><p>9,398</p></td>
+                    <td width="" align="right"><p><a href='#report_details' onClick="openmypage('5200','4935','2','actual_cut_popup');">0.00</a>&nbsp;</p></td>
+                </tr>
+                        </table>
+            <table width="1210" cellpadding="0" cellspacing="0" border="1" rules="all" class="rpt_table" > 
+                <tfoot>
+                    <th width="30"></th>
+                    <th width="100"></th>
+                    <th width="90"></th>
+                    <th width="80"></th>
+                    <th width="100">Total</th>
+                    <th width="80" align="right" id="">4208.00</th>
+                    <th width="90">&nbsp;</th>
+                    <th width="80" align="right" id="total_req_qty">291.33</th>
+                    <th width="80" align="right" id="total_rec_qty">250.00</th>
+                    <th width="80" align="right" id="total_rec_bal">41.33</th>
+                    <th width="80" align="right" id="total_issue_qty">500.00</th>
+                    <th width="80" align="right" id="total_stock">-250.00</th>
+                    <th width="80">&nbsp;</th>
+                    <th width="80" align="right" id="total_possible_cut_pcs">9397.85</th>
+                    <th width="" align="right" id="total_actual_cut_qty">0.00</th>
+                </tfoot>
+            </table> 
+        </div>  
+    </fieldset>         
+	

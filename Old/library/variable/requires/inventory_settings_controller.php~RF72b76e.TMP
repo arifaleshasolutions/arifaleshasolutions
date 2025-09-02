@@ -1,0 +1,199 @@
+<?
+header('Content-type:text/html; charset=utf-8');
+session_start();
+if( $_SESSION['logic_erp']['user_id'] == "" ) header("location:login.php");
+include('../../../includes/common.php');
+$permission=$_SESSION['page_permission'];
+$data=$_REQUEST['data'];
+$action=$_REQUEST['action'];
+
+if ($action=="on_change_data")
+{
+	  //echo $data; die;
+	  $explode_data = explode("_",$data);
+	  $type = $explode_data[0];
+	  $company_id = $explode_data[1];
+	  
+	  if($type=="16") // User given item code
+	  {
+  ?>
+		  <fieldset style="width:100%;">
+		  <legend>User Given Code</legend>
+				<table cellspacing="0" cellpadding="0" width="100%" class="rpt_table">
+					<thead> 
+						<th width="150" align="center" id="item_category">Item Category</th>
+						<th width="150" align="center" id="item_category_status">Code Required</th>
+					</thead>
+					<tr>
+						<td>
+						<? 
+						echo create_drop_down( "cbo_item_category", 200, $item_category,'', 1, '---- Select ----', "0", "" );
+						?>
+						</td>
+						<td>
+						 <? 
+						echo create_drop_down( "cbo_item_status", 200, $yes_no,'', 1, '---- Select ----',"0", "" );
+						 ?>	
+						</td>
+					</tr>
+                    <tr>
+                        <td colspan="3" height="40" valign="bottom" align="center" class="button_container">
+                        <input  type="hidden"name="update_id" id="update_id" value="">
+                        <? 
+                         echo load_submit_buttons( $permission, "fnc_variable_settings_inventory", 0,0 ,"reset_form('inventoryvariablesettings_1','','')",1);
+                        ?>
+                        </td>					
+                   </tr>
+				</table>
+                <table cellspacing="0" width="100%" >
+                      <tr> 
+                           <td align="center" width="320">&nbsp;</td>
+                      </tr>
+                      <tr>
+                            <td colspan="3" height="40" valign="bottom" align="center" class="button_container">
+                            <input  type="hidden"name="update_id" id="update_id" value="">
+                            <? 
+                             echo load_submit_buttons( $permission, "fnc_variable_settings_inventory", 0,0 ,"reset_form('inventoryvariablesettings_1','','')",1);
+                            ?>
+                        </td>					
+                   </tr>
+				</table>
+			<div id="list_view_con"> 
+			<?
+			  $company_name_arr=return_library_array( "select company_name,id from lib_company", "id", "company_name"  );
+			  $arr=array (0=>$company_name_arr,1=>$item_category,2=>$yes_no);
+			  echo  create_list_view ( "list_view", "Company Name,Item Category,Status", "150,150,150","470","220",0, "select id,company_name,item_category_id,user_given_code_status from  variable_settings_inventory where company_name='$company_id' and variable_list='$type' and status_active=1 and is_deleted=0 ","get_php_form_data","id","'load_php_data_to_form'",1,"company_name,item_category_id,user_given_code_status", $arr , "company_name,item_category_id,user_given_code_status", "../variable/requires/inventory_settings_controller",'setFilterGrid("list_view",-1);' );
+				  ?>  
+				</div>
+	  </fieldset>
+		  
+  <?
+	  }
+  }
+
+if ($action=="on_change_data_list")
+{
+	  $ex_data = explode("_",$data);
+	  $type = $ex_data[0];
+	  $company_id = $ex_data[1];
+		  $company_name_arr=return_library_array( "select company_name,id from lib_company", "id", "company_name"  );
+		  $arr=array (0=>$company_name_arr,1=>$item_category,2=>$yes_no);
+		  echo  create_list_view ( "list_view", "Company Name,Item Category,Status", "150,150,150","470","220",0, "select id,company_name,item_category_id,user_given_code_status from  variable_settings_inventory where company_name='$company_id' and variable_list='$type' and status_active=1 and is_deleted=0 ","get_php_form_data","id","'load_php_data_to_form'",1,"company_name,item_category_id,user_given_code_status", $arr , "company_name,item_category_id,user_given_code_status", "../variable/requires/inventory_settings_controller",'setFilterGrid("list_view",-1);' );
+}
+if ($action=="load_php_data_to_form")
+{
+	  $nameArray=sql_select( "select id,company_name,variable_list,item_category_id,user_given_code_status from variable_settings_inventory where id='$data'" );
+	  foreach ($nameArray as $inf)
+	  {
+		  echo "document.getElementById('cbo_company_name').value = '".mysql_real_escape_string($inf[csf("company_name")])."';\n"; 
+		  echo "document.getElementById('cbo_variable_list').value = '".mysql_real_escape_string($inf[csf("variable_list")])."';\n";
+		  echo "document.getElementById('cbo_item_category').value = '".mysql_real_escape_string($inf[csf("item_category_id")])."';\n"; 
+		  echo "document.getElementById('cbo_item_status').value = '".mysql_real_escape_string($inf[csf("user_given_code_status")])."';\n";
+		  echo "document.getElementById('update_id').value = '".mysql_real_escape_string($inf[csf("id")])."';\n";    
+		  echo "set_button_status(1, '".$_SESSION['page_permission']."', 'fnc_variable_settings_inventory',1);\n";  
+	  }
+}
+if ($action=="save_update_delete")
+{
+	$process = array( &$_POST );
+	extract(check_magic_quote_gpc( $process )); 
+	  if ($operation==0)  // Insert Here==============================================================================
+	  {
+		
+		  $con = connect();
+			  if($db_type==0)
+			  {
+				  mysql_query("BEGIN");
+			  }
+			  $id=return_next_id( "id", "variable_settings_inventory", 1 );
+			  
+			  $field_array="id,company_name,variable_list,item_category_id,user_given_code_status,inserted_by,insert_date,status_active,is_deleted";
+			  $data_array="(".$id.",".$cbo_company_name.",".$cbo_variable_list.",".$cbo_item_category.",".$cbo_item_status.",".$_SESSION['logic_erp']['user_id'].",'".$pc_date_time."',1,'0')";
+			  //print_r($data_array);die;
+			  $rID=sql_insert("variable_settings_inventory",$field_array,$data_array,1);
+			  if($db_type==0)
+			  {
+				  if($rID ){
+					  mysql_query("COMMIT");  
+					  echo "0**".$rID;
+				  }
+				  else{
+					  mysql_query("ROLLBACK"); 
+					  echo "10**".$rID;
+				  }
+			  }
+			  
+			  if($db_type==2 || $db_type==1 )
+				  {
+					  echo '0**0';
+				  }
+			  else
+				  {
+					  echo "10**".$rID;
+				  }
+			  disconnect($con);
+			  die;
+	  }
+	  else if ($operation==1)   // Update Here=========================================================
+	  {
+			  $con = connect();
+			  if($db_type==0)
+			  {
+				  mysql_query("BEGIN");
+			  }
+			  
+			  $field_array="company_name*variable_list*item_category_id*user_given_code_status*updated_by*update_date*status_active*is_deleted";
+			  $data_array="".$cbo_company_name."*".$cbo_variable_list."*".$cbo_item_category."*".$cbo_item_status."*".$_SESSION['logic_erp']['user_id']."*'".$pc_date_time."'*".'1'."*'0'";
+			 // print_r($data_array);die;
+			  $rID=sql_update("variable_settings_inventory",$field_array,$data_array,"id","".$update_id."",1);
+			  //print_r($rID);die;
+			  if($db_type==0)
+			  {
+				  if($rID ){
+					  mysql_query("COMMIT");  
+					  echo "1**".$rID;
+				  }
+				  else{
+					  mysql_query("ROLLBACK"); 
+					  echo "10**".$rID;
+				  }
+			  }
+			  disconnect($con);
+			  if($db_type==2 || $db_type==1 )
+			  {
+			  echo "1**".$rID;
+			  }
+	  }
+	  else if ($operation==2)   // Delete Here===================================================
+	  {
+		  $con = connect();
+		  if($db_type==0)
+		  {
+			  mysql_query("BEGIN");
+		  }
+		  
+		  $field_array="updated_by*update_date*status_active*is_deleted";
+		  $data_array="".$_SESSION['logic_erp']['user_id']."*'".$pc_date_time."'*'0'*'1'";
+		  
+		  $rID=sql_delete("variable_settings_inventory",$field_array,$data_array,"id","".$update_id."",1);
+		  
+		  if($db_type==0)
+		  {
+			  if($rID ){
+				  mysql_query("COMMIT");  
+				  echo "2**".$rID;
+			  }
+			  else{
+				  mysql_query("ROLLBACK"); 
+				  echo "10**".$rID;
+			  }
+		  }
+		  disconnect($con);
+		  if($db_type==2 || $db_type==1 )
+		  {
+		  echo "2**".$rID;
+		  }
+		  
+	  }
+}
+?>

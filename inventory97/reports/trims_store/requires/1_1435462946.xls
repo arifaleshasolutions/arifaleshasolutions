@@ -1,0 +1,158 @@
+    	
+        <div> 
+			<table style="width:1330px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_header_1" > 
+            	<thead>
+                	<tr class="form_caption" style="border:none;">
+                        <td colspan="15" align="center" style="border:none;font-size:16px; font-weight:bold" >Trims Item Ledger </td> 
+                    </tr>
+                    <tr style="border:none;">
+                            <td colspan="15" align="center" style="border:none; font-size:14px;">
+                                Company Name : Dyes and Chemical QC                                
+                            </td>
+                    </tr>
+                    <tr style="border:none;">
+                            <td colspan="15" align="center" style="border:none;font-size:12px; font-weight:bold">
+                                                            </td>
+                    </tr>
+                    <tr>
+                        <td colspan="6">&nbsp;</td>
+                        <td colspan="9" align="center"><b>Weighted Average Method</b></td>
+                    </tr> 
+                    <tr>
+                        <th width="50" rowspan="2">SL</th>
+                        <th width="80" rowspan="2">Trans Date</th>
+                        <th width="120" rowspan="2">Trans Ref No</th>
+                        <th width="100" rowspan="2">Trans Type</th>
+                        <th width="100" rowspan="2">Purpose</th>
+                        <th width="100" rowspan="2">Trans With</th>
+                        <th width="" colspan="3">Receive</th>
+                        <th width="" colspan="3">Issue</th>
+                        <th width="" colspan="3">Balance</th>                    
+                    </tr>
+                    <tr>
+                      <th width="80">Qnty</th>
+                      <th width="60">Rate</th>
+                      <th width="110">Value</th>
+                      <th width="80">Qnty</th>
+                      <th width="60">Rate</th>
+                      <th width="110">Value</th>
+                      <th width="80">Qnty</th>
+                      <th width="60">Rate</th>
+                      <th width="">Value</th>
+                  </tr>
+                </thead>
+           </table>  
+          <div style="width:1330px; overflow-y:scroll; max-height:250px" id="scroll_body" > 
+          	<table style="width:1310px" border="1" cellpadding="2" cellspacing="0" class="rpt_table" rules="all" id="table_body"  >   
+						 
+                                    <thead>
+										<tr>
+											<td colspan="9"><b>Product ID : 5045 , Care Label, Woven Lebel, Item Group# Care Label, UOM# Dzn</b></td>
+											<td colspan="6" align="center"></td>
+										</tr>
+									</thead> 
+																	<tr bgcolor="#FFFFFF" style="color:#000000" onClick="change_color('tr_1','#FFFFFF')" id="tr_1">
+									<td width="50">1</td>								
+									<td width="80">28-06-2015</td>                                 
+									<td width="120"><p>OG-TRE-15-00018</p></td>
+									<td width="100"><p>Receive</p></td>
+									<td width="100"><p></p></td>
+                                    
+									                                    
+                                    <td width="100"><p></p></td> 
+                                    <td width="80" align="right">100.00</td>
+									<td width="60" align="right">8.00</td>
+									<td width="110" align="right">800.00</td>              
+									
+									<td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>
+									 
+							<td width="80" align="right">100.00</td>
+							<td width="60" align="right">8.00</td>
+							<td width="" align="right">800.00</td>              
+							</tr>
+							
+							                                <tr bgcolor="#E9F3FF" style="color:#000000" onClick="change_color('tr_2','#E9F3FF')" id="tr_2">
+									<td width="50">2</td>								
+									<td width="80">28-06-2015</td>                                 
+									<td width="120"><p>OG-TRE-15-00019</p></td>
+									<td width="100"><p>Receive</p></td>
+									<td width="100"><p></p></td>
+                                    
+									                                    
+                                    <td width="100"><p></p></td> 
+                                    <td width="80" align="right">50.00</td>
+									<td width="60" align="right">16.00</td>
+									<td width="110" align="right">800.00</td>              
+									
+									<td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>
+									 
+							<td width="80" align="right">150.00</td>
+							<td width="60" align="right">10.67</td>
+							<td width="" align="right">1,600.00</td>              
+							</tr>
+                                
+                                
+                                                                <tr bgcolor="#FFFFFF" style="color:#000000" onClick="change_color('tr_3','#FFFFFF')" id="tr_3">
+									<td width="50">3</td>								
+									<td width="80"></td>                                 
+									<td width="120"><p></p></td>
+									<td width="100"><p>Item Transfer Issue</p></td>
+									<td width="100"><p></p></td>
+                                    
+									                                    
+                                    <td width="100"><p>MARIA KNITTING</p></td> 
+                                    <td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>              
+									
+									<td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>
+									 
+							<td width="80" align="right">150.00</td>
+							<td width="60" align="right">10.67</td>
+							<td width="" align="right">1,600.00</td>              
+							</tr>
+                                
+                                
+                                                                <tr bgcolor="#E9F3FF" style="color:#000000" onClick="change_color('tr_4','#E9F3FF')" id="tr_4">
+									<td width="50">4</td>								
+									<td width="80"></td>                                 
+									<td width="120"><p></p></td>
+									<td width="100"><p>Item Transfer Receive</p></td>
+									<td width="100"><p></p></td>
+                                    
+									                                    
+                                    <td width="100"><p></p></td> 
+                                    <td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>              
+									
+									<td width="80" align="right"></td>
+									<td width="60" align="right"></td>
+									<td width="110" align="right"></td>
+									 
+							<td width="80" align="right">150.00</td>
+							<td width="60" align="right">10.67</td>
+							<td width="" align="right">1,600.00</td>              
+							</tr>
+                                
+                                
+                                 <!---- END FOREACH LOOP-----> 
+					
+                     
+					<tr class="tbl_bottom">
+						<td colspan="6" align="right">Total</td>
+						<td align="right" >150.00</td><td></td><td align="right" >1,600.00</td>
+						<td align="right" >0.00</td><td></td><td align="right" >0.00</td>                                    
+						<td>&nbsp;</td><td></td><td>&nbsp;</td>
+					</tr>  
+				</table> 
+			</div>  
+		</div>    
+	</fieldset>  
+    

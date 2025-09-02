@@ -1,0 +1,128 @@
+ALTER TABLE `wo_booking_mst` CHANGE `booking_no_prefix` `booking_no_prefix` VARCHAR( 12 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `booking_no` `booking_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `po_break_down_id` `po_break_down_id` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `attention` `attention` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL; 
+
+
+ALTER TABLE `wo_booking_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `booking_no` `booking_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `item_size` `item_size` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `construction` `construction` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `copmposition` `copmposition` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `dia_width` `dia_width` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `description` `description` VARCHAR( 250 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `brand_supplier` `brand_supplier` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `cons_break_down` `cons_break_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+
+
+ALTER TABLE `wo_po_break_down` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `po_number` `po_number` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `details_remarks` `details_remarks` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `delay_for` `delay_for` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `grouping` `grouping` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `insert_date` `insert_date` DATETIME NULL 
+
+
+ALTER TABLE `wo_po_details_master` CHANGE `job_no_prefix` `job_no_prefix` VARCHAR( 10 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `style_ref_no` `style_ref_no` VARCHAR( 20 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `style_description` `style_description` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `remarks` `remarks` VARCHAR( 500 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `status_active` `status_active` TINYINT( 1 ) NOT NULL DEFAULT '1'
+
+ALTER TABLE `wo_po_accessories_approval_info` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `accessories_comments` `accessories_comments` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+
+ALTER TABLE `wo_po_color_size_breakdown` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL  
+
+ALTER TABLE `wo_po_details_mas_set_details` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_po_embellishment_approval_info` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `embellishment_comments` `embellishment_comments` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+
+ALTER TABLE `wo_po_lapdip_approval_info` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+							
+ALTER TABLE `wo_pre_cost_fabric_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `construction` `construction` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `composition` `composition` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `fabric_description` `fabric_description` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `cons_breack_down` `cons_breack_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `msmnt_break_down` `msmnt_break_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `color_break_down` `color_break_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `yarn_breack_down` `yarn_breack_down` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `marker_break_down` `marker_break_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL					
+
+CHANGE `lapdip_no` `lapdip_no` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `lapdip_comments` `lapdip_comments` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 				
+
+
+ALTER TABLE `wo_po_sample_approval_info` CHANGE `job_no_mst` `job_no_mst` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `sample_comments` `sample_comments` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `inserted_by` `inserted_by` INT NULL DEFAULT '0' COMMENT 'Employee Code',
+CHANGE `updated_by` `updated_by` INT NULL DEFAULT '0' COMMENT 'Employee Code'
+
+ALTER TABLE `wo_trim_book_con_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `item_size` `item_size` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+
+ALTER TABLE `wo_booking_terms_condition` CHANGE `booking_no` `booking_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `terms` `terms` VARCHAR( 500 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_comarci_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_commiss_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_embe_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_fab_conv_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `color_break_down` `color_break_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_fab_yarnbreakdown` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_fab_yarn_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_mst` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `incoterm_place` `incoterm_place` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `machine_line` `machine_line` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `prod_line_hr` `prod_line_hr` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `remarks` `remarks` VARCHAR( 500 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cost_sum_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL
+
+
+ALTER TABLE `wo_pre_cost_trim_cost_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `description` `description` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `brand_sup_ref` `brand_sup_ref` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `cons_breack_down` `cons_breack_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL
+
+ALTER TABLE `wo_pre_cost_trim_co_cons_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `item_size` `item_size` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `place` `place` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cos_fab_co_avg_con_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `dia_width` `dia_width` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `item_size` `item_size` VARCHAR( 50 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_pre_cos_fab_co_color_dtls` CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `gmts_color` `gmts_color` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+
+ALTER TABLE `wo_non_ord_samp_booking_mst` CHANGE `booking_no_prefix` `booking_no_prefix` VARCHAR( 12 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `booking_no` `booking_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `job_no` `job_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `po_break_down_id` `po_break_down_id` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `attention` `attention` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 
+
+ALTER TABLE `wo_non_ord_samp_booking_dtls` CHANGE `booking_no` `booking_no` VARCHAR( 25 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `construction` `construction` VARCHAR( 150 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `composition` `composition` VARCHAR( 200 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `fabric_description` `fabric_description` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `item_size` `item_size` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `dia_width` `dia_width` VARCHAR( 100 ) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL ,
+CHANGE `yarn_breack_down` `yarn_breack_down` TEXT CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL 

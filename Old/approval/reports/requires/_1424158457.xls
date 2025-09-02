@@ -1,0 +1,295 @@
+        <fieldset style="width:1580px;">
+        	<table cellpadding="0" cellspacing="0" width="100%">
+                <tr>
+                   <td align="center" width="100%" colspan="13" style="font-size:16px"><strong>Pre-costing approval report</strong></td>
+                </tr>
+                <tr>
+                   <td align="center" width="100%" colspan="13" style="font-size:16px"><strong></strong></td>
+                </tr>
+            </table>	
+            <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1560" class="rpt_table" >
+                <thead>
+                    <th width="40">SL</th>
+                    <th width="100">Job No</th>
+                    <th width="80">Buyer Name</th>
+                    <th width="110">Dealing Merchant</th>
+                    <th width="50">Image</th>
+                    <th width="50">File</th>
+                    <th width="170">Order No</th>
+                    <th width="80">Shipment Date (Min)</th>
+                    <th width="120">Costing Date</th>
+                    
+                    <th width="130">Signatory</th>
+                    <th width="130">Designation</th>
+                    <th width="100">IP Address</th>
+                    <th width="100">Approval Date</th>
+                    <th width="100">Approval Time</th>
+                    <th>Approve No</th>
+                </thead>
+            </table>
+			<div style="width:1560px; overflow-y:scroll; max-height:330px;" id="scroll_body">
+                <table cellspacing="0" cellpadding="0" border="1" rules="all" width="1542" class="rpt_table" id="tbl_list_search">
+                    <tbody>
+                        										<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+																					<td width="40" rowspan="3">1</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00262',8,'asro','02-FEB-15','preCostRpt')"  >FAL-15-00262</a></p></td>
+											<td width="80" rowspan="3"><p>AX AB&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>AKH Hayder&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00262','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00262','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00262',8,'asro','02-FEB-15','preCostRpt2')"  >asro-4</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>26-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00262',8,'asro','02-FEB-15','bomRpt')"  >02-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>17-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>12:36:46 PM&nbsp;</p></td>
+											<td><p>&nbsp;1&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_1','#FFFFFF')" id="tr_1"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+																					<td width="40" rowspan="3">2</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00259',37,'FG','16-FEB-15','preCostRpt')"  >FAL-15-00259</a></p></td>
+											<td width="80" rowspan="3"><p>Aldi&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>AKH Hayder&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00259','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00259','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00259',37,'FG','16-FEB-15','preCostRpt2')"  >FG</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>25-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00259',37,'FG','16-FEB-15','bomRpt')"  >16-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>16-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>04:13:30 PM&nbsp;</p></td>
+											<td><p>&nbsp;1&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_2','#E9F3FF')" id="tr_2"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_3','#FFFFFF')" id="tr_3"> 
+																					<td width="40" rowspan="3">3</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00219',2,'HM','12-FEB-15','preCostRpt')"  >FAL-15-00219</a></p></td>
+											<td width="80" rowspan="3"><p>HnM&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>AKH Hayder&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00219','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00219','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00219',2,'HM','12-FEB-15','preCostRpt2')"  >g-1</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>28-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00219',2,'HM','12-FEB-15','bomRpt')"  >12-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>12-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>02:19:40 PM&nbsp;</p></td>
+											<td><p>&nbsp;1&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_3','#FFFFFF')" id="tr_3"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_3','#FFFFFF')" id="tr_3"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_4','#E9F3FF')" id="tr_4"> 
+																					<td width="40" rowspan="3">4</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00217',1,'TT-89','12-FEB-15','preCostRpt')"  >FAL-15-00217</a></p></td>
+											<td width="80" rowspan="3"><p>TT&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>Mahbub&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00217','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00217','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00217',1,'TT-89','12-FEB-15','preCostRpt2')"  >TT-89</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>28-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00217',1,'TT-89','12-FEB-15','bomRpt')"  >12-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>12-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>02:19:24 PM&nbsp;</p></td>
+											<td><p>&nbsp;1&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_4','#E9F3FF')" id="tr_4"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_4','#E9F3FF')" id="tr_4"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_5','#FFFFFF')" id="tr_5"> 
+																					<td width="40" rowspan="3">5</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00198',2,'HnM-1','07-FEB-15','preCostRpt')"  >FAL-15-00198</a></p></td>
+											<td width="80" rowspan="3"><p>HnM&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>Mahbub&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00198','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00198','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00198',2,'HnM-1','07-FEB-15','preCostRpt2')"  >HnM-1</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>25-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00198',2,'HnM-1','07-FEB-15','bomRpt')"  >07-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>12-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>02:19:44 PM&nbsp;</p></td>
+											<td><p>&nbsp;1&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_5','#FFFFFF')" id="tr_5"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#FFFFFF" onClick="change_color('tr_5','#FFFFFF')" id="tr_5"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_6','#E9F3FF')" id="tr_6"> 
+																					<td width="40" rowspan="3">6</td>
+											<td width="100" rowspan="3" align="center"><p><a href="##" onClick="generate_report('1','FAL-15-00180',1,'TT-1','03-FEB-15','preCostRpt')"  >FAL-15-00180</a></p></td>
+											<td width="80" rowspan="3"><p>TT&nbsp;</p></td>
+                                            <td width="110" rowspan="3"><p>Mr. Nasir Ahmed&nbsp;</p></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00180','img');">View</a></td>
+                                            <td width="50" rowspan="3" align="center"><a href="##" onClick="openImgFile('FAL-15-00180','file');">View</a></td>
+											<td width="170" rowspan="3">
+                                            	<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00180',1,'TT-1','03-FEB-15','preCostRpt2')"  >TT-1</a>
+                                                		                                                </p>
+                                            </td>
+                                            <td width="80" rowspan="3" align="center"><p>25-FEB-15</p></td>
+											<td width="120" rowspan="3">
+												<p>
+                                                	                                                			<a href="##" onClick="generate_report('1','FAL-15-00180',1,'TT-1','03-FEB-15','bomRpt')"  >03-FEB-15</a>
+                                                		                                                	
+                                                </p>
+											</td>
+                                            
+																					<td width="130"><p>logic&nbsp;</p></td>
+                                            <td width="130"><p>Engineer &nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>12-Feb-2015&nbsp;</p></td>
+											<td width="100" align="center"><p>02:20:16 PM&nbsp;</p></td>
+											<td><p>&nbsp;2&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_6','#E9F3FF')" id="tr_6"> 
+																					<td width="130"><p>Fakir Nafizuzzaman&nbsp;</p></td>
+                                            <td width="130"><p>Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+																			<tr bgcolor="#E9F3FF" onClick="change_color('tr_6','#E9F3FF')" id="tr_6"> 
+																					<td width="130"><p>Debasish Kumar Saha&nbsp;</p></td>
+                                            <td width="130"><p>Executive Director&nbsp;</p></td>
+                                            <td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td width="100" align="center"><p>&nbsp;</p></td>
+											<td><p>&nbsp;&nbsp;</p></td>
+										</tr>
+									                    </tbody>
+                </table>
+			</div>
+      	</fieldset>      
+	

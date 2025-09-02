@@ -1,0 +1,69 @@
+        <div align="center">
+         <fieldset style="width:950px;">
+            <table cellpadding="0" cellspacing="0" width="930">
+                <tr  class="form_caption" style="border:none;">
+                   <td align="center" width="100%" colspan="8" style="font-size:20px"><strong>Receivable Statement</strong></td>
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                   <td align="center" width="100%" colspan="8" style="font-size:16px"><strong>Dyes and Chemical QC</strong></td>
+                </tr>
+                <tr class="form_caption" style="border:none;">
+                    <td align="center" width="100%" colspan="8" style="font-size:12px">
+                         As On 12-10-2015                    </td>
+                </tr>
+            </table>
+            <table width="927" border="1" cellpadding="0" cellspacing="0" rules="all" class="rpt_table">
+                <thead>
+                    <th width="40">SL</th>
+                    <th width="160">Party</th>
+                    <th width="150">Bill Type</th>
+                    <th width="120">Inv. Amount (Debit)</th>
+                    <th width="120">Receive (Credit)</th>
+                    <th width="120">Non-Cash /LC (Credit)</th>
+                    <th>Balance</th>
+                </thead>
+            </table>
+        <div style="max-height:300px; overflow-y:scroll; width:930px" id="scroll_body">
+            <table width="910" border="1" class="rpt_table" rules="all" id="table_body">
+                                    <tr bgcolor="#FFFFFF" onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+							                             <td width="40" rowspan="" >1</td>
+                             <td width="160" rowspan="" >Tom Tailor</td>
+                                                          <td width="150" ><p>Knitting</p></td>
+							                           
+                             <td width="120" align="right" >89710.00</td>
+                             <td width="120" align="right" >0.00</td>
+                             <td width="120" align="right" >0.00</td>
+                             <td align="right">89710.00</td>
+                        </tr>
+                                            <tr bgcolor="#E9F3FF" onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+							                             <td width="40" rowspan="" >2</td>
+                             <td width="160" rowspan="" >s.Oliver</td>
+                                                          <td width="150" ><p>Knitting</p></td>
+							                           
+                             <td width="120" align="right" >62698.75</td>
+                             <td width="120" align="right" >0.00</td>
+                             <td width="120" align="right" >0.00</td>
+                             <td align="right">62698.75</td>
+                        </tr>
+                                            <tr bgcolor="#FFFFFF" onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+							                             <td width="40" rowspan="" >3</td>
+                             <td width="160" rowspan="" >BIZZBEE</td>
+                                                          <td width="150" ><p>Knitting</p></td>
+							                           
+                             <td width="120" align="right" >9600.00</td>
+                             <td width="120" align="right" >9600.00</td>
+                             <td width="120" align="right" >0.00</td>
+                             <td align="right">0.00</td>
+                        </tr>
+                                    <tr class="tbl_bottom">
+                    <td colspan="3" align="right"><b>Total:</b></td>
+                    <td align="right"><b>162,008.75</b></td>
+                    <td align="right"><b>9,600.00</b></td>
+                    <td align="right"><b>0.00</b></td>
+                    <td align="right"><b>152,408.75</b></td>
+                </tr>
+            </table>
+            </div>
+            </fieldset>
+        </div>
+		

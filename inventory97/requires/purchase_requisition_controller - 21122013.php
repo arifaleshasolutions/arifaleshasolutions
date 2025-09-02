@@ -1,0 +1,848 @@
+<?php
+header('Content-type:text/html; charset=utf-8');
+session_start();
+if( $_SESSION['logic_erp']['user_id'] == "" ) header("location:login.php");
+
+include('../../includes/common.php');
+
+$permission=$_SESSION['page_permission'];
+$data=$_REQUEST['data'];
+$action=$_REQUEST['action'];
+$user_id=$_SESSION['logic_erp']['user_id'];
+
+if ($action=="load_drop_down_location")
+{
+	echo create_drop_down( "cbo_location_name", 160,"select id,location_name from lib_location where company_id=$data and is_deleted=0  and status_active=1","id,location_name", 1, "-- Select --", $selected, "" );
+}
+
+if ($action=="load_drop_down_division")
+{
+	echo create_drop_down( "cbo_division_name", 160,"select id,division_name from lib_division where company_id=$data and is_deleted=0  and status_active=1","id,division_name", 1, "-- Select --", $selected, "load_drop_down( 'requires/purchase_requisition_controller', this.value, 'load_drop_down_department','department_td');" );
+}
+
+if ($action=="load_drop_down_department")
+{
+	echo create_drop_down( "cbo_department_name", 160,"select id,department_name from lib_department where division_id=$data and is_deleted=0 and status_active=1","id,department_name", 1, "-- Select --", $selected, "load_drop_down( 'requires/purchase_requisition_controller', this.value, 'load_drop_down_section','section_td');" );
+}
+
+if ($action=="load_drop_down_section")
+{
+	echo create_drop_down( "cbo_section_name", 160,"select id,section_name from lib_section where department_id=$data and is_deleted=0 and status_active=1","id,section_name", 1, "-- Select --", $selected, "" );
+}
+
+if ($action=="load_drop_down_stor")
+{
+	$data=explode("_",$data);
+	 echo create_drop_down( "cbo_store_name", 160,"select a.id,a.store_name,b.store_location_id,b.category_type from lib_store_location a, lib_store_location_category b where a.id=b.store_location_id and b.category_type=$data[0] and a.is_deleted=0 and a.company_id='$data[1]' and a.status_active=1","id,store_name", 1, "-- Select --", $selected, "" );
+}
+
+if ($action=="purchase_requisition_popup")
+{
+ 	echo load_html_head_contents("Popup Info","../../", 1, 1, $unicode,'','');
+	extract($_REQUEST); 
+?>
+<script>
+	  function js_set_value(id)
+	  {
+		  document.getElementById('selected_job').value=id;
+		  parent.emailwindow.hide();
+	  }
+</script>
+</head>
+<body>
+<div align="center" style="width:100%;" >
+<form name="purchaserequisition_2"  id="purchaserequisition_2" autocomplete="off">
+	<table width="800" cellspacing="0" cellpadding="0" border="0" class="rpt_table" align="center">
+    	<tr>
+        	<td align="center" width="100%">
+            	<table  cellspacing="0" cellpadding="0" border="0" class="rpt_table" align="center">
+                    <thead>                	 
+                        <th width="150">Company Name</th>
+                        <th width="150">Item Category</th>
+                        <th width="200">Date Range</th>
+                        <th><input type="reset" name="reset" id="reset" class="formbutton" value="Reset" style="width:100px;" /></th>            
+                    </thead>
+        			<tr>
+                    	<td> <input type="hidden" id="selected_job">
+							<? 
+								echo create_drop_down( "cbo_company_name", 172, "select id,company_name from lib_company comp where status_active =1 and is_deleted=0 $company_cond order by company_name","id,company_name", 1, "-- Select Company --", $cbo_company_name, ""); 
+                            ?>
+                    	</td>
+                   		<td>
+							<? 
+								echo create_drop_down( "cbo_item_category_id", 170,$item_category,"", 1, "-- Select --", $selected, "","","","","","1,2,3,4,12,13,14");   	 
+                            ?>
+                        </td>
+                    	<td>
+                            <input name="txt_date_from" id="txt_date_from" class="datepicker" style="width:70px">
+                            <input name="txt_date_to" id="txt_date_to" class="datepicker" style="width:70px">
+					 	</td> 
+                        <td align="center">
+                            <input type="button" name="button2" class="formbutton" value="Show" onClick="show_list_view ( document.getElementById('cbo_company_name').value+'_'+document.getElementById('cbo_item_category_id').value+'_'+document.getElementById('txt_date_from').value+'_'+document.getElementById('txt_date_to').value, 'purchase_requisition_list_view', 'search_div', 'purchase_requisition_controller', 'setFilterGrid(\'list_view\',-1)')" style="width:100px;" />
+                       </td>
+        			</tr>
+             	</table>
+          	</td>
+        </tr>
+        <tr>
+            <td  align="center" height="40" valign="middle">
+				<? echo load_month_buttons(1);  ?>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top" id="search_div"> 
+            </td>
+        </tr>
+    </table>    
+    </form>
+   </div>
+</body>           
+<script src="../../includes/functions_bottom.js" type="text/javascript"></script>
+</html>
+<?
+}
+
+if($action=="purchase_requisition_list_view")
+{	
+	$data=explode('_',$data);
+	if ($data[0]!=0) $company=" and company_id='$data[0]'"; else { echo "Please Select Company First."; die; }
+	if ($data[1]!=0) $item_category_id=" and item_category_id='$data[1]'"; else { echo "Please Select item category."; die; }
+	if ($data[2]!="" &&  $data[3]!="") $order_rcv_date = " and requisition_date between '".change_date_format($data[2], "yyyy-mm-dd", "-")."' and '".change_date_format($data[3], "yyyy-mm-dd", "-")."'"; else $order_rcv_date ="";
+	
+	 $sql= "select id,requ_prefix_num,requisition_date,company_id,item_category_id,location_id,department_id,section_id,manual_req from inv_purchase_requisition_mst where status_active=1 and is_deleted=0 $company  $item_category_id $order_rcv_date";
+	 
+	$company=return_library_array( "select id, company_name from lib_company",'id','company_name');
+	$location=return_library_array("select id,location_name from lib_location",'id','location_name');
+	$department=return_library_array("select id,department_name from lib_department",'id','department_name');
+	$section=return_library_array("select id,section_name from lib_section",'id','section_name');
+	
+	$arr=array (2=>$company,3=>$item_category,4=>$location,5=>$department,6=>$section);
+	
+	echo  create_list_view("list_view", "Requisition No,Requisition Date,Company,Item Category,Location,Department,Section,Manual Req", "80,80,100,100,100,90,90,80","850","350",0, $sql , "js_set_value", "id", "",1,"0,0,company_id,item_category_id,location_id,department_id,section_id,0", $arr , "requ_prefix_num,requisition_date,company_id,item_category_id,location_id,department_id,section_id,manual_req","purchase_requisition_controller","",'0,3,0,0,0,0,0,0') ;	
+	 
+} 
+
+if ($action=="load_php_requ_popup_to_form")
+{
+	 $nameArray=sql_select( "select id,requ_no,company_id,item_category_id,location_id,division_id,department_id,section_id,requisition_date,store_name,pay_mode,source,cbo_currency,delivery_date,remarks,manual_req,is_approved from inv_purchase_requisition_mst where id='$data'" );
+	  
+  foreach ($nameArray as $row)
+  {	
+	  echo "document.getElementById('txt_requisition_no').value 		= '".$row[csf("requ_no")]."';\n";  
+	  echo "document.getElementById('cbo_company_name').value 			= '".$row[csf("company_id")]."';\n";  
+	  echo "$('#cbo_company_name').attr('disabled','true')".";\n";
+	  echo "document.getElementById('cbo_item_category_id').value 		= '".$row[csf("item_category_id")]."';\n";
+	  echo "show_list_view('".$row[csf("item_category_id")]."','item_category_details', 'item_category_div', 'requires/purchase_requisition_controller', '' );\n";
+	  echo "load_drop_down( 'requires/purchase_requisition_controller', document.getElementById('cbo_company_name').value, 'load_drop_down_location','location_td');\n";
+	  echo "document.getElementById('cbo_location_name').value			= '".$row[csf("location_id")]."';\n";
+	  echo "load_drop_down( 'requires/purchase_requisition_controller', document.getElementById('cbo_company_name').value, 'load_drop_down_division','division_td');\n"; 	
+	  echo "document.getElementById('cbo_division_name').value			= '".$row[csf("division_id")]."';\n"; 
+	  echo "load_drop_down( 'requires/purchase_requisition_controller', document.getElementById('cbo_division_name').value, 'load_drop_down_department','department_td');\n"; 
+	  echo "document.getElementById('cbo_department_name').value		= '".$row[csf("department_id")]."';\n";
+	  echo "load_drop_down( 'requires/purchase_requisition_controller', document.getElementById('cbo_department_name').value, 'load_drop_down_section','section_td');\n"; 
+	  echo "document.getElementById('cbo_section_name').value			= '".$row[csf("section_id")]."';\n"; 	
+	  echo "document.getElementById('txt_date_from').value				= '".change_date_format($row[csf("requisition_date")])."';\n"; 
+	  echo "load_drop_down( 'requires/purchase_requisition_controller', document.getElementById('cbo_item_category_id').value+'_'+document.getElementById('cbo_company_name').value, 'load_drop_down_stor','stor_td');\n";
+	  echo "document.getElementById('cbo_store_name').value				= '".$row[csf("store_name")]."';\n";
+	  echo "document.getElementById('cbo_pay_mode').value				= '".$row[csf("pay_mode")]."';\n"; 	
+	  echo "document.getElementById('cbo_source').value					= '".$row[csf("source")]."';\n"; 
+	  echo "document.getElementById('cbo_currency_name').value			= '".$row[csf("cbo_currency")]."';\n";
+	  echo "document.getElementById('txt_date_delivery').value				= '".change_date_format($row[csf("delivery_date")])."';\n"; 
+	  echo "document.getElementById('txt_remarks').value				= '".$row[csf("remarks")]."';\n";
+	   echo "document.getElementById('txt_manual_req').value			= '".$row[csf("manual_req")]."';\n";
+	  echo "document.getElementById('update_id').value          		= '".$row[csf("id")]."';\n";
+	  echo "document.getElementById('is_approved').value          		= '".$row[csf("is_approved")]."';\n";	
+	  
+	  if($row[csf("is_approved")]==1)
+	  {
+		 echo "$('#approved').text('Approved');\n"; 
+	  }
+	  else
+	  {
+		 echo "$('#approved').text('');\n";
+	  }
+	  
+	  echo "set_button_status(1, '".$_SESSION['page_permission']."', 'fnc_purchase_requisition',1);\n";	
+  }	
+}
+
+if ($action=="item_category_details")
+{
+	if($data==5 || $data==6 || $data==7 || $data==8 || $data==9 || $data==10 || $data==11)
+	{
+		$nameArray=sql_select( "select id,user_given_code_status from variable_settings_inventory where item_category_id='$data' and user_given_code_status=1 and status_active=1 and is_deleted=0" );
+		foreach ($nameArray as $row)
+	 	{
+			$user_given_code_status=$row['user_given_code_status'];
+		}
+?>
+ 
+<table class="rpt_table" width="890px" cellspacing="1" id="tbl_purchase_item">
+    <thead>
+        <th width="80">Item Account</th>
+        <th width="80">Item Group</th>
+        <th width="80">Item Group</th>
+        <th width="120">Item Description</th>
+        <th width="80">Item Size</th>
+        <th width="60">Required For</th>
+        <th width="50">Cons UOM</th>
+        <th width="50" class="must_entry_caption">Quantity</th>
+        <th width="50">Rate</th>
+        <th width="55">Amount</th>
+        <th width="50">Stock</th>
+        <th width="55">Re-Order Level</th>
+        <th width="60">Status</th>
+    </thead>
+    <tbody>
+        <tr class="general" >
+            <td>
+            <?
+            if($user_given_code_status==1)
+            {
+				?>
+					<input type="text" name="itemaccount_1" id="itemaccount_1" class="text_boxes" value="" style="width:80px;" maxlength="200" placeholder="Double click"  onDblClick="openmypage()" readonly />
+				<? 
+            } 
+            else
+            {
+				?>
+                    <input type="text" name="itemaccount_1" id="itemaccount_1" class="text_boxes" value="" style="width:80px;" maxlength="200" readonly/>      
+				<?
+            }
+            ?>
+            </td>
+            <td>
+            <?
+            if($user_given_code_status==1)
+            {
+				?>
+                    <input type="text" name="txtitemgroupid_1" id="txtitemgroupid_1" class="text_boxes" value="" style="width:80px;" maxlength="200" readonly/>
+				<?
+            }
+            else
+            {
+				?>
+                    <input type="text" name="txtitemgroupid_1" id="txtitemgroupid_1" class="text_boxes" value="" style="width:80px;" maxlength="200" readonly placeholder="Double click"  onDblClick="openmypage()"/>
+				<?
+            }
+            ?>
+            </td>
+            <td>
+                <input type="text" name="sub_group_1" id="sub_group_1" class="text_boxes" value="" style="width:80px;" maxlength="200" readonly />
+            </td>
+            <td>
+                <input type="text" name="itemdescription_1" id="itemdescription_1" class="text_boxes" value="" style="width:120px;" maxlength="200" readonly />
+            </td>
+            <td id="group_td">
+                <input type="hidden" name="hiddenid_1" id="hiddenid_1" />
+                <input type="text" name="itemsize_1" id="itemsize_1" class="text_boxes" value="" style="width:80px;" maxlength="200" readonly />
+                <input type="hidden" name="hiddenitemgroupid_1" id="hiddenitemgroupid_1" class="text_boxes" value="" style="width:100px;" maxlength="200" readonly />
+            </td>
+            <td>
+                <input type="text" name="txtreqfor_1" id="txtreqfor_1" class="text_boxes" value="" style="width:70px;" maxlength="200" />
+            </td> 
+            <td id="tduom_1">
+                <input type="text" name="txtuom_1" id="txtuom_1" class="text_boxes" value="" style="width:60px;" maxlength="200" readonly />
+                <input type="hidden" name="hiddentxtuom_1" id="hiddentxtuom_1" class="text_boxes" value="" style="width:60px;" maxlength="200" readonly />
+            </td> 
+            <td>
+                <input type="text" name="quantity_1" id="quantity_1" class="text_boxes_numeric" autocomplete="off" value="" style="width:60px;" onKeyUp="calculate_val()"/>
+            </td>
+            <td>
+                <input type="text" name="rate_1" id="rate_1" class="text_boxes_numeric" autocomplete="off" value="" style="width:50px;" onKeyUp="calculate_val()" />
+            </td>
+            <td>
+                <input type="text" name="amount_1" id="amount_1" class="text_boxes_numeric" autocomplete="off" value="" style="width:60px; text-align:right;" readonly />
+            </td>
+            <td>
+                <input type="text" name="stock_1" id="stock_1" class="text_boxes_numeric" value="" style="width:60px;" maxlength="200" readonly />
+            </td>
+            <td><input type="hidden" name="update_id" id="update_id" />
+                <input type="text" name="reorderlable_1" id="reorderlable_1" class="text_boxes_numeric" value="" style="width:60px;" maxlength="200" readonly />
+            </td>	
+            <td> 
+                <input type="hidden" name="item_1" id="item_1" value="" />
+                <input type="hidden" name="hidden_update_id" id="hidden_update_id" readonly= "readonly" /> <!-- for update --> 
+                <input type="hidden" name="txt_tot_row" id="txt_tot_row" class="text_boxes_numeric"  readonly= "readonly" value="0" />
+				<?php echo create_drop_down( "cbostatus_1", 70, $row_status,'', 0, '',1,0); ?> 
+            </td>
+        </tr>
+    </tbody>
+    </table>
+    <table width="100%">
+    	<tr><td>&nbsp;</td></tr>
+        <tr>
+            <td width="80%" height="20" valign="middle" align="center" class="button_container"> 
+                <?
+                    echo load_submit_buttons( $permission, "fnc_purchase_requisition_dtls", 0,0 ,"reset_form('purchaserequisition_3','','','','$(\'#tbl_purchase_item tbody tr:not(:first)\').remove();')",2) ;
+                ?>
+            </td>    
+        </tr>				
+    </table>
+<?
+	}
+}
+
+if ($action=="account_order_popup")
+{
+	echo load_html_head_contents("Item Creation popup", "../../", 1, 1,'','1','');	
+	extract($_REQUEST);
+?>
+<script>
+	 var selected_id = new Array, selected_name = new Array(); selected_attach_id = new Array();
+	 
+	 function check_all_data()
+		{
+			var tbl_row_count = document.getElementById( 'list_view' ).rows.length;
+			tbl_row_count = tbl_row_count - 1;
+
+			for( var i = 1; i <= tbl_row_count; i++ ) {
+				 eval($('#tr_'+i).attr("onclick"));  
+			}
+		}
+		
+	function toggle( x, origColor ) {
+			var newColor = 'yellow';
+			if ( x.style ) {
+				x.style.backgroundColor = ( newColor == x.style.backgroundColor )? origColor : newColor;
+			}
+		}
+		
+	function js_set_value(id)
+	{
+		var str=id.split("_");
+		toggle( document.getElementById( 'tr_' + str[0] ), '#FFFFFF' );
+		str=str[1];
+		if( jQuery.inArray(  str , selected_id ) == -1 ) {
+			selected_id.push( str );
+		}
+		else {
+			for( var i = 0; i < selected_id.length; i++ ) {
+				if( selected_id[i] == str  ) break;
+			}
+			selected_id.splice( i, 1 );
+		}
+		var id = '';
+		for( var i = 0; i < selected_id.length; i++ ) {
+			id += selected_id[i] + ',';
+		}
+		id = id.substr( 0, id.length - 1 );
+		
+		$('#item_1').val( id );
+	} 
+</script>
+
+</head>	
+<body>
+	<div align="center" style="width:100%" >
+	<form name="order_popup_1"  id="order_popup_1">
+	<fieldset style="width:900px"> 
+        <input type="hidden" id="item_1" />
+     <?
+	  $data=explode('_',$data);
+	  if ($data[0]!=0) $company=" and a.company_id='$data[0]'"; else { echo "Please Select Company First."; die; }
+	  if ($data[1]!=0) $item_category_list=" and a.item_category_id='$data[1]'"; else { echo "Please Select Item Category."; die; }
+	   
+	  $arr=array (1=>$item_category,5=>$unit_of_measurement,9=>$row_status);
+	  $sql="select a.id,a.item_account,a.item_category_id,a.item_description,a.item_size,a.item_group_id,a.unit_of_measure,a.current_stock,a.re_order_label,a.status_active,b.item_name from product_details_master a,lib_item_group b where a.item_group_id=b.id and a.is_deleted=0 $company $item_category_list ";
+	   
+	  echo  create_list_view ( "list_view","Item Account,Item Category,Item Description,Item Size,Item Group,Order UOM,Stock,ReOrder Level,Product ID,Status", "120,100,140,80,100,80,80,100,50,50","950","250",0, $sql, "js_set_value", "id", "", '', "0,item_category_id,0,0,0,unit_of_measure,0,0,0,status_active", $arr , "item_account,item_category_id,item_description,item_size,item_name,unit_of_measure,current_stock,re_order_label,id,status_active", "", 'setFilterGrid("list_view",-1);','0,0,0,0,0,0,1,1,1,0','',1 ); 
+    ?>
+	 </div>
+</body>           
+<script src="../../includes/functions_bottom.js" type="text/javascript"></script>
+</html>                                  
+<? 		
+}
+
+if ($action=="load_php_popup_to_form")
+{
+	$explode_data = explode("**",$data);
+	$data=$explode_data[0];
+	$table_row=$explode_data[1];
+	$item=$explode_data[2];
+	
+    if($data!="")
+	{
+	$nameArray=sql_select( "select a.id,a.item_account,a.sub_group_name,a.item_category_id,a.item_description,a.item_size,a.item_group_id,a.unit_of_measure,a.current_stock,a.re_order_label,a.status_active,b.item_name from product_details_master a,lib_item_group b where a.id in ($data) and a.status_active=1 and a.item_group_id=b.id");
+	foreach ($nameArray as $inf)
+		{
+			$table_row++;
+			$nameArray=sql_select( "select id,user_given_code_status from variable_settings_inventory where item_category_id='$item' and user_given_code_status=1 and status_active=1 and is_deleted=0" );
+			foreach ($nameArray as $row)
+			{
+				$user_given_code_status=$row['user_given_code_status'];
+			}
+		?>
+			<tr class="general" id="tr_<? echo $table_row; ?>">
+				<td>
+				<?
+				if($user_given_code_status==1)
+				{
+				?>
+		
+				 <input type="text" name="itemaccount_<? echo $table_row; ?>" id="itemaccount_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_account")]; ?>" style="width:70px;" maxlength="200" placeholder="Double click"  onDblClick="openmypage()" readonly />
+			   
+				<?
+				}
+				else
+				{
+				?>
+				 <input type="text" name="itemaccount_<? echo $table_row; ?>" id="itemaccount_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_account")]; ?>" style="width:70px;" maxlength="200" />
+				<?	
+				}
+				?>
+				</td>
+				<td>
+				 <?
+				if($user_given_code_status==1)
+				{
+				?>
+				<input type="text" name="itemdescription_<? echo $table_row; ?>" id="itemdescription_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_group_id")];?>" style="width:90px;" maxlength="200" readonly/>
+                
+				
+				 <?
+				}
+				else
+				{
+				?>
+                <input type="hidden" name="hiddenid_<? echo $table_row; ?>" id="hiddenid_<? echo $table_row; ?>" value="" />
+				<input type="text" name="txtitemgroupid_<? echo $table_row; ?>" id="txtitemgroupid_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_name")];?>" style="width:90px;" maxlength="200" readonly placeholder="Double click"  onDblClick="openmypage()" />
+				<input type="hidden" name="hiddenitemgroupid_<? echo $table_row; ?>" id="hiddenitemgroupid_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_group_id")];?>" style="width:90px;" maxlength="200" readonly placeholder="Double click"  onDblClick="openmypage()"  />
+				
+				<?	
+				}
+				?>
+				</td>
+                <td>
+				<input type="text" name="sub_group_<? echo $table_row; ?>" id="sub_group_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("sub_group_name")];?>" style="width:90px;" maxlength="200" readonly />
+				</td>
+				
+				<td id="group_td">
+				<input type="text" name="itemdescription_<? echo $table_row; ?>" id="itemdescription_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_description")];?>" style="width:130px;" maxlength="200" readonly />
+				<input type="hidden" name="hiddenitemgroupid_<? echo $table_row; ?>" id="hiddenitemgroupid_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_group_id")];?>" style="width:100px;" maxlength="200" readonly />
+				</td>
+                <td>
+				<input type="hidden" name="item_<? echo $table_row; ?>" id="item_<? echo $table_row; ?>" value="<? echo $inf[csf("id")];?>" />
+				<input type="text" name="itemsize_<? echo $table_row; ?>" id="itemsize_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("item_size")];?>" style="width:70px;" maxlength="200" readonly />
+				</td>
+                <td>
+                    <input type="text" name="txtreqfor_<? echo $table_row; ?>" id="txtreqfor_<? echo $table_row; ?>" class="text_boxes" value="<? //echo $inf[csf("unit_of_measure")];?>" style="width:70px;" maxlength="200" />
+                </td> 
+				<td id="tduom_1"><!--$unit_of_measurement[]-->
+				<input type="text" name="txtuom_<? echo $table_row; ?>" id="txtuom_<? echo $table_row; ?>" class="text_boxes" value="<? echo $unit_of_measurement[$inf[csf("unit_of_measure")]];?>" style="width:50px;" maxlength="200" readonly />
+				 <input type="hidden" name="hiddentxtuom_<? echo $table_row; ?>" id="hiddentxtuom_<? echo $table_row; ?>" class="text_boxes" value="<? echo $inf[csf("unit_of_measure")];?>" style="width:55px;" maxlength="200" readonly />
+				</td> 
+				<td>
+				<input type="text" name="quantity_<? echo $table_row; ?>" id="quantity_<? echo $table_row; ?>" class="text_boxes_numeric" autocomplete="off" value="" style="width:50px;" onKeyUp="calculate_val()"/>
+				</td>
+				<td>
+				<input type="text" name="rate_<? echo $table_row; ?>" id="rate_<? echo $table_row; ?>" class="text_boxes_numeric" autocomplete="off" value="" style="width:50px;" onKeyUp="calculate_val()"/>
+				</td>
+				<td>
+				<input type="text" name="amount_<? echo $table_row; ?>" id="amount_<? echo $table_row; ?>" class="text_boxes_numeric" autocomplete="off" value="" style="width:50px;" readonly/>
+				</td>
+				<td>
+				<input type="text" name="stock_<? echo $table_row; ?>" id="stock_<? echo $table_row; ?>" class="text_boxes_numeric" value="<? echo $inf[csf("current_stock")];?>" style="width:50px;" maxlength="200" readonly />
+				</td>
+				<td>
+				<input type="text" name="reorderlable_<? echo $table_row; ?>" id="reorderlable_<? echo $table_row; ?>" class="text_boxes_numeric" value="<? echo $inf[csf("re_order_label")];?>" style="width:60px;" maxlength="200" readonly />
+				</td>	
+				<td> 
+				<?php 
+				echo create_drop_down( "cbostatus_".$table_row, 60, $row_status,'', '', '',$inf[csf("status_active")],'',0,''); 
+				?> 
+				</td>
+			</tr>
+			<?
+		}
+	}
+}
+
+if ($action=="purchase_requisition_list_view_dtls")
+{
+	  $arr=array (4=>$unit_of_measurement,10=>$row_status); 
+	  $sql="select a.item_account,a.item_description,a.item_size,a.item_group_id,b.required_for,a.unit_of_measure,a.re_order_label,b.id,b.quantity,b.rate,b.amount,b.stock,b.status_active,c.item_name from product_details_master a, inv_purchase_requisition_dtls b, lib_item_group c where b.is_deleted=0 and b.mst_id='$data' and a.id=b.product_id and a.item_group_id=c.id";
+	  
+	  echo  create_list_view ("list_view","Item Account,Item Description,Item Size,Item Group,Required For,Cons UOM,Quantity,Rate,Amount,Stock,Re-Order Level,Status", "110,130,110,110,70,70,70,70,70,70,70,70","1060","300",0, $sql, "get_php_form_data", "id", "'order_details_form_data'", '', "0,0,0,0,0,unit_of_measure,0,0,0,0,0,status_active", $arr , "item_account,item_description,item_size,item_name,required_for,unit_of_measure,quantity,rate,amount,stock,re_order_label,status_active", "requires/purchase_requisition_controller", '','0,0,0,0,0,0,2,2,2,2,2,0','',0 ); 
+}
+
+if ($action=="order_details_form_data")
+{
+	  $nameArray=sql_select( "select a.id,a.required_for,a.quantity,a.rate,a.amount,a.stock,a.status_active,b.item_account,b.item_description,b.item_size,b.item_group_id,b.unit_of_measure,b.re_order_label,c.item_name from inv_purchase_requisition_dtls a,product_details_master b,lib_item_group c where a.id='$data' and a.is_deleted=0 and a.product_id=b.id and b.item_group_id=c.id" );
+	  
+  foreach ($nameArray as $row)
+  {	
+	  echo "document.getElementById('itemaccount_1').value 				= '".$row[csf("item_account")]."';\n";  
+	  echo "document.getElementById('itemdescription_1').value 			= '".$row[csf("item_description")]."';\n";  
+	  //echo "$('#cbo_company_name').attr('disabled','true')".";\n";
+	  echo "document.getElementById('itemsize_1').value 				= '".$row[csf("item_size")]."';\n";
+	  echo "document.getElementById('txtitemgroupid_1').value			= '".$row[csf("item_name")]."';\n";
+	  echo "document.getElementById('hiddenitemgroupid_1').value		= '".$row[csf("item_group_id")]."';\n";
+	  echo "document.getElementById('txtreqfor_1').value				= '".$row[csf("required_for")]."';\n";
+	  echo "document.getElementById('txtuom_1').value					= '".$unit_of_measurement[$row[csf("unit_of_measure")]]."';\n";
+	  echo "document.getElementById('hiddentxtuom_1').value				= '".$row[csf("unit_of_measure")]."';\n"; 
+	  echo "document.getElementById('quantity_1').value					= '".$row[csf("quantity")]."';\n";
+	  echo "document.getElementById('rate_1').value						= '".$row[csf("rate")]."';\n"; 	
+	  echo "document.getElementById('amount_1').value					= '".$row[csf("amount")]."';\n";
+	  echo "document.getElementById('stock_1').value					= '".$row[csf("stock")]."';\n"; 	
+	  echo "document.getElementById('reorderlable_1').value				= '".$row[csf("re_order_label")]."';\n"; 
+	  echo "document.getElementById('cbostatus_1').value				= '".$row[csf("status_active")]."';\n";
+	  echo "document.getElementById('hiddenid_1').value          		= '".$row[csf("id")]."';\n";
+	  echo "set_button_status(1, '".$_SESSION['page_permission']."', 'fnc_purchase_requisition_dtls',2);\n";
+	  //echo "set_button_status(1, '".$_SESSION['page_permission']."', 'fnc_capacity_calculation',1);\n";
+  }	
+}
+
+if ($action=="save_update_delete")
+{
+	$process = array( &$_POST );
+	extract(check_magic_quote_gpc( $process )); 
+	
+	if ($operation==0)  // Insert Here=======================================================
+		{
+			  $con = connect();
+			  if($db_type==0)
+			  {
+				  mysql_query("BEGIN");
+			  }
+			  $new_requ_no=explode("*",return_mrr_number( str_replace("'","",$cbo_company_name), '','RQSN', date("Y",time()), 5, "select requ_no_prefix,requ_prefix_num from inv_purchase_requisition_mst where company_id=$cbo_company_name order by requ_prefix_num desc ", "requ_no_prefix", "requ_prefix_num" ));
+			 // print_r($new_requ_no);
+			  
+			  $id=return_next_id("id","inv_purchase_requisition_mst",1);
+			  $field_array="id,requ_no,requ_no_prefix,requ_prefix_num,company_id,item_category_id,location_id,division_id,department_id,section_id,requisition_date,store_name,pay_mode,source,cbo_currency,delivery_date,remarks,manual_req,inserted_by,insert_date,status_active,is_deleted";
+			  $data_array="(".$id.",'".$new_requ_no[0]."','".$new_requ_no[1]."',".$new_requ_no[2].",".$cbo_company_name.",".$cbo_item_category_id.",".$cbo_location_name.",".$cbo_division_name.",".$cbo_department_name.",".$cbo_section_name.",".$txt_date_from.",".$cbo_store_name.",".$cbo_pay_mode.",".$cbo_source.",".$cbo_currency_name.",".$txt_date_delivery.",".$txt_remarks.",".$txt_manual_req.",".$_SESSION['logic_erp']['user_id'].",'".$pc_date_time."',1,0)";
+			  $rID=sql_insert("inv_purchase_requisition_mst",$field_array,$data_array,1);
+			//echo $rID; die;
+			  if($db_type==0)
+			  {
+				  if($rID ){
+					  mysql_query("COMMIT"); 
+					  echo "0**".str_replace("'", '', $new_requ_no[0])."**".$id; 
+				  }
+				  else{
+					  mysql_query("ROLLBACK"); 
+					  echo "10**".$id;
+				  }
+			  }
+			  disconnect($con);
+			  die;
+		}
+		
+	else if ($operation==1)   // Update Here==================================================================
+	{
+		  $con = connect();
+		  if($db_type==0)
+		  {
+			  mysql_query("BEGIN");
+		  }
+		
+  $field_array="company_id*item_category_id*location_id*division_id*department_id*section_id*requisition_date*store_name*pay_mode*source*cbo_currency*delivery_date*remarks*manual_req*updated_by*update_date";
+  
+  $data_array="".$cbo_company_name."*".$cbo_item_category_id."*".$cbo_location_name."*".$cbo_division_name."*".$cbo_department_name."*".$cbo_section_name."*".$txt_date_from."*".$cbo_store_name."*".$cbo_pay_mode."*".$cbo_source."*".$cbo_currency_name."*".$txt_date_delivery."*".$txt_remarks."*".$txt_manual_req."*".$_SESSION['logic_erp']['user_id']."*'".$pc_date_time."'";
+
+  $rID=sql_update("inv_purchase_requisition_mst",$field_array,$data_array,"id",$update_id,1);
+//print_r($rID);die;
+
+		if($db_type==0)
+		  {
+			  if($rID)
+			  {
+				  mysql_query("COMMIT");  
+				  echo "1**".str_replace("'",'',$txt_requisition_no)."**".str_replace("'",'',$update_id);
+			  }
+			  else
+			  {
+				  mysql_query("ROLLBACK"); 
+				  echo "10**".str_replace("'",'',$txt_requisition_no)."**".str_replace("'",'',$update_id);
+			  }
+		  }
+		  disconnect($con);
+		  die;	
+	}
+	
+	else if ($operation==2)   
+	{
+		$con = connect();
+		  if($db_type==0)
+		  {
+			  mysql_query("BEGIN");
+		  }
+
+		$field_array="status_active*is_deleted";
+		$data_array="'2'*'1'";
+		$rID=sql_delete("inv_purchase_requisition_mst",$field_array,$data_array,"requ_no","".$txt_requisition_no."",1);
+		
+		  if($db_type==0)
+		  {
+			  if($rID)
+			  {
+				  mysql_query("COMMIT");  
+				  echo "2**";
+			  }
+			  else
+			  {
+				  mysql_query("ROLLBACK"); 
+				  echo "10**".str_replace("'",'',$txt_requisition_no)."**".str_replace("'",'',$update_id);
+			  }
+		  }
+		  disconnect($con);
+		  die;
+	}
+}
+
+if ($action=="save_update_delete_dtls")
+{
+	$process = array( &$_POST );
+	extract(check_magic_quote_gpc( $process )); 
+	  if ($operation==0)  // Insert Here==================================================================
+	  {
+		  $con = connect();
+		  if($db_type==0)
+		  {
+			  mysql_query("BEGIN");
+		  }
+		  
+		  $id=return_next_id( "id", "inv_purchase_requisition_dtls",1);
+		  $field_array ="id,mst_id,product_id,required_for,cons_uom,quantity,rate,amount,stock,inserted_by,insert_date,status_active,is_deleted";
+		  //$i=1;
+		  for($i=1; $i<=$tot_row; $i++)
+			  {
+				  $item_account="itemaccount_".$i;
+				  $item_description="itemdescription_".$i;
+				  $item_size="itemsize_".$i;
+				  $item_group_id="hiddenitemgroupid_".$i;
+				  $txtreqfor="txtreqfor_".$i;
+				  //$txt_uom="txtuom_".$i;
+				  $hidden_txtuom="hiddentxtuom_".$i;
+				  $quantity="quantity_".$i;
+				  $rate="rate_".$i;
+				  $amount="amount_".$i;
+				  $stock="stock_".$i;
+				  $reorder_lable="reorderlable_".$i;
+				  $cbo_status="cbostatus_".$i;
+				  $item_id="item_".$i;
+				  
+				if($$quantity!="")
+				{
+				  if ($i!=1) $data_array .=",";
+				  $data_array .="(".$id.",".$update_id.",".$$item_id.",".$$txtreqfor.",".$$hidden_txtuom.",".$$quantity.",".$$rate.",".$$amount.",".$$stock.",".$_SESSION['logic_erp']['user_id'].",'".$pc_date_time."',".$$cbo_status.",0)";
+				  $id=$id+1;
+				}
+			  }
+			 //echo "insert into inv_purchase_requisition_dtls (".$field_array.") values ".$data_array; die;
+		  $rID=sql_insert("inv_purchase_requisition_dtls",$field_array,$data_array,0);
+			  if($db_type==0)
+			  {
+				  if($rID ){
+					  mysql_query("COMMIT");  
+					  //echo "0**".$update_id;
+					  echo "0**".str_replace("'", '', $update_id);
+				  }
+				  else{
+					  mysql_query("ROLLBACK"); 
+					  echo "10**".str_replace("'", '', $update_id);
+				  }
+			  }
+			  disconnect($con);
+			  die;
+	  }
+	
+	else if ($operation==1)  // Update Here===============================================
+	{
+		  $con = connect();
+		  if($db_type==0)
+		  {
+			  mysql_query("BEGIN");
+		  }
+		  //$field_array="item_account*item_description*item_size*item_group*cons_uom*quantity*rate*amount*stock*re_order_level*status_active*updated_by*update_date";
+		  $field_array="required_for*quantity*rate*amount*stock*status_active*updated_by*update_date";
+		  
+			  $item_account="itemaccount_".$tot_row;
+			  $item_description="itemdescription_".$tot_row;
+			  $item_size="itemsize_".$tot_row;
+			  $item_group_id="hiddenitemgroupid_".$tot_row;
+			  $txtreqfor="txtreqfor_".$tot_row;
+			  //$txt_uom="txtuom_".$tot_row;
+			  $hidden_txtuom="hiddentxtuom_".$tot_row;
+			  $quantity="quantity_".$tot_row;
+			  $rate="rate_".$tot_row;
+			  $amount="amount_".$tot_row;
+			  $stock="stock_".$tot_row;
+			  $reorder_lable="reorderlable_".$tot_row;
+			  $cbo_status="cbostatus_".$tot_row;
+			  
+			  $data_array ="".$$txtreqfor."*".$$quantity."*".$$rate."*".$$amount."*".$$stock."*".$$cbo_status."*".$_SESSION['logic_erp']['user_id']."*'".$pc_date_time."'";
+			  $rID=sql_update("inv_purchase_requisition_dtls",$field_array,$data_array,"id",$hiddenid_1,1);
+		  if($db_type==0)
+		  {
+			  if($rID ){
+				  mysql_query("COMMIT"); 
+				  echo "1**".str_replace("'", '', $update_id);  
+			  }
+			  else{
+				  mysql_query("ROLLBACK"); 
+				  echo "10**".str_replace("'", '', $update_id);
+			  }
+		  }
+		  disconnect($con);
+		  die;
+	}
+}
+
+if($action=="purchase_requisition_print")
+{
+    extract($_REQUEST);
+	$data=explode('*',$data);
+	//print_r ($data);
+	$update_id=$data[1];
+?>
+	<div id="table_row" style="width:930px;">
+<?
+	$sql="select id, requ_no, item_category_id, requisition_date, location_id, delivery_date, source, manual_req, department_id, section_id, store_name, pay_mode, cbo_currency from inv_purchase_requisition_mst where id=$update_id";
+	$dataArray=sql_select($sql);
+	
+	$company_library=return_library_array( "select id, company_name from lib_company", "id", "company_name"  );
+	$location_arr=return_library_array( "select id, location_name from lib_location",'id','location_name');
+	$store_library=return_library_array( "select id, store_name from  lib_store_location", "id", "store_name"  );
+	$division_library=return_library_array( "select id, division_name from  lib_division", "id", "division_name"  );
+	$department=return_library_array("select id,department_name from lib_department",'id','department_name');
+	$section=return_library_array("select id,section_name from lib_section",'id','section_name');
+	$country_arr=return_library_array( "select id,country_name from lib_country",'id','country_name');
+	
+?>
+
+    <table width="900" align="right">
+        <tr class="form_caption">
+            <td colspan="6" align="center" style="font-size:xx-large"><strong><? echo $company_library[$data[0]]; ?></strong></td>
+        </tr>
+		<tr class="form_caption">
+			<td colspan="6" align="center" style="font-size:14px">  
+                <?
+                $nameArray=sql_select( "select plot_no,level_no,road_no,block_no,country_id,province,city,zip_code,email,website from lib_company where id=$data[0]"); 
+                foreach ($nameArray as $result)
+                { 
+                ?>
+                    Plot No: <? echo $result['plot_no']; ?> 
+                    Level No: <? echo $result['level_no']?>
+                    Road No: <? echo $result['road_no']; ?> 
+                    Block No: <? echo $result['block_no'];?> 
+                    City No: <? echo $result['city'];?> 
+                    Zip Code: <? echo $result['zip_code']; ?> 
+                    Province No: <?php echo $result['province'];?> 
+                    Country: <? echo $country_arr[$result['country_id']]; ?><br> 
+                    Email Address: <? echo $result['email'];?> 
+                    Website No: <? echo $result['website'];
+                }
+				$req=explode('-',$dataArray[0][csf('requ_no')]);
+                ?>   
+			</td> 
+		</tr>
+        <tr> 
+            <td colspan="6" align="center" style="font-size:x-large"><strong><u>Store <? echo $data[2] ?></u></strong></td>
+        </tr>
+        <tr>
+        	<td width="120"><strong>Requisition No:</strong></td><td width="175px"><? echo $req[2].'-'.$req[3]; ?></td>
+            <td width="130"><strong>Item Category:</strong></td> <td width="175px"><? echo $item_category[$dataArray[0][csf('item_category_id')]]; ?></td>
+            <td width="125"><strong>Source:</strong></td><td width="175px"><? echo $source[$dataArray[0][csf('source')]]; ?></td>
+        </tr>
+        <tr>
+            <td><strong>Manual Req.:</strong></td> <td width="175px"><? echo $dataArray[0][csf('manual_req')]; ?></td>
+            <td><strong>Department:</strong></td><td width="175px"><? echo $department[$dataArray[0][csf('department_id')]]; ?></td>
+            <td><strong>Section:</strong></td><td width="175px"><? echo $section[$dataArray[0][csf('section_id')]]; ?></td>
+        </tr>
+        <tr>
+            <td><strong>Req. Date:</strong></td><td><? if($dataArray[0][csf('requisition_date')]!="0000-00-00") echo change_date_format($dataArray[0][csf('requisition_date')]);?></td>
+            <td><strong>Store Name:</strong></td><td><? echo $store_library[$dataArray[0][csf('store_name')]]; ?></td>
+            <td><strong>Pay Mode:</strong></td><td><? echo $pay_mode[$dataArray[0][csf('pay_mode')]]; ?></td>
+        </tr>
+        <tr>
+        	<td><strong>Location:</strong></td> <td><? echo $location_arr[$dataArray[0][csf('location_id')]]; ?></td>
+            <td><strong>Currency:</strong></td> <td><? echo $currency[$dataArray[0][csf('cbo_currency')]]; ?></td>
+            <td><strong>Delivery Date:</strong></td><td><? if($dataArray[0][csf('delivery_date')]!="0000-00-00") echo change_date_format($dataArray[0][csf('delivery_date')]);?></td>
+        </tr>
+    </table>
+         <br>
+	<div style="width:100%;">
+		<table align="right" cellspacing="0" width="900"  border="1" rules="all" class="rpt_table" >
+        	<thead bgcolor="#ddddff" align="center">
+            	<th colspan="10" width="610" align="center" ><strong>Item Details</strong></th>
+            	<th colspan="3" width="280" align="center" ><strong>Last Req. Info</strong></th>
+            </thead>
+            <thead bgcolor="#dddddd" align="center">
+                <th width="30">SL</th>
+                <th width="50" align="center">Item Code</th>
+                <th width="50" align="center">Item Name</th>
+                <th width="150" align="center">Item Des.</th>
+                <th width="70" align="center">Req. For</th> 
+                <th width="50" align="center">UoM</th>
+                <th width="70" align="center">Req. Qty.</th>
+                <th width="60" align="center">Est. Rate</th>
+                <th width="80" align="center">Amount</th> 
+                <th width="80" align="center">Stock</th>                  
+                <th width="80" align="center">Last R. Date</th>
+                <th width="70" align="center">Qty.</th>
+                <th width="50" align="center">Rate</th>
+            </thead>
+<?
+	$item_name_arr=return_library_array( "select id, item_name from lib_item_group",'id','item_name');
+	
+     $i=1;
+	$sql_result= sql_select(" select a.id,a.requisition_date,b.product_id,b.required_for,b.cons_uom,b.quantity,b.rate,b.amount,b.stock,b.product_id,c.item_account,c.item_category_id,c.item_description,c.item_size,c.item_group_id,c.unit_of_measure,c.current_stock,c.re_order_label from  inv_purchase_requisition_mst a, inv_purchase_requisition_dtls b,product_details_master c where a.id=b.mst_id and b.product_id=c.id and a.id=$update_id and a.company_id=c.company_id and a.status_active=1 and b.product_id=c.id and a.is_deleted=0  ");
+	foreach($sql_result as $row)
+	{
+		if ($i%2==0)  
+			$bgcolor="#E9F3FF";
+		else
+			$bgcolor="#FFFFFF";
+			$quantity=$row[csf('quantity')];
+			$quantity_sum += $quantity;
+			
+			$amount=$row[csf('amount')];
+			$amount_sum += $amount;
+			
+			$current_stock=$row[csf('current_stock')];
+			$current_stock_sum += $current_stock;
+			
+			$dataaa=return_field_value( "concat(requisition_date,'_',quantity,'_',rate) as data", "inv_purchase_requisition_mst a,inv_purchase_requisition_dtls b", " a.id=b.mst_id and b.product_id='".$row[csf('product_id')]."' and  requisition_date<'".$row[csf('requisition_date')]."' order by requisition_date desc", "data" );
+			$dataaa=explode('_',$dataaa);
+			
+			$last_qnty +=$dataaa[1];
+		?>
+			<tr bgcolor="<? echo $bgcolor; ?>">
+                <td><? echo $i; ?></td>
+                <td><? echo $row[csf('item_account')]; ?></td>
+                <td><? echo $item_name_arr[$row[csf('item_group_id')]]; ?></td>
+                <td><? echo $row[csf('item_description')].', '.$row[csf('item_size')]; ?></td>
+                <td><? echo $row[csf('required_for')]; ?></td>
+                <td><? echo $unit_of_measurement[$row[csf('cons_uom')]]; ?></td>
+                <td align="right"><? echo $row[csf('quantity')]; ?></td>
+                <td align="right"><? echo $row[csf('rate')]; ?></td>
+                <td align="right"><? echo $row[csf('amount')]; ?></td>
+                <td align="right"><? echo $row[csf('current_stock')]; ?></td>
+                <td><? echo change_date_format($dataaa[0]); // if($row[csf('requisition_date')]!="0000-00-00") echo $row[csf('requisition_date')];?></td>
+                <td align="right"><? echo $dataaa[1]; ?></td>
+                <td align="right"><? echo $dataaa[2]; ?></td>
+			</tr>
+			<?php
+			$i++;
+			}
+		?>
+        	<tr bgcolor="#ddddff"> 
+                <td align="right" colspan="6" ><strong>Total : </strong></td>
+                <td align="right"><? echo number_format($quantity_sum,0,'',','); ?></td>
+                <td align="right" colspan="2" ><? echo number_format($amount_sum,0,'',','); ?></td>
+                <td align="right" ><? echo number_format($current_stock_sum,0,'',','); ?></td>
+                <td align="right" colspan="2" ><? echo number_format($last_qnty,0,'',','); ?></td>
+                <td align="right">&nbsp;</td>
+			</tr>
+		</table>
+        <br>
+		 <?
+            echo signature_table(25, $data[0], "900px");
+         ?>
+	</div>
+	</div>
+<?
+}
+?>

@@ -1,0 +1,377 @@
+    <div>
+    	<table width="1500" cellspacing="0" >
+            <tr class="form_caption" style="border:none;">
+                <td colspan="20" align="center" style="border:none;font-size:16px; font-weight:bold" >
+                    Order Wise Production Report    
+                </td>
+            </tr>
+            <tr style="border:none;">
+                <td colspan="20" align="center" style="border:none; font-size:14px;">
+                    Company Name : Fakir Apparels Ltd.                                
+                </td>
+            </tr>
+            <tr style="border:none;">
+                <td colspan="20" align="center" style="border:none;font-size:12px; font-weight:bold">
+                    From 01-11-2015 To 30-11-2015                </td>
+            </tr>
+        </table>
+        <div id="data_panel" align="center" style="width:100%">
+         <script>
+		 	function new_window()
+			 {
+				var w = window.open("Surprise", "#");
+				var d = w.document.open();
+				d.write(document.getElementById('details_reports').innerHTML);
+				d.close();
+			 }
+          </script>
+        
+        </div>
+        <div style="float:left; width:1200px" id="details_reports">
+            <table width="1170" cellspacing="0" border="1" class="rpt_table" rules="all" id="" >
+                <thead>
+                    <tr>
+                    	<th colspan="2"><input type="button" value="Print" id="print" class="formbutton" style="width:100px;" onclick="new_window()" /></th>
+                        <th colspan="12" >In-House Order Production </th>
+                    </tr>
+                    <tr style="font-size:11px">
+                        <th width="30">Sl.</th>    
+                        <th width="100">Buyer Name</th>
+                        <th width="110">Order Qty.(Pcs)</th>
+                        <th width="110">PO Value</th>
+                        <th width="80">Total Cut Qty</th>
+                        <th width="80">Total Emb. Rcv. Qty</th>
+                        <th width="80">Total Sew Input Qty</th>
+                        <th width="80">Total Sew Qty</th>
+                        <th width="80">Total Iron Qty</th>
+                        <th width="80">Total Re-Iron Qty</th>
+                        <th width="80">Total Finish Qty</th>
+                        <th width="80">Fin Goods Status %</th>
+                        <th width="80">Ex-Fac</th>
+                        <th>Ex-Fac%</th>
+                     </tr>
+                </thead>
+            </table>
+            <div style="max-height:425px; overflow-y:scroll; width:1190px" >
+                <table cellspacing="0" border="1" class="rpt_table"  width="1170" rules="all" id="" >
+                                        <tr bgcolor="#FFFFFF" onclick="change_color('tr_1nd1','#FFFFFF')" id="tr_1nd1">
+                            <td width="30">1</td>
+                            <td width="100" style="font-size:11px">TT</td>
+                            <td width="110" align="right">100,000</td>
+                            <td width="110" align="right">400,000.00</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                                                        <td width="80" align="right">0.00</td>
+                            <td width="80" align="right">0</td>
+                                                        <td align="right">0.00</td>
+                        </tr>	
+                                                <tr bgcolor="#E9F3FF" onclick="change_color('tr_1nd2','#E9F3FF')" id="tr_1nd2">
+                            <td width="30">2</td>
+                            <td width="100" style="font-size:11px">NKD</td>
+                            <td width="110" align="right">20,000</td>
+                            <td width="110" align="right">70,000.00</td>
+                            <td width="80" align="right">8,100</td>
+                            <td width="80" align="right">7,890</td>
+                            <td width="80" align="right">4,500</td>
+                            <td width="80" align="right">4,266</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">0</td>
+                                                        <td width="80" align="right">0.00</td>
+                            <td width="80" align="right">0</td>
+                                                        <td align="right">0.00</td>
+                        </tr>	
+                                                <tr bgcolor="#FFFFFF" onclick="change_color('tr_1nd3','#FFFFFF')" id="tr_1nd3">
+                            <td width="30">3</td>
+                            <td width="100" style="font-size:11px">GS</td>
+                            <td width="110" align="right">5,000</td>
+                            <td width="110" align="right">11,000.00</td>
+                            <td width="80" align="right">1,600</td>
+                            <td width="80" align="right">3,040</td>
+                            <td width="80" align="right">1,600</td>
+                            <td width="80" align="right">1,600</td>
+                            <td width="80" align="right">1,600</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">1,440</td>
+                                                        <td width="80" align="right">28.80</td>
+                            <td width="80" align="right">1,480</td>
+                                                        <td align="right">29.60</td>
+                        </tr>	
+                                                <tr bgcolor="#E9F3FF" onclick="change_color('tr_1nd4','#E9F3FF')" id="tr_1nd4">
+                            <td width="30">4</td>
+                            <td width="100" style="font-size:11px">Aldi</td>
+                            <td width="110" align="right">5,000</td>
+                            <td width="110" align="right">10,000.00</td>
+                            <td width="80" align="right">5,250</td>
+                            <td width="80" align="right">9,700</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">3,390</td>
+                            <td width="80" align="right">1,410</td>
+                            <td width="80" align="right">0</td>
+                            <td width="80" align="right">1,285</td>
+                                                        <td width="80" align="right">25.70</td>
+                            <td width="80" align="right">1,285</td>
+                                                        <td align="right">25.70</td>
+                        </tr>	
+                                        </table>
+                <table border="1" class="tbl_bottom"  width="1170" rules="all" id="" >
+                    <tr> 
+                        <td width="30">&nbsp;</td> 
+                        <td width="100" align="right">Total</td> 
+                        <td width="110" id="tot_po_quantity" align="right">130,000</td> 
+                        <td width="110" id="tot_po_value" align="right">491,000.00</td> 
+                        <td width="80" id="tot_cutting" align="right">14,950</td>
+                        <td width="80" id="tot_emb_rcv" align="right">20,630</td> 
+                        <td width="80" id="tot_sew_in" align="right">6,100</td> 
+                        <td width="80" id="tot_sew_out" align="right">9,256</td>   
+                        <td width="80" id="tot_iron" align="right">3,010</td> 
+                        <td width="80" id="tot_re_iron" align="right">0</td> 
+                        <td width="80" id="tot_finish" align="right">2,725</td>
+                                                <td width="80" align="right">2.10</td >
+                        <td width="80" align="right">2,765</td >
+                                                <td align="right">2.13</td>
+                    </tr>
+                 </table>
+                 <input type="hidden" id="graph_data" value="Order Qty;130000
+Cutting;14950
+Sew In;6100
+Sew Out ;9256
+Iron ;3010
+Finish ;2725
+Ex-Fact;2765"/>
+            </div>
+        </div>
+        <div style="float:left; width:600px">   
+            <table>
+                <tr>
+                    <td height="21" width="600"><div id="chartdiv"> </div></td>
+                </tr>    
+            </table>
+        </div> 
+        <div style="clear:both"></div>
+        <table width="2710" cellspacing="0" border="1" class="rpt_table" rules="all" id="table_header_1">
+            <thead>
+                <tr style="font-size:11px">
+                    <th width="30">SL</th>    
+                    <th width="130">Order Number</th>
+                    <th width="60">Buyer Name</th>
+                    <th width="80">Job Number</th>
+                    <th width="120">Style Name</th>
+                    <th width="100">File No</th>
+                    <th width="100">Internal Ref.</th>
+                    <th width="80">Team Name</th>
+                    <th width="90">Team Member</th>
+                    <th width="60">Agent Name</th>
+                    <th width="35">Img</th>
+                    <th width="130">Item Name</th>
+                    <th width="80">Order Qty.</th>
+                    <th width="80">Ship Date</th>
+                    <th width="80">Ex-Factory Date</th>
+                    <th width="80">Days in Hand</th>
+                    <th width="80">Stan. Exc. Cut %</th>
+                    <th width="80">Total Cut Qty</th>
+                    <th width="80">Actual Exc. Cut %</th>
+                    <th width="80">Total Emb. Issue Qty</th>
+                    <th width="80">Total Emb. Rcv. Qty</th>
+                    <th width="80">Total Sew Input Qty</th>
+                    <th width="80">Total Sew Output Qty</th>
+                    <th width="80">Total Iron Qty</th>
+                    <th width="80">Total Re-Iron Qty</th>
+                    <th width="80">Total Finish Qty</th>
+                    <th width="80">Fin Goods Status</th>
+                    <th width="80">Reject Qty</th>
+                    <th width="80">Total Ship Out</th>
+                    <th width="80">Shortage/ Excess</th>
+                    <th width="85">Shipping Status</th>
+                    <th>Remarks</th>
+                 </tr>
+            </thead>
+        </table>
+        <div style="max-height:425px; overflow-y:scroll; width:2730px" id="scroll_body">
+            <table border="1" class="rpt_table" width="2710" rules="all" id="table_body">
+				<tr bgcolor='#FFFFFF' onclick=change_color('tr_2nd1','#FFFFFF') id=tr_2nd1><td width="30">1</td>
+					
+								<td width="130"><p><a href="##" onclick="progress_comment_popup(3885,'2',2)">417891</a></p></td>
+								
+								<td width="60"><p>TT</p></td>
+								<td width="80" align="center"><p>1322</p></td>
+								<td width="120"><p>01710</p></td>
+								<td width="100"><p>0&nbsp;</p></td>
+								<td width="100"><p>&nbsp;</p></td>
+								<td width="80"><p>Primark (Elias)</p></td>
+								<td width="90"><p>Mr.Shibly</p></td>
+								<td width="60"><p>TT</p></td>
+								<td width="35" onclick="openmypage_image('requires/order_wise_production_report_controller.php?action=show_image&job_no=FAL-14-01322','Image View')"><img  src="../../" height="25" width="30" /></td>
+								<td width="130"><p>Polo Shirt-Short Sleeve</p></td>
+								
+								<td width="80" align="right"><a href="##" onclick="openmypage_order(3885,1,4,0,'OrderPopup')">100000</a></td>
+								<td width="80" align="center" bgcolor="">01-11-2015&nbsp;</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'exfactory','','','','0')">&nbsp;</a></td>
+								<td width="80" align="center">7&nbsp;</td>
+								<td width="80" align="right">&nbsp;2.00 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'1','','','1','')"></a></td>
+								<td width="80" align="right" >&nbsp;</td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">0</font>&nbsp;<a href="##" onclick="openmypage(3885,4,'2','','','1','')"></a></td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">0</font>&nbsp;<a href="##" onclick="openmypage(3885,4,'3','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'4','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'5','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'7','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'9','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(3885,4,'8','','','1','')"></a></td>
+								<td width="80" align="right">&nbsp;0.00 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage_rej(3885,4,'reject_qty','','','1','')">0</a></td>
+								<td width="80" align="right"></td>
+								<td width="80" align="right">100000</td>
+								<td width="85">Full Pending</td>
+								<td>&nbsp;<a href="##" onclick="openmypage_remark(3885,4,0,'date_wise_production_report')">Veiw</a></td>
+							</tr><tr bgcolor='#E9F3FF' onclick=change_color('tr_2nd2','#E9F3FF') id=tr_2nd2><td width="30">2</td>
+					
+								<td width="130"><p><a href="##" onclick="progress_comment_popup(5783,'4',2)">1234567</a></p></td>
+								
+								<td width="60"><p>Aldi</p></td>
+								<td width="80" align="center"><p>679</p></td>
+								<td width="120"><p>fi</p></td>
+								<td width="100"><p>0&nbsp;</p></td>
+								<td width="100"><p>&nbsp;</p></td>
+								<td width="80"><p>HnM (Elias)</p></td>
+								<td width="90"><p>Mr.Kakon</p></td>
+								<td width="60"><p></p></td>
+								<td width="35" onclick="openmypage_image('requires/order_wise_production_report_controller.php?action=show_image&job_no=FAL-15-00679','Image View')"><img  src="../../file_upload/knit_order_entry_FAL-15-00679_1347.jpg" height="25" width="30" /></td>
+								<td width="130"><p>Polo Shirt-Long Sleeve</p></td>
+								
+								<td width="80" align="right"><a href="##" onclick="openmypage_order(5783,1,3,0,'OrderPopup')">5000</a></td>
+								<td width="80" align="center" bgcolor="">30-11-2015&nbsp;</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'exfactory','','','','0')">30-09-2015</a></td>
+								<td width="80" align="center">36&nbsp;</td>
+								<td width="80" align="right">&nbsp;5.00 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'1','','','1','')">5250</a></td>
+								<td width="80" align="right" >&nbsp;5.00%</td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">13374</font>&nbsp;<a href="##" onclick="openmypage(5783,3,'2','','','1','')">PR=2200, EM=3374, WA=5250, SP=2550</a></td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">9700</font>&nbsp;<a href="##" onclick="openmypage(5783,3,'3','','','1','')">PR=2200, EM=2100, WA=3400, SP=2000</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'4','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'5','','','1','')">3390</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'7','','','1','')">1410</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'9','','','1','')">0</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5783,3,'8','','','1','')">1285</a></td>
+								<td width="80" align="right">&nbsp;25.70 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage_rej(5783,3,'reject_qty','','','1','')">192</a></td>
+								<td width="80" align="right">1285</td>
+								<td width="80" align="right">3715</td>
+								<td width="85">Partial Shipment</td>
+								<td>&nbsp;<a href="##" onclick="openmypage_remark(5783,3,0,'date_wise_production_report')">Veiw</a></td>
+							</tr><tr bgcolor='#FFFFFF' onclick=change_color('tr_2nd3','#FFFFFF') id=tr_2nd3><td width="30">3</td>
+					
+								<td width="130"><p><a href="##" onclick="progress_comment_popup(5816,'10',2)">TTAS</a></p></td>
+								
+								<td width="60"><p>GS</p></td>
+								<td width="80" align="center"><p>685</p></td>
+								<td width="120"><p>TNA QC 441</p></td>
+								<td width="100"><p>0&nbsp;</p></td>
+								<td width="100"><p>&nbsp;</p></td>
+								<td width="80"><p>HnM(Elias-Anis)</p></td>
+								<td width="90"><p>Anisur Rahman</p></td>
+								<td width="60"><p></p></td>
+								<td width="35" onclick="openmypage_image('requires/order_wise_production_report_controller.php?action=show_image&job_no=FAL-15-00685','Image View')"><img  src="../../file_upload/knit_order_entry_FAL-15-00685_1376.jpg" height="25" width="30" /></td>
+								<td width="130"><p>T-Shirt-Short Sleeve</p></td>
+								
+								<td width="80" align="right"><a href="##" onclick="openmypage_order(5816,1,2,0,'OrderPopup')">5000</a></td>
+								<td width="80" align="center" bgcolor="">30-11-2015&nbsp;</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'exfactory','','','','0')">17-10-2015</a></td>
+								<td width="80" align="center">36&nbsp;</td>
+								<td width="80" align="right">&nbsp;5.04 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'1','','','1','')">1600</a></td>
+								<td width="80" align="right" >&nbsp;</td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">3040</font>&nbsp;<a href="##" onclick="openmypage(5816,2,'2','','','1','')">PR=1520, EM=1520</a></td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">3040</font>&nbsp;<a href="##" onclick="openmypage(5816,2,'3','','','1','')">PR=1520, EM=1520</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'4','','','1','')">1600</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'5','','','1','')">1600</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'7','','','1','')">1600</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'9','','','1','')">0</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5816,2,'8','','','1','')">1440</a></td>
+								<td width="80" align="right">&nbsp;28.80 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage_rej(5816,2,'reject_qty','','','1','')">0</a></td>
+								<td width="80" align="right">1480</td>
+								<td width="80" align="right">3520</td>
+								<td width="85">Partial Shipment</td>
+								<td>&nbsp;<a href="##" onclick="openmypage_remark(5816,2,0,'date_wise_production_report')">Veiw</a></td>
+							</tr><tr bgcolor='#E9F3FF' onclick=change_color('tr_2nd4','#E9F3FF') id=tr_2nd4><td width="30">4</td>
+					
+								<td width="130"><p><a href="##" onclick="progress_comment_popup(5825,'',2)">FRSN-2</a></p></td>
+								
+								<td width="60"><p>NKD</p></td>
+								<td width="80" align="center"><p>690</p></td>
+								<td width="120"><p>F. Receive Status QC</p></td>
+								<td width="100"><p>20161&nbsp;</p></td>
+								<td width="100"><p>&nbsp;</p></td>
+								<td width="80"><p>Tom Tailor</p></td>
+								<td width="90"><p>Mr. Nasir Ahmed</p></td>
+								<td width="60"><p></p></td>
+								<td width="35" onclick="openmypage_image('requires/order_wise_production_report_controller.php?action=show_image&job_no=FAL-15-00690','Image View')"><img  src="../../file_upload/knit_order_entry_FAL-15-00690_1396.jpg" height="25" width="30" /></td>
+								<td width="130"><p>T-Shirt-Short Sleeve</p></td>
+								
+								<td width="80" align="right"><a href="##" onclick="openmypage_order(5825,1,2,0,'OrderPopup')">20000</a></td>
+								<td width="80" align="center" bgcolor="">30-11-2015&nbsp;</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'exfactory','','','','0')">&nbsp;</a></td>
+								<td width="80" align="center">36&nbsp;</td>
+								<td width="80" align="right">&nbsp;5.00 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'1','','','1','')">8100</a></td>
+								<td width="80" align="right" >&nbsp;</td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">8100</font>&nbsp;<a href="##" onclick="openmypage(5825,2,'2','','','1','')">PR=3600, EM=4500</a></td>
+								<td width="80" align="right"><font color="$bgcolor" style="display:none">7890</font>&nbsp;<a href="##" onclick="openmypage(5825,2,'3','','','1','')">PR=3450, EM=4440</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'4','','','1','')">4500</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'5','','','1','')">4266</a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'7','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'9','','','1','')"></a></td>
+								<td width="80" align="right"><a href="##" onclick="openmypage(5825,2,'8','','','1','')"></a></td>
+								<td width="80" align="right">&nbsp;0.00 %</td>
+								<td width="80" align="right"><a href="##" onclick="openmypage_rej(5825,2,'reject_qty','','','1','')">0</a></td>
+								<td width="80" align="right"></td>
+								<td width="80" align="right">20000</td>
+								<td width="85">Full Pending</td>
+								<td>&nbsp;<a href="##" onclick="openmypage_remark(5825,2,0,'date_wise_production_report')">Veiw</a></td>
+							</tr>  
+            </table>	
+            <table border="1" class="tbl_bottom" width="2710" rules="all" id="report_table_footer_1" >
+                <tr>
+                    <td width="30"></td>
+                    <td width="130"></td>
+                    <td width="60"></td>
+                    <td width="80"></td>
+                    <td width="120"></td>
+                    <td width="100"></td>
+                    <td width="100"></td>
+                    <td width="80"></td>
+                    <td width="90"></td>
+                    <td width="60"></td>
+                    <td width="35"></td>
+                    <td width="130">Total</td>
+                    <td width="80" id="total_order_quantity"></td>
+                    <td width="80"></td>
+                    <td width="80"></td>
+                    <td width="80"></td>
+                    <td width="80"></td>
+                    <td width="80" id="total_cutting"></td>
+                    <td width="80"></td>
+                    <td width="80" id="total_emb_issue"></td>
+                    <td width="80" id="total_emb_receive"></td>
+                    <td width="80" id="total_sewing_input"></td>
+                    <td width="80" id="total_sewing_out"></td>
+                    <td width="80" id="total_iron_qnty"></td>
+                    <td width="80" id="total_re_iron_qnty"></td>
+                    <td width="80" id="total_finish_qnty"></td>
+                    <td width="80"></td>
+                    <td width="80" align="right" id="total_rej_value_td"></td>
+                    <td width="80" id="total_out"></td>
+                    <td width="80" id="total_shortage"></td>
+                    <td width="85" id="ship_status"></td>
+                    <td></td>
+                 </tr>
+			</table>
+        </div>
+     </div>   
+    

@@ -1,0 +1,372 @@
+		<div>
+			<table style="width:1600px" border="1" cellpadding="2" cellspacing="0"  id="caption" rules="all"> 
+				<thead>
+					<tr class="form_caption" style="border:none;">
+						<td colspan="15" align="center" style="border:none;font-size:16px; font-weight:bold" >Yarn Reject Report</td> 
+					</tr>
+					<tr class="form_caption" style="border:none;">
+						<td colspan="15" align="center" style="border:none; font-size:14px;">
+						   <b>Company Name : Dyes and Chemical QC</b>                               
+						</td>
+					</tr>
+					<tr class="form_caption" style="border:none;">
+						<td colspan="15" align="center" style="border:none;font-size:12px; font-weight:bold">
+							From : 20-09-2015 To : 20-09-2015						</td>
+					</tr>
+				</thead>
+			</table>
+			<table width="1600" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all">
+				<thead>
+					<tr>
+						<th rowspan="2" width="40">SL</th>
+						<th rowspan="2" width="60">Job</th>
+						<th rowspan="2" width="60">Year</th>
+						<th rowspan="2" width="80">Buyer</th>
+						<th rowspan="2" width="80">Style</th>
+                        <th rowspan="2" width="80">Order No</th>
+						<th rowspan="2" width="60">Prod.ID</th>
+						<th colspan="3">Description</th>
+						<th rowspan="2" width="120">Booking/Req.</th>
+						<th rowspan="2" width="110">Opening Stock</th>
+						<th rowspan="2" width="100">Reject Qty.</th>
+						<th rowspan="2" width="100">Closing Stock</th>
+						<th rowspan="2">Remarks</th>
+					</tr>
+					<tr>                         
+						<th width="180">Product Name</th>
+						<th width="100">Lot</th>
+						<th width="100">Supplier</th>
+					</tr> 
+				</thead>
+			</table>
+			<div style="width:1600px; max-height:350px; overflow-y:scroll" id="scroll_body" > 
+				<table width="1582" border="1" cellpadding="0" cellspacing="0" class="rpt_table" rules="all" id="table_body">
+											<tr bgcolor="#FFFFFF"  onclick="change_color('tr_1','#FFFFFF')" id="tr_1">
+								<td width="40">1</td>
+								<td width="60" align="center"><p>4</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">bzzb</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">bzzb-1</div></td>
+								<td width="60" align="center"><p>4336</p></td>
+								<td width="180"><p>34s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>101</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>39.56</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>39.56</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_2','#E9F3FF')" id="tr_2">
+								<td width="40">2</td>
+								<td width="60" align="center"><p>16</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qc 4 fn fab rep</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">po-16</div></td>
+								<td width="60" align="center"><p>4336</p></td>
+								<td width="180"><p>34s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>101</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>0.44</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>0.44</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_3','#FFFFFF')" id="tr_3">
+								<td width="40">3</td>
+								<td width="60" align="center"><p>22</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qCQC</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">PO-22-1</div></td>
+								<td width="60" align="center"><p>4336</p></td>
+								<td width="180"><p>34s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>101</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>5.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>5.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_4','#E9F3FF')" id="tr_4">
+								<td width="40">4</td>
+								<td width="60" align="center"><p>22</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qCQC</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">PO-22-2</div></td>
+								<td width="60" align="center"><p>4336</p></td>
+								<td width="180"><p>34s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>101</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>4.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>4.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_5','#FFFFFF')" id="tr_5">
+								<td width="40">5</td>
+								<td width="60" align="center"><p>23</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">GS</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">Rasel2</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">09/15</div></td>
+								<td width="60" align="center"><p>4469</p></td>
+								<td width="180"><p>30s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>901</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>OG-Fb-15-00014</p></td>
+								<td width="110" align="right"><p>1.33</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>1.33</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_6','#E9F3FF')" id="tr_6">
+								<td width="40">6</td>
+								<td width="60" align="center"><p>23</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">GS</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">Rasel2</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">09/16</div></td>
+								<td width="60" align="center"><p>4469</p></td>
+								<td width="180"><p>30s Cotton 100 Combed GREY</p></td>
+								<td width="100"><p>901</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>OG-Fb-15-00014</p></td>
+								<td width="110" align="right"><p>2.67</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>2.67</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_7','#FFFFFF')" id="tr_7">
+								<td width="40">7</td>
+								<td width="60" align="center"><p>4</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">bzzb</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">bzzb-1</div></td>
+								<td width="60" align="center"><p>4640</p></td>
+								<td width="180"><p>24s Cotton 100 Combed 07-230</p></td>
+								<td width="100"><p>010415</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>OG-Fb-15-00004</p></td>
+								<td width="110" align="right"><p>20.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>20.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_8','#E9F3FF')" id="tr_8">
+								<td width="40">8</td>
+								<td width="60" align="center"><p>116</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">WG</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">ytyu</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">151</div></td>
+								<td width="60" align="center"><p>4640</p></td>
+								<td width="180"><p>24s Cotton 100 Combed 07-230</p></td>
+								<td width="100"><p>010415</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>OG-Fb-15-00094</p></td>
+								<td width="110" align="right"><p>32.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>32.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_9','#FFFFFF')" id="tr_9">
+								<td width="40">9</td>
+								<td width="60" align="center"><p>4</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">bzzb</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">bzzb-1</div></td>
+								<td width="60" align="center"><p>4640</p></td>
+								<td width="180"><p>24s Cotton 100 Combed 07-230</p></td>
+								<td width="100"><p>010415</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>24.73</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>24.73</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_10','#E9F3FF')" id="tr_10">
+								<td width="40">10</td>
+								<td width="60" align="center"><p>16</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qc 4 fn fab rep</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">po-16</div></td>
+								<td width="60" align="center"><p>4640</p></td>
+								<td width="180"><p>24s Cotton 100 Combed 07-230</p></td>
+								<td width="100"><p>010415</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>0.27</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>0.27</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_11','#FFFFFF')" id="tr_11">
+								<td width="40">11</td>
+								<td width="60" align="center"><p>4</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">bzzb</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">bzzb-1</div></td>
+								<td width="60" align="center"><p>4772</p></td>
+								<td width="180"><p>100s Spandex 100 Carded GREY</p></td>
+								<td width="100"><p>1000</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>1.98</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>1.98</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_12','#E9F3FF')" id="tr_12">
+								<td width="40">12</td>
+								<td width="60" align="center"><p>16</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qc 4 fn fab rep</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">po-16</div></td>
+								<td width="60" align="center"><p>4772</p></td>
+								<td width="180"><p>100s Spandex 100 Carded GREY</p></td>
+								<td width="100"><p>1000</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p></p></td>
+								<td width="110" align="right"><p>0.02</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>0.02</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_13','#FFFFFF')" id="tr_13">
+								<td width="40">13</td>
+								<td width="60" align="center"><p>128</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">TT</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">TR</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">S-01</div></td>
+								<td width="60" align="center"><p>4844</p></td>
+								<td width="180"><p>20D Spandex 100 Spandex GREY</p></td>
+								<td width="100"><p>222</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>2669</p></td>
+								<td width="110" align="right"><p>0.25</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>0.25</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_14','#E9F3FF')" id="tr_14">
+								<td width="40">14</td>
+								<td width="60" align="center"><p>128</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">TT</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">TR</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">S-02</div></td>
+								<td width="60" align="center"><p>4844</p></td>
+								<td width="180"><p>20D Spandex 100 Spandex GREY</p></td>
+								<td width="100"><p>222</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>2669</p></td>
+								<td width="110" align="right"><p>0.75</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>0.75</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_15','#FFFFFF')" id="tr_15">
+								<td width="40">15</td>
+								<td width="60" align="center"><p>16</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">qc 4 fn fab rep</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">po-16</div></td>
+								<td width="60" align="center"><p>5015</p></td>
+								<td width="180"><p>30s CVC [Ctn 60% - Polyester 40%] 100 Combed GREY</p></td>
+								<td width="100"><p>1000</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>OG-Fb-15-00010</p></td>
+								<td width="110" align="right"><p>4.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>4.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_16','#E9F3FF')" id="tr_16">
+								<td width="40">16</td>
+								<td width="60" align="center"><p>279</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">GS</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">QC FILE</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">F963</div></td>
+								<td width="60" align="center"><p>5073</p></td>
+								<td width="180"><p>40s Cotton 100 Carded GREY</p></td>
+								<td width="100"><p>501</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>2683</p></td>
+								<td width="110" align="right"><p>3.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>3.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#FFFFFF"  onclick="change_color('tr_17','#FFFFFF')" id="tr_17">
+								<td width="40">17</td>
+								<td width="60" align="center"><p>279</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">GS</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">QC FILE</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">F852</div></td>
+								<td width="60" align="center"><p>5073</p></td>
+								<td width="180"><p>40s Cotton 100 Carded GREY</p></td>
+								<td width="100"><p>501</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">AA YARN MILLS LTD.</div></td> 
+								<td width="120"><p>2683</p></td>
+								<td width="110" align="right"><p>2.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>2.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 							<tr bgcolor="#E9F3FF"  onclick="change_color('tr_18','#E9F3FF')" id="tr_18">
+								<td width="40">18</td>
+								<td width="60" align="center"><p>449</p></td>
+								<td width="60" align="center"><p>2015</p></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">BB</div></td>
+								<td width="80"><div style="word-wrap:break-word; width:80px">knitting QC</div></td>
+                                <td width="80"><div style="word-wrap:break-word; width:80px">knitting QC</div></td>
+								<td width="60" align="center"><p>5336</p></td>
+								<td width="180"><p>34s Cotton 100 Carded GREY</p></td>
+								<td width="100"><p>30</p></td> 
+								<td width="100"><div style="word-wrap:break-word; width:100px">A S F FIBRE MILLS LTD .</div></td> 
+								<td width="120"><p>OG-Fb-15-00240</p></td>
+								<td width="110" align="right"><p>50.00</p></td>
+								<td width="100" align="right"><p>0.00</p></td>
+								<td width="100" align="right"><p>50.00</p></td>
+								<td>&nbsp;</td>
+							</tr>
+						 				</table>
+			</div> 
+			<table width="1600" border="1" cellpadding="0" cellspacing="0" class="tbl_bottom" rules="all" > 
+			   <tr>
+					<td width="40" align="right">&nbsp;</th>
+					<td width="60" align="right">&nbsp;</th>
+					<td width="60" align="right">&nbsp;</th>
+					<td width="80" align="right">&nbsp;</th>
+					<td width="80" align="right">&nbsp;</th>
+                    <td width="80" align="right">&nbsp;</th>
+					<td width="60" align="right">&nbsp;</th>
+					<td width="180" align="right">&nbsp;</th>
+					<td width="100" align="right">&nbsp;</th>
+					<td width="100" align="right">&nbsp;</th>
+					<td width="120" align="right">Total</th>
+					<td width="110" align="right" id="value_tot_opening">192.00</td>
+					<td width="100" align="right" id="value_tot_reject_qty">0.00</td>
+					<td width="100" align="right" id="value_tot_closingStock">192.00</td>
+					<td align="right">&nbsp;</td>
+				</tr>
+			</table>
+		</div>
+		

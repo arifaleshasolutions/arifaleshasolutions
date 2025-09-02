@@ -1,0 +1,629 @@
+		<div style="width:2120px">
+		<fieldset style="width:100%;">	
+			<table width="2100">
+				<tr class="form_caption">
+					<td colspan="23" align="center">Labdip Approval Report</td>
+				</tr>
+				<tr class="form_caption">
+					<td colspan="23" align="center">Fakir Apparels Ltd.</td>
+				</tr>
+			</table>
+            <div id="data_panel2" align="center" style="width:850px">
+                 <input type="button" value="Print Preview" class="formbutton" style="width:100px" name="print" id="print" onclick="new_window('',2)" />
+            </div>
+            <div style="width:850px" id="lapdib_approval_div">
+            	<div style="width:850px" align="center"><b>Labdip Approval Summary</b></div>
+                <div>
+    	<table width="850" cellpadding="0" cellspacing="0" border="1" class="rpt_table" rules="all">
+        	<thead><tr><th width="50">SL No</th><th width="80">Company Name</th><th width="80">Buyer Name</th><th width="100">Total Lapdip</th><th width="100">Labdip Dept.</th><th width="100">Submitted To Buyer</th><th width="100">Approved Quantity</th><th width="100">Rejected Quantity</th><th>Approval %</th></tr></thead>
+         </table> <div style="max-height:380px; width:848px; overflow-y:scroll" id="approval_div"><table width="830" height="" cellpadding="0" cellspacing="0" border="1" class="rpt_table" id="list_view" rules="all"><tbody><tfoot><tr><th colspan="3">Total</th><th colspan="0" align="right"></th><th colspan="0" align="right"></th><th colspan="0" align="right"></th><th colspan="0" align="right"></th><th colspan="0" align="right"></th><th colspan="0" align="right"></th></tr></tfoot></tbody></table></div></div>            </div>
+            <br />
+			<table class="rpt_table" width="2100" cellpadding="0" cellspacing="0" border="1" rules="all">
+				<thead>
+					<th width="40">SL</th>
+					<th width="100">Buyer</th>
+                    <th width="140">Team</th>
+                    <th width="170">Team Member</th>
+					<th width="60">Job No</th>
+                    <th width="50">year</th>
+					<th width="170">Style Ref</th>
+					<th width="200">Order No</th>
+					<th width="80">Order Qnty</th>
+					<th width="50">UOM</th>
+					<th width="80">Qnty (Pcs)</th>
+					<th width="80">Shipment Date</th>
+					<th width="110">Color</th>
+                    <th width="80">Target app. date</th>
+                    <th width="80">Send Date</th>
+                    <th width="80">Submission Date</th>
+                    <th width="80">Status</th>
+                    <th width="80">Approval/ Reject Date</th>
+                    <th width="100">Labdip No</th>
+                    <th width="80">Remarks</th>
+                    <th>Comment</th>
+				</thead>
+			</table>
+			<div style="width:2120px; max-height:400px; overflow-y:scroll" id="scroll_body">
+				<table class="rpt_table" width="2100" cellpadding="0" cellspacing="0" border="1" rules="all" id="table_body">
+									<tr bgcolor="#FFFFFF" onclick="change_color('tr_d1','#FFFFFF')" id="tr_d1">
+						<td width="40">1</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">108</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>For QC</p></td>
+						<td width="200" align="center"><p>22108</p></td>
+						<td width="80" align="right">1800</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">1800</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d2','#E9F3FF')" id="tr_d2">
+						<td width="40">2</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">112</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>G-QC</p></td>
+						<td width="200" align="center"><p>po-112</p></td>
+						<td width="80" align="right">1000</td>
+						<td width="50" align="center">Set</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">30-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d3','#FFFFFF')" id="tr_d3">
+						<td width="40">3</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">Team Lrb</td>
+                        <td width="170" align="center"><p>Aiub baccu</p></td>
+                        <td width="60" align="center">116</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>14789</p></td>
+						<td width="200" align="center"><p>116</p></td>
+						<td width="80" align="right">1000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">1000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d4','#E9F3FF')" id="tr_d4">
+						<td width="40">4</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">117</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>117</p></td>
+						<td width="200" align="center"><p>p0-0117</p></td>
+						<td width="80" align="right">5000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">5000</td>
+						<td width="80" align="center">25-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d5','#FFFFFF')" id="tr_d5">
+						<td width="40">5</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">118</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>11188</p></td>
+						<td width="200" align="center"><p>11188</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">30-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d6','#E9F3FF')" id="tr_d6">
+						<td width="40">6</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">122</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>3344</p></td>
+						<td width="200" align="center"><p>00122</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">02-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d7','#FFFFFF')" id="tr_d7">
+						<td width="40">7</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">123</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>AS</p></td>
+						<td width="200" align="center"><p>999123</p></td>
+						<td width="80" align="right">3000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">3000</td>
+						<td width="80" align="center">30-04-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d8','#E9F3FF')" id="tr_d8">
+						<td width="40">8</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">123</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>AS</p></td>
+						<td width="200" align="center"><p>999124</p></td>
+						<td width="80" align="right">5000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">5000</td>
+						<td width="80" align="center">29-04-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d9','#FFFFFF')" id="tr_d9">
+						<td width="40">9</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">126</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>QC M Country</p></td>
+						<td width="200" align="center"><p>A-8899</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d10','#E9F3FF')" id="tr_d10">
+						<td width="40">10</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">126</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>QC M Country</p></td>
+						<td width="200" align="center"><p>A-5566</p></td>
+						<td width="80" align="right">3000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">3000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d11','#FFFFFF')" id="tr_d11">
+						<td width="40">11</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">132</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>lkjh</p></td>
+						<td width="200" align="center"><p>22366</p></td>
+						<td width="80" align="right">8000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">8000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d12','#E9F3FF')" id="tr_d12">
+						<td width="40">12</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">139</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>4444</p></td>
+						<td width="200" align="center"><p>44444</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">21-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d13','#FFFFFF')" id="tr_d13">
+						<td width="40">13</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">143</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>789654</p></td>
+						<td width="200" align="center"><p>789654</p></td>
+						<td width="80" align="right">1000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">1000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d14','#E9F3FF')" id="tr_d14">
+						<td width="40">14</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">144</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>7894</p></td>
+						<td width="200" align="center"><p>2222555</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d15','#FFFFFF')" id="tr_d15">
+						<td width="40">15</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">152</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>2255</p></td>
+						<td width="200" align="center"><p>2255</p></td>
+						<td width="80" align="right">2500</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2500</td>
+						<td width="80" align="center">30-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d16','#E9F3FF')" id="tr_d16">
+						<td width="40">16</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">153</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>6633</p></td>
+						<td width="200" align="center"><p>6633</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">31-01-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d17','#FFFFFF')" id="tr_d17">
+						<td width="40">17</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">207</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>456123</p></td>
+						<td width="200" align="center"><p>456123</p></td>
+						<td width="80" align="right">11563</td>
+						<td width="50" align="center">Set</td>
+						<td width="80" align="right">23126</td>
+						<td width="80" align="center">28-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d18','#E9F3FF')" id="tr_d18">
+						<td width="40">18</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">213</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>7852</p></td>
+						<td width="200" align="center"><p>7852</p></td>
+						<td width="80" align="right">3000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">3000</td>
+						<td width="80" align="center">28-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d19','#FFFFFF')" id="tr_d19">
+						<td width="40">19</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">214</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>4521</p></td>
+						<td width="200" align="center"><p>4521</p></td>
+						<td width="80" align="right">1500</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">1500</td>
+						<td width="80" align="center">11-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d20','#E9F3FF')" id="tr_d20">
+						<td width="40">20</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">261</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>555888</p></td>
+						<td width="200" align="center"><p>555888</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">27-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d21','#FFFFFF')" id="tr_d21">
+						<td width="40">21</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">264</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>666999</p></td>
+						<td width="200" align="center"><p>666999</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">17-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d22','#E9F3FF')" id="tr_d22">
+						<td width="40">22</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">269</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>111555</p></td>
+						<td width="200" align="center"><p>111555</p></td>
+						<td width="80" align="right">3000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">3000</td>
+						<td width="80" align="center">17-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#FFFFFF" onclick="change_color('tr_d23','#FFFFFF')" id="tr_d23">
+						<td width="40">23</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">269</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>111555</p></td>
+						<td width="200" align="center"><p>111666</p></td>
+						<td width="80" align="right">2000</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">2000</td>
+						<td width="80" align="center">17-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+										<tr bgcolor="#E9F3FF" onclick="change_color('tr_d24','#E9F3FF')" id="tr_d24">
+						<td width="40">24</td>
+						<td width="100" align="center">GS</td>
+                        <td width="140" align="center">powerful</td>
+                        <td width="170" align="center"><p>AKH Hayder</p></td>
+                        <td width="60" align="center">269</td>
+						<td width="50" align="center">2015</td>
+						<td width="170" align="center"><p>111555</p></td>
+						<td width="200" align="center"><p>111777</p></td>
+						<td width="80" align="right">1500</td>
+						<td width="50" align="center">Pcs</td>
+						<td width="80" align="right">1500</td>
+						<td width="80" align="center">17-02-2015</td>
+												<td width="110"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="80"></td>
+                            <td width="100"></td>
+                            <td width="80"></td>
+                            <td></td>
+						</tr>
+									</table>
+				<table class="rpt_table" width="2100" cellpadding="0" cellspacing="0" border="1" rules="all">
+					<tfoot>
+						<th width="40"></th>
+						<th width="100"></th>
+                        <th width="140"></th>
+                        <th width="170"></th>
+                        <th width="60"></th>
+						<th width="50"></th>
+						<th width="170"></th>
+						<th width="200"></th>
+						<th width="80" align="right" id="total_order_qnty">69,863</th>
+						<th width="50"></th>
+						<th width="80" align="right" id="total_order_qnty_in_pcs">82,426</th>
+						<th width="80"></th>
+						<th width="110"></th>
+                        <th width="80"></th>
+                        <th width="80"></th>
+                        <th width="80"></th>
+                        <th width="80"></th>
+                        <th width="80"></th>
+                        <th width="100"></th>
+                        <th width="80"></th>
+                        <th></th>
+					</tfoot>
+				</table>
+				</div>
+			</fieldset>
+		</div>
+	

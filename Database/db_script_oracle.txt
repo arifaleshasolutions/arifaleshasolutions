@@ -1,0 +1,46 @@
+CREATE table "LIB_MARKETING_TEAM" (
+    "ID"                  NUMBER NOT NULL,
+    "TEAM_NAME"           VARCHAR2(50),
+    "TEAM_LEADER_NAME"    VARCHAR2(50),
+    "TEAM_LEADER_DESIG"   VARCHAR2(50),
+    "TEAM_LEADER_EMAIL_	" VARCHAR2(50),
+    "INSERTED_BY"         NUMBER,
+    "INSERT_DATE"         DATE,
+    "UPDATED_BY"          NUMBER,
+    "UPDATE_DATE"         DATE,
+    "STATUS_ACTIVE"       NUMBER,
+    "IS_DELETED"          NUMBER
+)
+/
+
+CREATE TABLE LOGIC3RDVERSION.tna_progress_comments
+(
+  id             NUMBER(11)                     NOT NULL,
+  job_id         NVARCHAR2(25),
+  order_id       NUMBER(11),
+  tamplate_id    NUMBER(11),
+  task_id        NUMBER(11),
+  responsible    NVARCHAR2(500),
+  comments       NVARCHAR2(2000),
+  inserted_by    NUMBER(11),
+  insert_date    TIMESTAMP(0),
+  updated_by     NUMBER(11),
+  update_date    TIMESTAMP(0),
+  status_active  NUMBER(11),
+  is_deleted     NUMBER(11)
+)
+LOGGING 
+NOCOMPRESS 
+NOCACHE
+NOPARALLEL
+NOMONITORING;
+
+
+ALTER TABLE LOGIC3RDVERSION.tna_progress_comments ADD (
+  CONSTRAINT tna_progress_comments_PK
+  PRIMARY KEY
+  (id));
+
+===========================ashraful=================================================
+ALTER TABLE LOGIC3RDVERSION.PROD_RESOURCE_DTLS_MAST
+ ADD (capacity  NUMBER(11)                          DEFAULT 0);
